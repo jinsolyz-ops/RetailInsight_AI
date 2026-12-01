@@ -1,48 +1,49 @@
 {
-  "generatedAt": "2026-11-30T03:01:38.134Z",
+  "generatedAt": "2026-12-01T10:17:15.377Z",
   "summary": [
-    "GS25, 신선식품 물류 혁신으로 축·수산 매출 30% 이상 증가",
-    "이마트24, 균일가 택배 서비스 '올라잇 택배' 12월 출시",
-    "BGF리테일, 아동 안전 사회공헌 프로그램 '아이CU' 확대 운영"
+    "CU, 연말 와인 270여종 최대 72% 할인으로 홈파티 수요 공략",
+    "G마켓, 유튜브와 첫 오픈마켓 제휴로 발견형 쇼핑 시장 확대",
+    "GS25, AI 카메라 검사기로 계란 매출 34% 증가하며 신선식품 경쟁 심화"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🚚",
-          "title": "연말 유통가 상생·마케팅 경쟁",
-          "summary": "유통업계가 연말을 앞두고 배달 메뉴 할인, 뷰티 선물 프로모션, 신선식품 예약 등 다양한 마케팅 전략으로 소비자 수요 확보에 나서고 있음.",
+          "emoji": "🎄",
+          "title": "CU 장보기 전략 강화",
+          "summary": "CU가 정육·수산물 중심의 장보기 상품 전면 배치로 대형마트 수요를 편의점으로 흡수하며 신선식품 카테고리 확대 중.",
           "articleIndices": [
-            3,
-            5
+            1
           ],
           "relatedLinks": [
             {
-              "title": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25...'3200원 균일가 택배'",
-              "url": "http://www.kdfnews.com/news/articleView.html?idxno=191591"
-            },
-            {
-              "title": "500억 상생펀드부터 '1억개 크림빵'까지···유통가 '상생 경쟁' 달아올라",
-              "url": "https://www.seoulfn.com/news/articleView.html?idxno=644306"
+              "title": "홈플러스 공백 파고드는 GS25·CU, 대형마트와 장보기 경쟁 본격화",
+              "url": "https://www.newsway.co.kr/news/view?ud=2026120115533708899"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         },
         {
-          "emoji": "💊",
-          "title": "약국 유통 혁신, 소포장 전문 플랫폼",
-          "summary": "약사가 주도한 '피코파트너스'가 기존 10개 단위 포장 관행을 깨고 소포장 약품 판매 플랫폼을 론칭, 다빈도 약품 구매 편의성 개선.",
+          "emoji": "🍷",
+          "title": "연말 와인 축제 대규모 할인",
+          "summary": "CU가 12월 한 달간 프리미엄 와인 270여종을 최대 72% 할인하며 연말 홈파티·혼술 수요를 집중 공략.",
           "articleIndices": [
+            2,
+            3,
             4
           ],
           "relatedLinks": [
             {
-              "title": "'난매·창고형 약국 차단'..약사가 만든 '피코파트너스',1곳만 독점",
-              "url": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=335888"
+              "title": "CU, 연말 와인 수요 공략···270여종 최대 72% 할인",
+              "url": "http://www.finomy.com/news/articleView.html?idxno=268454"
+            },
+            {
+              "title": "[유통 레이더] BGF리테일·GS샵·롯데물산, 고객 접점 확대",
+              "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203861"
             }
           ],
-          "articleCount": 1
+          "articleCount": 3
         }
       ]
     },
@@ -50,39 +51,43 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "💄",
-          "title": "무신사, 럭셔리 뷰티 콘텐츠 커머스 강화",
-          "summary": "무신사가 '무신사 매거진' 콘텐츠와 화보 연출을 통해 럭셔리 뷰티 상품을 차별화 판매, 2030 고객층 확보로 거래액 2배 성장 달성.",
+          "emoji": "📺",
+          "title": "G마켓-유튜브 오픈마켓 제휴",
+          "summary": "G마켓이 유튜브와 첫 오픈마켓 제휴를 통해 크리에이터 콘텐츠 기반 발견형 쇼핑을 확대하며 수십만 셀러 생태계 활용.",
           "articleIndices": [
-            2,
-            3
+            10
           ],
           "relatedLinks": [
             {
-              "title": "'2분 만에 완판'…럭셔리 뷰티가 무신사에 공들이는 까닭",
-              "url": "https://www.kukinews.com/article/view/kuk202611300054"
+              "title": "유튜브, G마켓과 첫 오픈마켓 제휴…'풍부한 시청자 쇼핑경험 제공'",
+              "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134419"
             },
             {
-              "title": "명품 뷰티, 2030 잡으러 무신사로…거래액 2배 '껑충'",
-              "url": "https://n.news.naver.com/mnews/article/008/0005448134?sid=101"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "📺",
-          "title": "G마켓, 유튜브 쇼핑 동맹으로 콘텐츠 커머스 확대",
-          "summary": "G마켓이 유튜브와 제휴해 수십만 판매자 상품을 크리에이터에게 노출, 크리에이터 선택 범위 확대로 콘텐츠 커머스 시장 공략 강화.",
-          "articleIndices": [
-            6
-          ],
-          "relatedLinks": [
-            {
-              "title": "G마켓, 유튜브와 쇼핑 동맹..콘텐츠 커머스 시장 공략",
-              "url": "http://www.4th.kr/news/articleView.html?idxno=2122963"
+              "title": "'발견형 쇼핑' 격돌…G마켓, 유튜브 업고 '수수료 45%' 승부수",
+              "url": "https://www.sentv.co.kr/article/view/sentv202612010162"
             }
           ],
           "articleCount": 1
+        },
+        {
+          "emoji": "🤖",
+          "title": "AI 에이전트 커머스 준비도 조사",
+          "summary": "플래티어가 국내 쇼핑몰의 에이전트 AI 커머스 준비 상태를 조사 발간하며 자사몰·버티컬 플랫폼·온오프라인 병행 유통 평가.",
+          "articleIndices": [
+            8,
+            9
+          ],
+          "relatedLinks": [
+            {
+              "title": "플래티어, '국내 쇼핑몰 에이전틱 커머스 준비도 조사 2026' 발간",
+              "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229343"
+            },
+            {
+              "title": "플래티어, '국내 쇼핑몰 에이전틱 커머스 준비도 조사 2026' 발간…\"AI는...\"",
+              "url": "https://n.news.naver.com/mnews/article/030/0003491635?sid=101"
+            }
+          ],
+          "articleCount": 2
         }
       ]
     },
@@ -90,24 +95,34 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🤖",
-          "title": "쿠팡, AI 에이전트 접속 제한 정책 강화",
-          "summary": "쿠팡이 내년 1월 4일부터 AI 에이전트·봇의 자동 접속을 제한하고 사전 서면 승인 의무화, 플랫폼 보안 및 데이터 보호 강화.",
+          "emoji": "🥚",
+          "title": "AI 카메라 검사기 신선식품 품질관리",
+          "summary": "GS25가 AI 카메라 탑재 검사기로 미세 실금 계란을 자동 선별하며 올해 계란 매출 34.3% 증가 달성.",
           "articleIndices": [
-            2,
-            3
+            1
           ],
           "relatedLinks": [
             {
-              "title": "쿠팡, AI 에이전트 자동접속 제한…사전 서면 승인 의무화",
-              "url": "https://n.news.naver.com/mnews/article/030/0003491280?sid=101"
-            },
-            {
-              "title": "쿠팡, 'AI 대리 쇼핑'에 빗장…외부 AI 사전 승인 의무화",
-              "url": "https://n.news.naver.com/mnews/article/001/0016470950?sid=101"
+              "title": "\"자취생 요리 최대치는 라면과 이것\"…편의점 들어오면 다 팔린다는데",
+              "url": "https://n.news.naver.com/mnews/article/009/0005771849?sid=103"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
+        },
+        {
+          "emoji": "🚨",
+          "title": "AI 기기 악용 단속 강화",
+          "summary": "쿠팡이 AI 안경·위장형 카메라 등 부정행위 기기 단속을 강화하며 이커머스 상품 관리 허점 개선 추진.",
+          "articleIndices": [
+            2
+          ],
+          "relatedLinks": [
+            {
+              "title": "AI 안경이 불러온 나비효과···결국 법으로 묶이는 이커머스",
+              "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499235"
+            }
+          ],
+          "articleCount": 1
         }
       ]
     },
@@ -115,27 +130,21 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "👧",
-          "title": "아동 안전 그림 공모전 제6회 개최",
-          "summary": "BGF리테일이 경찰청, 국가아동권리보장원과 함께 아동학대 예방의 날을 맞아 제6회 아동 안전 그림 공모전을 개최, 어린이 2200명 참여로 사회공헌 활동 확대.",
+          "emoji": "🍷",
+          "title": "CU 연말 와인 할인 축제",
+          "summary": "CU가 12월 프리미엄 와인 270여종을 최대 72% 할인하는 대규모 연말 마케팅으로 홈파티·혼술 수요 공략.",
           "articleIndices": [
-            1,
             2,
             3,
-            4,
-            5
+            4
           ],
           "relatedLinks": [
             {
-              "title": "BGF리테일, 어린이 2200명 그림에 담은 안전…지역사회 보호 활동 확대",
-              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141014"
-            },
-            {
-              "title": "CU, '제6회 아동 안전 그림 공모전' 시상식 개최",
-              "url": "https://n.news.naver.com/mnews/article/030/0003491163?sid=101"
+              "title": "[유통가 오늘] 쿠팡ㆍBGF리테일ㆍ배달의민족ㆍW컨셉",
+              "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026098"
             }
           ],
-          "articleCount": 5
+          "articleCount": 3
         }
       ]
     },
@@ -143,58 +152,31 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🥩",
-          "title": "GS25, 신선식품 물류 혁신으로 축·수산 매출 30% 증가",
-          "summary": "GS25가 신선허브 물류 개선으로 냉장 한우 육회, 제철 수산물 판매를 확대, 올해 축·수산 상품 매출 30% 이상 증가 및 상품 수 20% 확대 달성.",
+          "emoji": "🤰",
+          "title": "GS25 임신진단키트 매출 증가",
+          "summary": "GS25의 임신진단키트 매출이 전년 동기 대비 10.1% 증가했으며, 신혼희망타운 입주 점포에서 단기간 높은 판매 성과.",
           "articleIndices": [
-            1,
-            2,
-            3,
+            2
+          ],
+          "relatedLinks": [
+            {
+              "title": "명품 구매 줄 아닙니다…새벽 5시부터 유아차 끌고 백화점 오픈런 무슨...",
+              "url": "https://n.news.naver.com/mnews/article/016/0002731161?sid=101"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🍫",
+          "title": "이마트24 미니쉘 재출시",
+          "summary": "크라운제과가 단종 2년 만에 미니쉘을 재출시하며 이마트24와 세븐일레븐 중심으로 유통, 향후 판매처 확대 계획.",
+          "articleIndices": [
             4
           ],
           "relatedLinks": [
             {
-              "title": "GS25, 신선식품 물류 개선…축·수산 매출 증가",
-              "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212254"
-            },
-            {
-              "title": "[민주 유통가] GS25·NS홈쇼핑·현대백화점",
-              "url": "http://www.iminju.net/news/articleView.html?idxno=173308"
-            }
-          ],
-          "articleCount": 4
-        },
-        {
-          "emoji": "📦",
-          "title": "이마트24, 균일가 택배 '올라잇 택배' 12월 출시",
-          "summary": "이마트24가 12월 1일부터 무게·배송 권역 관계없이 균일 요금(3200원)으로 이용 가능한 신규 택배 서비스 '올라잇 택배' 론칭, 택배 요금 경쟁력 강화.",
-          "articleIndices": [
-            6,
-            7
-          ],
-          "relatedLinks": [
-            {
-              "title": "이마트24, '올라잇 택배' 서비스 론칭…12월 요금 3200원 혜택",
-              "url": "https://n.news.naver.com/mnews/article/081/0003704418?sid=101"
-            },
-            {
-              "title": "이마트24, 12월 1일 '올라잇 택배' 출시…전국 균일 요금 적용",
-              "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121756"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🤖",
-          "title": "세븐일레븐, 휴머노이드 로봇 'AX Lab 3.0' 미래형 편의점 공개",
-          "summary": "롯데이노베이트와 코리아세븐이 서울 금천구에 미래형 편의점 'AX Lab 3.0'을 공개, 휴머노이드 로봇이 매장 내 상품 위치 안내 및 주차 안내 등 고객 서비스 제공.",
-          "articleIndices": [
-            5
-          ],
-          "relatedLinks": [
-            {
-              "title": "편의점서 물건 찾아주더니 이제 주차 안내까지…일상 파고드는 인간형 로봇",
-              "url": "https://www.greened.kr/news/articleView.html?idxno=355910"
+              "title": "크라운제과, 단종 2년 만에 미니쉘 재출시…소비자 요청에 시장 복귀",
+              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601045584223"
             }
           ],
           "articleCount": 1
@@ -205,37 +187,40 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "편의점 연말 디저트 신상 경쟁 심화",
-          "summary": "GS25 냉장 한우 육회 완판, 배스킨라빈스 벨기에 협업 디저트, 파리바게뜨 초코 디저트 30종 등 편의점·디저트 브랜드가 연말 프리미엄 상품 출시로 소비자 수요 확보 경쟁.",
+          "emoji": "🎮",
+          "title": "CU 다마고치 콜라보 신상",
+          "summary": "CU가 다마고치와 콜라보한 호빵·빼빼로·초코비스킷 등 신상품 출시로 11월 소비자 관심도 큰 폭 상승, SNS 블로거 호평.",
           "articleIndices": [
-            1,
-            2,
-            3,
             4
           ],
           "relatedLinks": [
             {
-              "title": "[식음료업계] 대상 호밍스 '초간편 시리즈' 식품냉동기술협 혁신제품상 수상",
-              "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2396185"
-            }
-          ],
-          "articleCount": 4
-        },
-        {
-          "emoji": "🍟",
-          "title": "허니버터칩 신상 출시, SNS 호불호 갈려",
-          "summary": "허니버터칩 신상이 편의점에서 출시되며 SNS에서 '충격적으로 맛있다' vs '이게 허니버터칩?' 등 호불호가 갈리며 화제, 재구매의사 높음.",
-          "articleIndices": [
-            6
-          ],
-          "relatedLinks": [
-            {
-              "title": "\"충격적으로 맛있다\" vs \"이게 허니버터칩?\"…호불호 갈린 '허니버터칩' 신상",
-              "url": "https://n.news.naver.com/mnews/article/011/0004687252?sid=101"
+              "title": "CU 11월 소비자 관심도 큰폭 상승...다마고치 콜라보·명란소금빵 신상...",
+              "url": "https://www.thebigdata.co.kr/view.php?ud=202612011155221141d0a8833aad_23"
             }
           ],
           "articleCount": 1
+        },
+        {
+          "emoji": "🍰",
+          "title": "편의점 디저트·신상품 경쟁",
+          "summary": "삼양식품 프로틴 바이츠, 무신사 스탠다드 힛탠다드, 배민 크리스마스 케이크 등 편의점·이커머스 중심 디저트·신상품 출시 확대.",
+          "articleIndices": [
+            1,
+            2,
+            3
+          ],
+          "relatedLinks": [
+            {
+              "title": "[신상품] 삼양식품 '촉촉한 프로틴 바이츠' 외",
+              "url": "https://www.seoulfn.com/news/articleView.html?idxno=644547"
+            },
+            {
+              "title": "[TOP's Pick] [유통] 무신사 스탠다드, 겨울 스테디셀러 '힛탠다드' 기...",
+              "url": "https://www.topdaily.kr/articles/113227"
+            }
+          ],
+          "articleCount": 3
         }
       ]
     }
