@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T17:06:00.658Z",
+  "generatedAt": "2026-12-03T21:15:30.032Z",
   "summary": [
-    "CU, 해외 1000호점 경쟁 본격화…2028년까지 진출국 5개 이상 확대",
-    "편의점 업계, 크리스마스·연말 특수 공략…와인·디저트·도시락 기획전 확대",
-    "유통업계 AI 전환 가속…에이전트 커머스·개인화 추천 경쟁 심화"
+    "CU 그릭요거트 독립 카테고리 신설·자체 브랜드 5종 출시로 웰니스 시장 공략",
+    "세븐일레븐 성시경 짬뽕라면 출시 2주 만에 15만개 판매·전체 라면 1위 달성",
+    "G마켓 AI 에이전트 커머스 본격화로 쇼핑 주도권 변화 시작"
   ],
   "categories": [
     {
@@ -11,30 +11,30 @@
       "issues": [
         {
           "emoji": "🏪",
-          "title": "롯데백화점 뷰티 재도전",
-          "summary": "롯데백화점이 460만건 구매 데이터를 활용해 프리미엘 스킨케어 브랜드를 자체 개발·운영하며 8년 만에 뷰티 사업에 재진출, 제조·유통·마케팅 비용 절감 모델로 차별화.",
+          "title": "2026 유통업계 결산",
+          "summary": "오프라인 본업 재편부터 AI·퀵커머스 온라인 플랫폼 격돌까지 2026년 유통업계 핵심 이슈 정리.",
           "articleIndices": [
-            2
+            1
           ],
           "relatedLinks": [
             {
-              "title": "롯데백화점, 8년 만 화장품 사업 재도전…이번엔 될까",
-              "url": "https://n.news.naver.com/mnews/article/092/0002447936?sid=103"
+              "title": "[2026 결산]쿠팡, 국내 정상화·해외 확장 '동시 과제'",
+              "url": "http://www.finomy.com/news/articleView.html?idxno=268183"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🌏",
-          "title": "K뷰티 호주 진출 확대",
-          "summary": "구다이글로벌이 호주 법인을 설립하고 보습·피부 장벽 관리 제품 수요가 높은 현지 시장에 K뷰티 기초화장품 판매를 확대하며 글로벌 유통망 강화.",
+          "emoji": "🔄",
+          "title": "홈플러스 구조조정 위기",
+          "summary": "홈플러스 신주인 등장으로 회생·파산 갈림길 속 유통업계 구조 재편 가속화.",
           "articleIndices": [
-            3
+            2
           ],
           "relatedLinks": [
             {
-              "title": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
-              "url": "https://www.asiatime.co.kr/article/20261202500402"
+              "title": "[리테일 코멘트] 홈플러스 백기사 등장…회생·파산 무게 추는",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=759310"
             }
           ],
           "articleCount": 1
@@ -45,31 +45,31 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "🛍️",
-          "title": "SSG닷컴 사업 전문화",
-          "summary": "신세계그룹이 SSG닷컴을 별도 법인으로 분리하여 신선식품 이커머스에 집중하고 신세계몰은 패션 버티컬 커머스로 전문화하며 사업 효율성 강화.",
+          "emoji": "🌍",
+          "title": "두핸즈 LA 풀필먼트 센터",
+          "summary": "이커머스 기업의 국내외 물류 효율화를 위한 해외 풀필먼트 센터 확대 전략 본격화.",
           "articleIndices": [
-            7
+            1
           ],
           "relatedLinks": [
             {
-              "title": "쪼개진 SSG닷컴, 무엇이 달라지나...앱은 '그대로' 사업은 '전문화'",
-              "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889231"
+              "title": "두핸즈, 美 LA 풀필먼트 센터 오픈",
+              "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889943"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🤖",
-          "title": "에이전틱 커머스 준비도 조사",
-          "summary": "플래티어가 국내 쇼핑몰의 에이전틱 커머스(AI 기반 자동 구매) 준비 상태를 조사하며 브랜드 자사몰·버티컬 플랫폼·온오프라인 병행 채널의 AI 도입 현황 분석.",
+          "emoji": "🛍️",
+          "title": "SSG닷컴 사업 분할",
+          "summary": "신세계그룹 SSG닷컴 라이프스타일 사업 인적분할로 신선식품·패션 버티컬 커머스 전문화 추진.",
           "articleIndices": [
             8
           ],
           "relatedLinks": [
             {
-              "title": "플래티어, '국내 쇼핑몰 에이전틱 커머스 준비도 조사 2026' 발간",
-              "url": "https://n.news.naver.com/mnews/article/030/0003491635?sid=101"
+              "title": "쪼개진 SSG닷컴, 무엇이 달라지나...앱은 '그대로' 사업은 '전문화'",
+              "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889231"
             }
           ],
           "articleCount": 1
@@ -80,31 +80,31 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🚀",
-          "title": "유통 AI 혁신 컨퍼런스",
-          "summary": "유통산업주간에서 AI 물류 자동화와 에이전트 커머스가 새로운 화두로 떠오르며 AI를 통한 유통업계 혁신 방안 모색 본격화.",
+          "emoji": "🤖",
+          "title": "G마켓 AI 에이전트 커머스",
+          "summary": "AI가 상품 검색·추천을 넘어 장바구니 구성·결제까지 수행하는 에이전틱 커머스 환경 구축 시작.",
           "articleIndices": [
-            1
+            5
           ],
           "relatedLinks": [
             {
-              "title": "[현장] 유통산업주간 개막…'유통물류 AI 혁신 컨퍼런스'서 AI 물류 자동...",
-              "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371132"
+              "title": "G마켓, AI가 장바구니 담고 결제까지…쇼핑 주도권 바뀐다",
+              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065543649653622"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🎯",
-          "title": "G마켓 AI 개인화 추천 강화",
-          "summary": "G마켓이 내년 1분기 뷰티 홈 버티컬 오픈 시 AI 기반 개인화 추천 기능을 도입하며 K뷰티·유튜브 콘텐츠로 신규 고객 유입 확대.",
+          "emoji": "💡",
+          "title": "CU AI 비전 셀프 POS",
+          "summary": "AI 카메라 기반 셀프 POS 결제 관리로 고객 편의와 손실 방지를 동시에 달성하는 리테일테크 고도화.",
           "articleIndices": [
-            3
+            8
           ],
           "relatedLinks": [
             {
-              "title": "거래액 반등한 G마켓, K-뷰티·유튜브로 신규유입 늘릴까",
-              "url": "https://www.kukinews.com/article/view/kuk202612020179"
+              "title": "편의점 매출 성장세 이끈 '정통 CU맨' [CEO 라운지]",
+              "url": "https://n.news.naver.com/mnews/article/024/0000110077?sid=102"
             }
           ],
           "articleCount": 1
@@ -115,54 +115,25 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🌐",
-          "title": "CU 해외 1000호점 경쟁",
-          "summary": "BGF리테일이 2028년까지 해외 진출국을 5개 이상으로 확대하며 몽골 강자 CU와 동남아 확장 GS25의 글로벌 경쟁 본격화.",
-          "articleIndices": [
-            1
-          ],
-          "relatedLinks": [
-            {
-              "title": "해외 1000호점 경쟁…몽골 강자 CU·동남아 확장 GS25",
-              "url": "https://n.news.naver.com/mnews/article/031/0001080265?sid=101"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🛒",
-          "title": "CU 장보기 특화점 성장",
-          "summary": "CU 장보기 특화점 300여 곳의 식재료 매출이 전년 동기 대비 51.6% 증가하며 홈플러스 공백 속 대형마트와의 장보기 경쟁 본격화.",
-          "articleIndices": [
-            2
-          ],
-          "relatedLinks": [
-            {
-              "title": "홈플러스 공백 파고드는 GS25·CU, 대형마트와 장보기 경쟁 본격화",
-              "url": "https://www.newsway.co.kr/news/view?ud=2026120115533708899"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🍷",
-          "title": "CU 연말 와인 할인 행사",
-          "summary": "CU가 12월 한 달간 프리미엄 와인 270여 종을 최대 72% 할인하며 겨울 와인 수요(매출 비중 30%) 공략 강화.",
+          "emoji": "📈",
+          "title": "CU 그릭요거트 카테고리",
+          "summary": "CU 그릭요거트 매출 75.8% 증가에 따라 독립 카테고리 신설 및 자체 브랜드 '그릭타임' 5종 출시로 웰니스 시장 공략 강화.",
           "articleIndices": [
             3,
-            4
+            4,
+            5
           ],
           "relatedLinks": [
             {
-              "title": "CU, 연말 와인 수요 공략···270여종 최대 72% 할인",
-              "url": "http://www.finomy.com/news/articleView.html?idxno=268454"
+              "title": "[MD라이프] CU, 그릭요거트 독립 카테고리 육성…자체 브랜드 5종 출시",
+              "url": "https://n.news.naver.com/mnews/article/117/0004130297?sid=103"
             },
             {
-              "title": "[유통 레이더] BGF리테일·GS샵·롯데물산, 고객 접점 확대… 와인 할인...",
-              "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203861"
+              "title": "CU, 그릭요거트 매출 75.8% 증가…자체 브랜드 5종 출시",
+              "url": "https://www.inthenews.co.kr/news/article.html?no=95442"
             }
           ],
-          "articleCount": 2
+          "articleCount": 3
         }
       ]
     },
@@ -170,46 +141,51 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🎁",
-          "title": "GS25 택배 서비스 확대",
-          "summary": "GS25가 방문택배 예약 절차를 간소화하고 반값택배 서비스를 강화하며 편의점 택배 영역 확대로 소비자 접점 증가.",
+          "emoji": "🍙",
+          "title": "GS25 소용량 꼬마김밥",
+          "summary": "GS25 소용량 꼬마김밥 4종 출시 보름 만에 20만개 판매로 비만치료제 열풍에 따른 '소식 경제' 트렌드 선점.",
           "articleIndices": [
-            2
+            1
           ],
           "relatedLinks": [
             {
-              "title": "편의점 업계, 택배 서비스 영역 넓혀 소비자 확보…반값택배에 방문택배...",
-              "url": "https://www.joongboo.com/news/articleView.html?idxno=363744311"
+              "title": "적게 먹어도 영양은 듬뿍… 비만치료제 열풍이 부른 '소식 경제'",
+              "url": "https://n.news.naver.com/mnews/article/020/0003767318?sid=101"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🌡️",
-          "title": "세븐일레븐 한도초과 도시락",
-          "summary": "세븐일레븐이 런치플레이션 속 직장인·학생층을 겨냥해 기존 대비 2배 반찬을 담은 14찬 도시락 '한도초과' 시리즈 출시.",
+          "emoji": "🍜",
+          "title": "세븐일레븐 성시경 짬뽕라면",
+          "summary": "세븐일레븐 성시경 짬뽕라면 출시 2주 만에 15만개 판매·전체 라면 매출 1위 달성으로 셀럽 협업 상품 마케팅 성공.",
           "articleIndices": [
-            5
+            7,
+            9
           ],
           "relatedLinks": [
             {
-              "title": "반찬 2배 '한도초과' 도시락[포토뉴스]",
-              "url": "https://n.news.naver.com/mnews/article/032/0003486624?sid=101"
+              "title": "육개장사발면·불닭까지 제친 '성시경 짬뽕라면', 2주 만에 15만개 팔...",
+              "url": "https://n.news.naver.com/mnews/article/022/0004180286?sid=101"
+            },
+            {
+              "title": "'맛잘알' 성시경이 만들더니 \"육개장·불닭 제쳤다\"…40대도 푹 빠...",
+              "url": "https://n.news.naver.com/mnews/article/011/0004689151?sid=101"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         },
         {
-          "emoji": "🌍",
-          "title": "세븐일레븐 K뷰티 글로벌 확대",
-          "summary": "파스텔 스타 스팟 패치가 미국 하와이 세븐일레븐 30개 매장에 입점하며 K뷰티 판매 접점을 온라인·뷰티 전문점에서 편의점으로 확대.",
+          "emoji": "📦",
+          "title": "이마트24 3200원 택배",
+          "summary": "이마트24 저가 택배 서비스 도입으로 점포 수 격차 극복 및 집객 효과 창출 시도.",
           "articleIndices": [
-            4
+            8
           ],
           "relatedLinks": [
             {
-              "title": "'해외로 나가고, 방한객 잡고'… K뷰티, 연말에도 글로벌 영토 확장",
-              "url": "https://www.meconomynews.com/news/articleView.html?idxno=204437"
+              "title": "이마트24 '3200원 택배' 속사정...집객 효과 낼까",
+              "url": "https://n.news.naver.com/mnews/article/092/0002448169?sid=103"
             }
           ],
           "articleCount": 1
@@ -220,36 +196,32 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🎄",
-          "title": "크리스마스 특수 상품 확대",
-          "summary": "편의점·대형마트가 크리스마스 트리·장식품 할인부터 샴페인·초콜릿·디저트 기획전까지 다채로운 홈파티 상품 행사로 연말 특수 공략.",
+          "emoji": "🍰",
+          "title": "편의점 디저트 가격 인상",
+          "summary": "편의점 빵·디저트 가격 평균 5% 인상으로 소비자 부담 증가 및 프리미엄 라인업 강화 추세.",
           "articleIndices": [
             1,
             2
           ],
           "relatedLinks": [
             {
-              "title": "트리부터 샴페인까지…유통가 '크리스마스 특수' 잡아라",
-              "url": "http://www.kwangju.co.kr/article.php?aid=1796201446805947280"
-            },
-            {
-              "title": "[푸드·다이닝 트렌드] 베지어트, 2026 올리브영 어워즈 베러웰니스 부...",
-              "url": "https://www.ibabynews.com/news/articleView.html?idxno=157526"
+              "title": "\"빵값 올렸는데 밀가루값 6% 내렸다며?\"…식빵 한 봉지 4000원 넘긴 빵...",
+              "url": "https://n.news.naver.com/mnews/article/016/0002732351?sid=101"
             }
           ],
           "articleCount": 2
         },
         {
-          "emoji": "🐾",
-          "title": "CU 다마고치 콜라보 신상",
-          "summary": "CU가 다마고치와 콜라보한 호빵·비스킷·띠부씰 등 한정판 신상품 출시로 SNS 화제성 확보 및 소비자 관심도 대폭 상승.",
+          "emoji": "🥛",
+          "title": "편의점 그릭요거트 확대",
+          "summary": "웰니스 소비 확산으로 편의점 그릭요거트 수요 급증·독립 카테고리 신설 및 자체 브랜드 출시로 시장 선점 경쟁 심화.",
           "articleIndices": [
             4
           ],
           "relatedLinks": [
             {
-              "title": "CU 11월 소비자 관심도 큰폭 상승...다마고치 콜라보·명란소금빵 신상...",
-              "url": "https://www.thebigdata.co.kr/view.php?ud=202612011155221141d0a8833aad_23"
+              "title": "CU, 그릭요거트 매출 고성장에 독립 카테고리 신설…자체 브랜드 선봬",
+              "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215480"
             }
           ],
           "articleCount": 1
