@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-03T21:15:30.032Z",
+  "generatedAt": "2026-12-04T10:52:29.284Z",
   "summary": [
-    "CU 그릭요거트 독립 카테고리 신설·자체 브랜드 5종 출시로 웰니스 시장 공략",
-    "세븐일레븐 성시경 짬뽕라면 출시 2주 만에 15만개 판매·전체 라면 1위 달성",
-    "G마켓 AI 에이전트 커머스 본격화로 쇼핑 주도권 변화 시작"
+    "CU, 그릭요거트 독립 카테고리 신설·자체 브랜드 5종 출시로 건강식 시장 공략",
+    "국세청 K-술 어워즈, CU·GS25 기획전 통해 편의점 프리미엄 주류 판매 확대",
+    "AI 기반 디지털 마케팅 확산으로 오프라인 매장을 광고 매체로 활용하는 추세 가속"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🏪",
-          "title": "2026 유통업계 결산",
-          "summary": "오프라인 본업 재편부터 AI·퀵커머스 온라인 플랫폼 격돌까지 2026년 유통업계 핵심 이슈 정리.",
+          "emoji": "🍀",
+          "title": "행운 상품화 트렌드",
+          "summary": "불안한 소비심리 속 '행운'을 상징하는 상품에 대한 구매 수요가 증가하면서 유통업계가 기존 상품에 행운 가치를 더하는 마케팅 전개 중.",
           "articleIndices": [
-            1
+            4
           ],
           "relatedLinks": [
             {
-              "title": "[2026 결산]쿠팡, 국내 정상화·해외 확장 '동시 과제'",
-              "url": "http://www.finomy.com/news/articleView.html?idxno=268183"
+              "title": "[트렌드줌인] 불안한 미래에 '행운'을 사는 2030…유통업계도 뛰어들었...",
+              "url": "http://www.dailypop.kr/news/articleView.html?idxno=105362"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🔄",
-          "title": "홈플러스 구조조정 위기",
-          "summary": "홈플러스 신주인 등장으로 회생·파산 갈림길 속 유통업계 구조 재편 가속화.",
+          "emoji": "🍷",
+          "title": "K-술 어워즈 편의점 기획전",
+          "summary": "국세청이 선정한 우수 주류를 CU·GS25 등 편의점과 연계해 일상 속 소비자 접점을 확대하는 프리미엄 주류 판매 전략 추진.",
           "articleIndices": [
-            2
+            5
           ],
           "relatedLinks": [
             {
-              "title": "[리테일 코멘트] 홈플러스 백기사 등장…회생·파산 무게 추는",
-              "url": "https://www.econovill.com/news/articleView.html?idxno=759310"
+              "title": "지역 명주 판로 넓힌다…백화점·정부 맞손 'K-술' 육성",
+              "url": "http://www.4th.kr/news/articleView.html?idxno=2123458"
             }
           ],
           "articleCount": 1
@@ -45,31 +45,31 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "🌍",
-          "title": "두핸즈 LA 풀필먼트 센터",
-          "summary": "이커머스 기업의 국내외 물류 효율화를 위한 해외 풀필먼트 센터 확대 전략 본격화.",
+          "emoji": "👕",
+          "title": "AI 기반 피팅 솔루션 수요",
+          "summary": "이커머스 리뷰 분석 결과 사이즈 불일치·피팅 문제가 10% 이상 언급되며, AI를 활용한 맞춤형 피팅 솔루션이 소비자 만족도 향상의 핵심 경쟁력으로 부상.",
           "articleIndices": [
             1
           ],
           "relatedLinks": [
             {
-              "title": "두핸즈, 美 LA 풀필먼트 센터 오픈",
-              "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889943"
+              "title": "딥블루닷 싱클리 이승곤 이사 'AI 기업의 진짜 경쟁력은 'AI 밖'에 있다'",
+              "url": "http://www.ktnews.com/news/articleView.html?idxno=150705"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🛍️",
-          "title": "SSG닷컴 사업 분할",
-          "summary": "신세계그룹 SSG닷컴 라이프스타일 사업 인적분할로 신선식품·패션 버티컬 커머스 전문화 추진.",
+          "emoji": "🚀",
+          "title": "글로벌 풀필먼트 센터 확장",
+          "summary": "두핸즈가 미국 LA에 풀필먼트 센터를 오픈하며 이커머스 기업의 국내외 물류 운영 효율화를 지원하는 글로벌 확장 전략 가속화.",
           "articleIndices": [
-            8
+            3
           ],
           "relatedLinks": [
             {
-              "title": "쪼개진 SSG닷컴, 무엇이 달라지나...앱은 '그대로' 사업은 '전문화'",
-              "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889231"
+              "title": "두핸즈, 美 LA 풀필먼트 센터 오픈",
+              "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889943"
             }
           ],
           "articleCount": 1
@@ -81,30 +81,31 @@
       "issues": [
         {
           "emoji": "🤖",
-          "title": "G마켓 AI 에이전트 커머스",
-          "summary": "AI가 상품 검색·추천을 넘어 장바구니 구성·결제까지 수행하는 에이전틱 커머스 환경 구축 시작.",
+          "title": "AI 기반 디지털 마케팅 고도화",
+          "summary": "유통업계가 매장 내 디지털 광고판·앱·회원 데이터를 결합해 오프라인 공간을 새로운 광고 매체로 활용하는 AI 기반 마케팅 전략 확산.",
           "articleIndices": [
-            5
+            1,
+            3
           ],
           "relatedLinks": [
             {
-              "title": "G마켓, AI가 장바구니 담고 결제까지…쇼핑 주도권 바뀐다",
-              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065543649653622"
+              "title": "인크로스 '디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다'",
+              "url": "https://n.news.naver.com/mnews/article/092/0002448369?sid=105"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         },
         {
-          "emoji": "💡",
-          "title": "CU AI 비전 셀프 POS",
-          "summary": "AI 카메라 기반 셀프 POS 결제 관리로 고객 편의와 손실 방지를 동시에 달성하는 리테일테크 고도화.",
+          "emoji": "🛒",
+          "title": "AI 라이브커머스 솔루션 개발",
+          "summary": "콤빅스가 LLM 기반 AI 쇼호스트 솔루션을 CES 2027에서 공개하며 디지털 휴먼·음성합성·실시간 영상 송출 기술을 통합한 라이브커머스 혁신 추진.",
           "articleIndices": [
-            8
+            6
           ],
           "relatedLinks": [
             {
-              "title": "편의점 매출 성장세 이끈 '정통 CU맨' [CEO 라운지]",
-              "url": "https://n.news.naver.com/mnews/article/024/0000110077?sid=102"
+              "title": "콤빅스, CES 2027서 LLM 기반 AI 쇼호스트 솔루션 공개… 미국·중국 이커...",
+              "url": "https://kr.aving.net/news/articleView.html?idxno=1817697"
             }
           ],
           "articleCount": 1
@@ -115,25 +116,54 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "📈",
-          "title": "CU 그릭요거트 카테고리",
-          "summary": "CU 그릭요거트 매출 75.8% 증가에 따라 독립 카테고리 신설 및 자체 브랜드 '그릭타임' 5종 출시로 웰니스 시장 공략 강화.",
+          "emoji": "🥛",
+          "title": "그릭요거트 독립 카테고리 신설",
+          "summary": "CU가 자체 그릭요거트 브랜드 '그릭타임' 출시 및 신제품 5종 선보이며, 전년 대비 134.2% 증가한 매출 성장세를 바탕으로 건강식 카테고리 육성 강화.",
           "articleIndices": [
-            3,
             4,
             5
           ],
           "relatedLinks": [
             {
-              "title": "[MD라이프] CU, 그릭요거트 독립 카테고리 육성…자체 브랜드 5종 출시",
-              "url": "https://n.news.naver.com/mnews/article/117/0004130297?sid=103"
+              "title": "CU, '그릭요거트' 독립 카테고리 신설···자체 브랜드 승부",
+              "url": "http://www.finomy.com/news/articleView.html?idxno=268881"
             },
             {
-              "title": "CU, 그릭요거트 매출 75.8% 증가…자체 브랜드 5종 출시",
-              "url": "https://www.inthenews.co.kr/news/article.html?no=95442"
+              "title": "[MD라이프] CU, 그릭요거트 독립 카테고리 육성…자체 브랜드 5종 출시",
+              "url": "https://n.news.naver.com/mnews/article/117/0004130297?sid=103"
             }
           ],
-          "articleCount": 3
+          "articleCount": 2
+        },
+        {
+          "emoji": "🍷",
+          "title": "K-술 어워즈 기획전 참여",
+          "summary": "CU가 국세청의 K-술 어워즈 수상작 기획전에 'CU Bar' 브랜드로 참여하며 프리미엄 주류 판매 확대 및 일상 속 소비자 접점 강화.",
+          "articleIndices": [
+            1
+          ],
+          "relatedLinks": [
+            {
+              "title": "국세청, 더현대·CU·GS25와 손잡고 K-SUUL 해외진출 지원 총력전",
+              "url": "https://www.taxtimes.co.kr/news/article.html?no=278093"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "📦",
+          "title": "물류센터 자산 구조 조정",
+          "summary": "BGF리테일이 물류센터 자산을 계열사 BGF로지스에 양도하고 재임차하는 방식으로 자산 소유와 운영 주체를 분리해 운영 효율성 강화.",
+          "articleIndices": [
+            2
+          ],
+          "relatedLinks": [
+            {
+              "title": "BGF리테일, 물류센터 자산 계열사에 넘기고 재임차...운영 효율화 시험...",
+              "url": "http://www.popcornnews.net/news/articleView.html?idxno=142898"
+            }
+          ],
+          "articleCount": 1
         }
       ]
     },
@@ -141,51 +171,51 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🍙",
-          "title": "GS25 소용량 꼬마김밥",
-          "summary": "GS25 소용량 꼬마김밥 4종 출시 보름 만에 20만개 판매로 비만치료제 열풍에 따른 '소식 경제' 트렌드 선점.",
+          "emoji": "🍷",
+          "title": "GS25 K-술 어워즈 기획전",
+          "summary": "GS25가 국세청의 K-술 어워즈 수상작 기획전에 '와인25플러스' 브랜드로 참여하며 프리미엄 주류 판매 강화 및 연말 소비 수요 공략.",
           "articleIndices": [
-            1
+            1,
+            2
           ],
           "relatedLinks": [
             {
-              "title": "적게 먹어도 영양은 듬뿍… 비만치료제 열풍이 부른 '소식 경제'",
-              "url": "https://n.news.naver.com/mnews/article/020/0003767318?sid=101"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🍜",
-          "title": "세븐일레븐 성시경 짬뽕라면",
-          "summary": "세븐일레븐 성시경 짬뽕라면 출시 2주 만에 15만개 판매·전체 라면 매출 1위 달성으로 셀럽 협업 상품 마케팅 성공.",
-          "articleIndices": [
-            7,
-            9
-          ],
-          "relatedLinks": [
-            {
-              "title": "육개장사발면·불닭까지 제친 '성시경 짬뽕라면', 2주 만에 15만개 팔...",
-              "url": "https://n.news.naver.com/mnews/article/022/0004180286?sid=101"
+              "title": "MZ도 반한 K-술의 향연…국세청이 찜한 '미슐랭급 우리술' 출정식",
+              "url": "https://www.taxtimes.co.kr/news/article.html?no=278110"
             },
             {
-              "title": "'맛잘알' 성시경이 만들더니 \"육개장·불닭 제쳤다\"…40대도 푹 빠...",
-              "url": "https://n.news.naver.com/mnews/article/011/0004689151?sid=101"
+              "title": "국세청이 선정한 K-술, 현대백화점에서 선보인다",
+              "url": "https://n.news.naver.com/mnews/article/008/0005451028?sid=102"
             }
           ],
           "articleCount": 2
         },
         {
-          "emoji": "📦",
-          "title": "이마트24 3200원 택배",
-          "summary": "이마트24 저가 택배 서비스 도입으로 점포 수 격차 극복 및 집객 효과 창출 시도.",
+          "emoji": "☕",
+          "title": "세븐일레븐 편의점택배 확장",
+          "summary": "세븐일레븐이 중고나라 앱 제휴를 통해 편의점택배 이용 건수를 전년 대비 2배 증가시키며 후발 주자로서 가격·속도 경쟁력 강화 중.",
           "articleIndices": [
-            8
+            6
           ],
           "relatedLinks": [
             {
-              "title": "이마트24 '3200원 택배' 속사정...집객 효과 낼까",
-              "url": "https://n.news.naver.com/mnews/article/092/0002448169?sid=103"
+              "title": "반값 넘어 균일가·익일 배송까지…편의점택배, 무게·속도 경쟁 점입가...",
+              "url": "https://www.newsway.co.kr/news/view?ud=2026120415504014249"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🎮",
+          "title": "이마트24 닌텐도 팝업존 운영",
+          "summary": "이마트24가 매달 새로운 팝업을 운영하는 전략의 일환으로 닌텐도 스위치 '피크민' 팝업존을 서울 트렌드랩성수점·마곡프리미엄점에서 운영 중.",
+          "articleIndices": [
+            9
+          ],
+          "relatedLinks": [
+            {
+              "title": "매달 새 팝업 여는 이마트24, 이번엔 닌텐도스위치 '피크민'",
+              "url": "https://n.news.naver.com/mnews/article/015/0005362110?sid=101"
             }
           ],
           "articleCount": 1
@@ -196,35 +226,41 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "편의점 디저트 가격 인상",
-          "summary": "편의점 빵·디저트 가격 평균 5% 인상으로 소비자 부담 증가 및 프리미엄 라인업 강화 추세.",
+          "emoji": "🎂",
+          "title": "연말 가성비 케이크 경쟁",
+          "summary": "편의점·식품사가 1만원대 미만 소용량·협업 케이크를 출시하며 고물가 속 소비자 가성비 수요를 공략하는 연말 성수기 마케팅 전개.",
           "articleIndices": [
-            1,
-            2
+            2,
+            5
           ],
           "relatedLinks": [
             {
-              "title": "\"빵값 올렸는데 밀가루값 6% 내렸다며?\"…식빵 한 봉지 4000원 넘긴 빵...",
-              "url": "https://n.news.naver.com/mnews/article/016/0002732351?sid=101"
+              "title": "고물가 속 케이크도 실속형으로…1만원대 가성비 케이크 경쟁 '눈길'",
+              "url": "https://www.ekn.kr/web/view.php?key=20261204022028924"
             }
           ],
           "articleCount": 2
         },
         {
-          "emoji": "🥛",
-          "title": "편의점 그릭요거트 확대",
-          "summary": "웰니스 소비 확산으로 편의점 그릭요거트 수요 급증·독립 카테고리 신설 및 자체 브랜드 출시로 시장 선점 경쟁 심화.",
+          "emoji": "🍞",
+          "title": "삼립 미각제빵소 신제품 6종",
+          "summary": "삼립이 프리미�um 베이커리 브랜드 '미각제빵소'로 간식빵·디저트·식사빵 6종을 출시하며 편의점 프리미엄 베이커리 시장 선도 지속.",
           "articleIndices": [
-            4
+            1,
+            4,
+            5
           ],
           "relatedLinks": [
             {
-              "title": "CU, 그릭요거트 매출 고성장에 독립 카테고리 신설…자체 브랜드 선봬",
-              "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215480"
+              "title": "[유통 브리핑] 삼립·동원홈푸드",
+              "url": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92179"
+            },
+            {
+              "title": "삼립, '미각제빵소' 신제품 6종 출시",
+              "url": "http://www.techholic.co.kr/news/articleView.html?idxno=223947"
             }
           ],
-          "articleCount": 1
+          "articleCount": 3
         }
       ]
     }
