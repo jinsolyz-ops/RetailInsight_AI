@@ -1,35 +1,115 @@
 {
-  "generatedAt": "2026-12-05T03:12:42.320Z",
+  "generatedAt": "2026-12-06T02:52:15.324Z",
   "summary": [
-    "CU, 그릭요거트 독립 카테고리 신설·자체 브랜드 5종 출시로 건강식 시장 공략",
-    "GS25, 크리스마스 케이크·와인 할인 경쟁으로 연말 수요 집중 공략",
-    "AI 에이전트 쇼핑 확산 속 쿠팡·네이버는 차단, G마켓·컬리는 개방 전략 분화"
+    "CU 리센느 원이 도시락 100만개 돌파, 한 달 매출 60억원 달성",
+    "편의점 셀럽 마케팅 경쟁 심화, 세븐일레븐·GS25도 연예인 협업 확대",
+    "이마트24 전통 유물 활용 '유물Z' 7종 출시, MZ 감성 차별화 전략"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🎯",
-          "title": "스타벅스 헬로키티 협업 8분 품절",
-          "summary": "스타벅스 헬로키티 한정판 상품이 8분 만에 품절되고 중고시장에서 2배 가격으로 거래되며 연말 마케팅 성공 사례로 부각.",
+          "emoji": "⭐",
+          "title": "셀럽 마케팅 경쟁",
+          "summary": "편의점 업계에서 연예인·유튜버 협업이 신상품 초기 판매 견인의 핵심 전략으로 자리잡으며 세븐일레븐·GS25·CU가 경쟁 중.",
           "articleIndices": [
-            2
+            3
           ],
           "relatedLinks": [
             {
-              "title": "8분 만에 품절, 중고시장선 두 배…스타벅스 다시 줄 세운 '헬로키티'",
-              "url": "https://n.news.naver.com/mnews/article/016/0002732944?sid=101"
+              "title": "원이 도시락 한 달도 안 돼 100만개…편의점 흥행 공식 된 '셀럽 마케팅'",
+              "url": "https://www.newsway.co.kr/news/view?ud=2026120611132012845"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "📊",
-          "title": "이마트 RMN 광고·데이터 수익화",
-          "summary": "이마트가 매장 인프라의 디지털 사이니지와 AI 기반 데이터 분석으로 광고·상품 분석 서비스를 확대하며 유통 수익원 다변화 추진.",
+          "emoji": "🎬",
+          "title": "IP 활용 연말 마케팅",
+          "summary": "영화·애니메이션·캐릭터 IP를 활용한 한정 메뉴, 굿즈, 매장 연출로 팬덤 고객층을 공략하는 전략이 확산 중.",
           "articleIndices": [
-            3
+            4
+          ],
+          "relatedLinks": [
+            {
+              "title": "영화 개봉도 안 했는데 버거 30만개 팔렸다…유통업계가 '덕후' 잡는...",
+              "url": "https://n.news.naver.com/mnews/article/022/0004180759?sid=101"
+            }
+          ],
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "name": "이커머스 트렌드",
+      "issues": [
+        {
+          "emoji": "🤖",
+          "title": "AI 에이전트 도입 신중",
+          "summary": "쿠팡·네이버 등 대형 플랫폼이 AI 에이전트 안정성 우려로 도입을 제한하는 반면, G마켓·컬리 등은 오픈AI 닷츠와 연동 개방.",
+          "articleIndices": [
+            2,
+            5
+          ],
+          "relatedLinks": [
+            {
+              "title": "30만원 안마기 10분 만에 최저가 구매…'AI 비서' 편한데 쿠팡·네이버...",
+              "url": "https://n.news.naver.com/mnews/article/016/0002733041?sid=101"
+            },
+            {
+              "title": "[이슈+]피클이 불러온 AI 에이전트 논쟁…편의와 통제 사이",
+              "url": "https://www.businessplus.kr/news/articleView.html?idxno=121005"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🛍️",
+          "title": "AI 커머스 플랫폼 개방",
+          "summary": "오픈AI 닷츠가 G마켓·올리브영·무신사·컬리 등 8개 국내 주요 버티컬 플랫폼과 공식 연동, 가격 비교·장보기 기능 제공.",
+          "articleIndices": [
+            1
+          ],
+          "relatedLinks": [
+            {
+              "title": "[AI 커머스 대전 ①] 빗장 거는 쿠팡·네이버 vs 문 여는 G마켓·컬리…...",
+              "url": "https://www.economytalk.kr/news/articleView.html?idxno=425711"
+            }
+          ],
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "name": "AI 트렌드",
+      "issues": [
+        {
+          "emoji": "🛒",
+          "title": "AI 에이전트 커머스 확산",
+          "summary": "오픈AI 닷츠 등 AI 에이전트가 국내 주요 커머스·여행 플랫폼과 연동되며 가격 비교·자동 주문 등 쇼핑 경험 혁신 중.",
+          "articleIndices": [
+            3,
+            6
+          ],
+          "relatedLinks": [
+            {
+              "title": "'패딩 골라줘' 올영·무신사 연결된 챗GPT '닷츠' 써보니 [MTN픽]",
+              "url": "https://news.mtn.co.kr/article/2026120417141559495"
+            },
+            {
+              "title": "[주간AI노트] 오픈AI '닷츠', 국내 8개사와 연동…가격 비교부터 제품...",
+              "url": "https://www.inthenews.co.kr/news/article.html?no=95479"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "📊",
+          "title": "AI 기반 데이터 수익화",
+          "summary": "이마트 등 유통사가 매장 디지털 사이니지·AI 기반 데이터 분석으로 광고·상품 추천 수익원을 다변화하는 전략 추진 중.",
+          "articleIndices": [
+            5
           ],
           "relatedLinks": [
             {
@@ -42,117 +122,28 @@
       ]
     },
     {
-      "name": "이커머스 트렌드",
-      "issues": [
-        {
-          "emoji": "🤖",
-          "title": "AI 에이전트 커머스 플랫폼 양분",
-          "summary": "쿠팡·네이버는 외부 AI 에이전트 접근을 차단하는 반면, G마켓·컬리는 피클·ChatGPT와 연동하며 AI 쇼핑 전략이 플랫폼별로 분화.",
-          "articleIndices": [
-            6,
-            10
-          ],
-          "relatedLinks": [
-            {
-              "title": "[이슈+]피클이 불러온 AI 에이전트 논쟁…편의와 통제 사이",
-              "url": "https://www.businessplus.kr/news/articleView.html?idxno=121005"
-            },
-            {
-              "title": "[AI 커머스 대전 ①] 빗장 거는 쿠팡·네이버 vs 문 여는 G마켓·컬리",
-              "url": "https://www.economytalk.kr/news/articleView.html?idxno=425711"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "💳",
-          "title": "토스 vs 네이버 결제·뉴스 격돌",
-          "summary": "토스의 안면인식 결제 확대와 네이버의 뉴스 소비 참여 기능 강화로 온라인 커머스 결제·정보 영역에서 경쟁 심화.",
-          "articleIndices": [
-            7
-          ],
-          "relatedLinks": [
-            {
-              "title": "토스 vs 네이버, 얼굴결제 이어 뉴스도 '격돌'",
-              "url": "https://n.news.naver.com/mnews/article/015/0005362124?sid=105"
-            }
-          ],
-          "articleCount": 1
-        }
-      ]
-    },
-    {
-      "name": "AI 트렌드",
-      "issues": [
-        {
-          "emoji": "💰",
-          "title": "AI 기반 지능형 가격 책정 확산",
-          "summary": "유통업계가 고객 소득·구매 이력 분석을 통해 개인별 맞춤 가격을 책정하는 AI 가격 차별화 전략을 시험 중.",
-          "articleIndices": [
-            2
-          ],
-          "relatedLinks": [
-            {
-              "title": "계정 따라 달라진 게임값…게임업계, 맞춤 할인 실험",
-              "url": "https://n.news.naver.com/mnews/article/011/0004689688?sid=105"
-            }
-          ],
-          "articleCount": 1
-        }
-      ]
-    },
-    {
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🥛",
-          "title": "CU 그릭요거트 독립 카테고리 신설",
-          "summary": "CU가 자체 브랜드 '그릭타임' 출시 및 신제품 5종 선보이며 그릭요거트를 독립 카테고리로 육성, 전년 대비 134.2% 성장 추진.",
+          "emoji": "🎯",
+          "title": "리센느 원이 도시락 대성공",
+          "summary": "CU가 브랜드 모델 리센느 멤버 원이와 협업한 도시락 2종으로 한 달 만에 100만개 판매, 60억원 매출 달성 및 포켓CU 신규 고객 유입 견인.",
           "articleIndices": [
-            4,
-            5
+            1,
+            2,
+            3
           ],
           "relatedLinks": [
             {
-              "title": "[MD라이프] CU, 그릭요거트 독립 카테고리 육성…자체 브랜드 5종 출시",
-              "url": "https://n.news.naver.com/mnews/article/117/0004130297?sid=103"
+              "title": "CU, 리센느 원이 도시락 100만개 돌파…한 달도 안 돼 매출 60억원",
+              "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133680"
             },
             {
-              "title": "CU, '그릭요거트' 독립 카테고리 신설···자체 브랜드 승부",
-              "url": "http://www.finomy.com/news/articleView.html?idxno=268881"
+              "title": "대세 리센느 잡은 CU '방긋'…한 달도 안 돼 도시락 매출만 60억",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=759738"
             }
           ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🏆",
-          "title": "CU, K-술 어워즈 기획전 추진",
-          "summary": "국세청과 협력하여 K-술 어워즈 수상작 기획전을 CU Bar 등에서 진행, 한국 주류 해외진출 지원 및 브랜드 가치 강화.",
-          "articleIndices": [
-            1
-          ],
-          "relatedLinks": [
-            {
-              "title": "국세청, 더현대·CU·GS25와 손잡고 K-SUUL 해외진출 지원 총력전",
-              "url": "https://www.taxtimes.co.kr/news/article.html?no=278093"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "📦",
-          "title": "BGF리테일 물류센터 자산 구조 조정",
-          "summary": "BGF리테일이 물류센터 자산을 BGF로지스에 양도하고 재임차하는 방식으로 자산 운용 효율성을 높이는 운영 구조 개선 추진.",
-          "articleIndices": [
-            2
-          ],
-          "relatedLinks": [
-            {
-              "title": "BGF리테일, 물류센터 자산 계열사에 넘기고 재임차...운영 효율화 시험",
-              "url": "http://www.popcornnews.net/news/articleView.html?idxno=142898"
-            }
-          ],
-          "articleCount": 1
+          "articleCount": 3
         }
       ]
     },
@@ -160,49 +151,39 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🎁",
-          "title": "GS25 나라사랑카드 밀키스 1+1",
-          "summary": "GS25가 12월 한 달간 나라사랑카드 결제 시 밀키스 1+1 혜택 제공으로 군 장병 고객 확보 경쟁에 참여.",
+          "emoji": "🍮",
+          "title": "세븐일레븐 일본 디저트 확대",
+          "summary": "세븐일레븐이 2년간 280만개 판매된 오하요 저지우유푸딩에 이어 커피 맛 신제품을 출시하며 해상 물류망 기반 글로벌 디저트 전략 강화.",
           "articleIndices": [
-            1
+            5
           ],
           "relatedLinks": [
             {
-              "title": "나라사랑카드 잡아라…은행권, 군 장병 미래 고객 확보 경쟁",
-              "url": "https://www.ekn.kr/web/view.php?key=20261205028458954"
+              "title": "쾌속선 105번 띄웠다…세븐일레븐, 日 오하요 푸딩 280만개 판매",
+              "url": "https://n.news.naver.com/mnews/article/092/0002448437?sid=103"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🍰",
-          "title": "세븐일레븐 성시경 프리미엄 컵라면 협업",
-          "summary": "성시경이 세븐일레븐과 협업한 3900원 프리미엄 컵라면 2종 출시로 유명인 협업 마케팅 강화 및 고가 편의점 상품 시장 공략.",
+          "emoji": "🏺",
+          "title": "이마트24 유물Z 출시",
+          "summary": "이마트24가 전통 유물을 현대적으로 재해석한 '유물Z' 7종을 출시하며 K헤리티지 트렌드를 활용한 차별화 상품 전략 추진.",
           "articleIndices": [
+            6,
             7
           ],
           "relatedLinks": [
             {
-              "title": "성시경, 세븐일레븐과 협업 출시한 3900원 컵라면 솔직 리뷰",
-              "url": "https://www.insight.co.kr/news/584782"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🌏",
-          "title": "GS25 캄보디아 진출 및 동남아 확장",
-          "summary": "GS25가 베트남·몽골에 이어 캄보디아에 진출하며 한국형 먹거리 50% 구성의 현지화 전략으로 동남아 거점 다변화.",
-          "articleIndices": [
-            3
-          ],
-          "relatedLinks": [
+              "title": "이마트24, 전통 유물에 MZ 감성 입혔다 … 차별화 상품 '유물Z' 7종 출시",
+              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93296"
+            },
             {
-              "title": "몽골 빼곡히 채운 GS25...동남아로 넓히는 무대",
-              "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131402"
+              "title": "문화유산도 상품 경쟁력…이마트24, K헤리티지에 꽂혔다",
+              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580434807863"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -210,34 +191,41 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🎂",
-          "title": "편의점 크리스마스 케이크·와인 할인전",
-          "summary": "GS25가 크리스마스 케이크를 1만8800원에 출시하고 12월 케이크·와인 매출이 월평균 대비 177.5%, 80.3% 증가하며 연말 수요 집중.",
+          "emoji": "🍨",
+          "title": "일본 냉장 디저트 열풍",
+          "summary": "세븐일레븐의 오하요 저지우유푸딩이 2년간 280만개 판매되며 SNS 인기를 바탕으로 편의점 프리미엄 디저트 시장 주도, 후속 커피 맛 신제품 출시.",
           "articleIndices": [
-            2
+            2,
+            3,
+            4
           ],
           "relatedLinks": [
             {
-              "title": "한우·딸기 반값에 케이크 1만원대…크리스마스 앞두고 유통가 할인 경쟁",
-              "url": "https://n.news.naver.com/mnews/article/022/0004180646?sid=101"
+              "title": "세븐일레븐, 日 푸딩 인기에 카페라떼 맛 추가 … 글로벌 디저트 공략",
+              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93294"
+            },
+            {
+              "title": "한국서 '280만개' 팔렸다…2030 열광한 '일본 음식' 뭐길래 [도쿄나우]",
+              "url": "https://n.news.naver.com/mnews/article/015/0005362389?sid=104"
             }
           ],
-          "articleCount": 1
+          "articleCount": 3
         },
         {
-          "emoji": "🍞",
-          "title": "삼립 미각제빵소 신제품 6종 출시",
-          "summary": "삼립이 쫀득하고 밀도 높은 식감의 디저트 신제품 6종을 편의점·마트 등 일상 유통채널에 출시하며 유행 민감 디저트 시장 공략.",
+          "emoji": "🏺",
+          "title": "전통 유물 모티브 식품",
+          "summary": "이마트24의 '유물Z' 7종이 백자청화이형연적·금동반가사유상 등 전통 유물을 포장·디자인에 활용한 빵·아이스크림·김밥으로 K헤리티지 트렌드 반영.",
           "articleIndices": [
-            1
+            10,
+            12
           ],
           "relatedLinks": [
             {
-              "title": "삼립, '미각제빵소' 신제품 6종 출시",
-              "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448190"
+              "title": "이마트24, 반가사유상·잉어연적 담은 먹거리 7종 출시",
+              "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371353"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     }
