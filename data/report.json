@@ -1,47 +1,40 @@
 {
-  "generatedAt": "2026-12-07T02:57:03.848Z",
+  "generatedAt": "2026-12-08T07:21:02.916Z",
   "summary": [
-    "CU, 간편식·냉장디저트 지원 강화로 가맹점 연 최대 828만원 지원",
-    "AI 쇼핑 에이전트 확산으로 대형 이커머스 vs 자사몰 플랫폼 정책 엇갈림",
-    "GS25, FC서울 우승 기념 한정판 협업·굿즈 할인으로 스포츠 마케팅 강화"
+    "CU, 서울 3000여 매장서 배달라이더 쉼터 운영 시작",
+    "GS25 겨울 제철 딸기 디저트 6종 출시로 시즌 상품 확대",
+    "유통업계, AI 에이전트 '대리 쇼핑' 통제 강화로 플랫폼 보호"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🎯",
-          "title": "CU 가맹점 상생안 강화",
-          "summary": "CU가 간편식·냉장디저트 신상품 도입부터 폐기까지 전 과정 지원으로 가맹점 수익성 제고에 집중, 연간 최대 828만원 지원 규모 확대.",
+          "emoji": "🛍️",
+          "title": "정답 소비 트렌드",
+          "summary": "소비자들이 AI 비교·커뮤니티 검증을 거쳐 구매하는 '정답 소비' 확산으로 유통업계가 일관된 품질과 투명한 가격 정책으로 신뢰 확보에 집중.",
           "articleIndices": [
-            1,
-            2,
-            3,
-            4
+            6
           ],
           "relatedLinks": [
             {
-              "title": "CU, 2027년 가맹점 상생안 마련…점포당 연간 최대 828만원 지원",
-              "url": "https://n.news.naver.com/mnews/article/629/0000559001?sid=101"
-            },
-            {
-              "title": "CU, 도시락·디저트 매출 키워 가맹점 수익성 높인다",
-              "url": "https://www.insight.co.kr/news/585103"
+              "title": "'정답 소비'에 지갑연다…유통·식품업계 핵심 키워드는 '변수 통제'",
+              "url": "https://www.metroseoul.co.kr/article/20261208500932"
             }
           ],
-          "articleCount": 4
+          "articleCount": 1
         },
         {
-          "emoji": "🤖",
-          "title": "AI 에이전틱 커머스 확산",
-          "summary": "소비자 대신 AI가 상품 선택·주문을 처리하는 '에이전틱 커머스' 시대 도래로 대형 플랫폼은 보안 이유로 제한, 자사몰·카페24 등은 수용하며 플랫폼 간 정책 분화.",
+          "emoji": "📹",
+          "title": "AI 카메라 고객분석",
+          "summary": "이마트와 GS25가 AI 카메라로 고객 반응을 정밀 분석하며 매장 운영 최적화 추진.",
           "articleIndices": [
-            3
+            1
           ],
           "relatedLinks": [
             {
-              "title": "'AI 쇼핑' 시대, 자사몰의 반격…대형 이커머스가 막은 AI, 카페24는 품었...",
-              "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90957"
+              "title": "제조업도 뚫렸다…LG엔솔, 사이버 공격에 글로벌 설비 중단",
+              "url": "https://n.news.naver.com/mnews/article/011/0004690526?sid=101"
             }
           ],
           "articleCount": 1
@@ -52,31 +45,31 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "👗",
-          "title": "수능 후 패션앱 가입 폭증",
-          "summary": "수능 종료 후 예비 새내기들의 패션앱 가입이 최대 77% 폭증하며, 에이블리·지그재그·무신사 등이 수험표 할인·AI 추천으로 신학기 수요 선점 경쟁.",
+          "emoji": "🤖",
+          "title": "AI 에이전트 쇼핑 통제",
+          "summary": "유통업계가 외부 AI의 플랫폼 접근과 '대리 쇼핑' 범위를 일제히 제한하며 자체 AI 서비스 강화로 고객 이탈 방지.",
           "articleIndices": [
-            3
+            7
           ],
           "relatedLinks": [
             {
-              "title": "[뉴스이슈&비즈] 수능 끝난 고3, 패션앱으로 몰렸다…가입자 최대 77% 폭...",
-              "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82358"
+              "title": "[AI 커머스 대전 ②] 'AI 비서가 장보는 시대 온다'… 쇼핑 환경 어떻게 바뀌나",
+              "url": "https://www.economytalk.kr/news/articleView.html?idxno=425712"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "💄",
-          "title": "G마켓 뷰티 버티컬 전략",
-          "summary": "G마켓이 2027년 1분기 뷰티 버티컬 론칭으로 상품 탐색부터 AI 개인화 추천까지 통합 서비스 제공, 상생페스티벌 누적 거래액 1조3000억 돌파.",
+          "emoji": "🎁",
+          "title": "아모레몰 겨울 세일",
+          "summary": "아모레퍼시픽이 공식 온라인몰에서 영국 패션 브랜드 헌터와 협업한 84종 상품으로 겨울 세일 페스타 진행.",
           "articleIndices": [
-            6
+            5
           ],
           "relatedLinks": [
             {
-              "title": "G마켓, '상생페스티벌' 누적 거래액 1조3000억 돌파",
-              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091796"
+              "title": "[뉴스이슈앤비즈] 공장 올스톱 비화 LG엔솔 사이버공격…미국 합작공장",
+              "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82403"
             }
           ],
           "articleCount": 1
@@ -88,45 +81,33 @@
       "issues": [
         {
           "emoji": "🛒",
-          "title": "AI 쇼핑 에이전트 정책 분화",
-          "summary": "OpenAI 닷츠 등 AI 에이전트의 자동 주문 서비스 확산으로 쿠팡·네이버는 개인정보·안정성 이유로 차단, 소규모 플랫폼은 수용하며 유통업계 정책 엇갈림 심화.",
+          "title": "AI 쇼핑 어시스턴트",
+          "summary": "현대홈쇼핑이 현대H몰에 자체 개발 대화형 AI 서비스 'AI 쇼핑 어시스턴트' 오픈하며 자체 AI 역량 강화.",
           "articleIndices": [
-            1,
-            2,
-            4
+            3
           ],
           "relatedLinks": [
             {
-              "title": "\"10분 만에 최저가 구매\"…편한 'AI 비서' 쿠팡·네이버는 왜 막을...",
-              "url": "https://n.news.naver.com/mnews/article/016/0002733450?sid=101"
-            },
-            {
-              "title": "AI가 상품 고르는 시대…유통업계 '빗장 전략' 통할까",
-              "url": "https://n.news.naver.com/mnews/article/119/0003163159?sid=101"
+              "title": "유통업계, 대화형 AI 서비스 'AI 쇼핑 어시스턴트' 오픈·'전국 소상공인 브랜드 페어' 진행",
+              "url": "https://www.wsobi.com/news/articleView.html?idxno=400270"
             }
           ],
-          "articleCount": 3
+          "articleCount": 1
         },
         {
-          "emoji": "🎯",
-          "title": "세븐일레븐 AI 진열 최적화",
-          "summary": "세븐일레븐 플래그십 매장의 AI 기반 진열 최적화로 매출 50%, 거래 건수 106% 증가 달성, 산업 안전 AI 실증 협약으로 확대 추진.",
+          "emoji": "💄",
+          "title": "K뷰티 AI 인재 영입",
+          "summary": "K뷰티 기업들이 AI 개발부터 글로벌 사업 운영까지 AI 네이티브 인재를 직접 모집하며 AI 기반 고객 관리 시스템 구축.",
           "articleIndices": [
-            6,
-            7,
-            9
+            7
           ],
           "relatedLinks": [
             {
-              "title": "딥핑소스, SK 계열사 2곳과 실증 사업…개인정보 가리고 안전사고 위험...",
-              "url": "https://n.news.naver.com/mnews/article/243/0000106820?sid=105"
-            },
-            {
-              "title": "딥핑소스, SK에코플랜트·SK이노베이션과 산업 안전 AI 실증 협약",
-              "url": "https://n.news.naver.com/mnews/article/092/0002448511?sid=105"
+              "title": "K뷰티, AI 인재 직접 모신다…개발부터 글로벌 사업 운영까지 'AI 네이티브' 영입",
+              "url": "https://n.news.naver.com/mnews/article/030/0003494594?sid=101"
             }
           ],
-          "articleCount": 3
+          "articleCount": 1
         }
       ]
     },
@@ -134,22 +115,24 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "💜",
-          "title": "CU 간편식·디저트 상생 강화",
-          "summary": "CU가 간편식과 냉장디저트를 편의점 핵심 카테고리로 선정, 신상품 도입·순환·폐기 전 과정 지원으로 가맹점 수익성 개선 및 경쟁력 강화 추진.",
+          "emoji": "🚴",
+          "title": "배달라이더 쉼터 운영",
+          "summary": "CU가 서울시와 배달의민족과 협력해 서울 시내 3000여 매장을 겨울철 배달라이더 쉼터로 운영하며 사회적 책임 강화.",
           "articleIndices": [
             1,
-            2,
-            3,
-            4
+            2
           ],
           "relatedLinks": [
             {
-              "title": "신상품 도입부터 폐기까지…CU, 가맹점에 연 최대 828만원 지원",
-              "url": "https://n.news.naver.com/mnews/article/031/0001081687?sid=101"
+              "title": "추울 땐 편의점에서 잠시 쉬세요…CU 3000여곳에서 '라이더 쉼터' 운영",
+              "url": "https://n.news.naver.com/mnews/article/022/0004181478?sid=102"
+            },
+            {
+              "title": "[함께가자 우리ESG] 배달의민족, 서울 CU 3000여곳 라이더 쉼터 운영…겨울철 배달라이더 보호",
+              "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142032"
             }
           ],
-          "articleCount": 4
+          "articleCount": 2
         }
       ]
     },
@@ -157,39 +140,51 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "⚽",
-          "title": "GS25 FC서울 우승 기념 캠페인",
-          "summary": "GS25가 FC서울 우승 기념 한정판 협업 상품 출시 및 공식 굿즈 70여 종에 GS페이 결제 시 20% 할인 행사로 스포츠 마케팅 강화.",
+          "emoji": "🎁",
+          "title": "GS25 크리스마스 상품권",
+          "summary": "기업은행이 크리스마스 적금 이벤트 경품으로 GS25 모바일 상품권 5000원권을 1225명에게 증정하는 협력 마케팅 진행.",
           "articleIndices": [
             1,
-            2,
-            3,
-            4,
+            2
+          ],
+          "relatedLinks": [
+            {
+              "title": "기업은행, 크리스마스 선물은 '두 자릿수 금리'…적금 이벤트 실시",
+              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305701"
+            },
+            {
+              "title": "[뉴스워커_IBK기업은행] 20일 출석체크하면 연 12.25%…최고 연 13.75% 적금",
+              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518533"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🌟",
+          "title": "세븐일레븐 SNS 트렌드 상품",
+          "summary": "세븐일레븐이 30대 초반 MD 중심으로 월간 트렌드 리포트를 제작해 SNS 화제 상품을 신속하게 편의점 상품으로 개발·출시.",
+          "articleIndices": [
             5
           ],
           "relatedLinks": [
             {
-              "title": "롯데GRS 하이트진로 풀무원 外(유통家 이모저모)",
-              "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085798"
-            },
-            {
-              "title": "[굿모닝! 7일 유통가 소식] 롯데그룹·쿠팡이츠·BBQ·이디야커피·한샘...",
-              "url": "https://www.goodkyung.com/news/articleView.html?idxno=294258"
+              "title": "[알쏭달쏭Y] SNS 뜨자마자 편의점에?…빛의 속도로 나오는 신상품 비결",
+              "url": "https://theviewers.co.kr/View.aspx?No=4348847"
             }
           ],
-          "articleCount": 5
+          "articleCount": 1
         },
         {
-          "emoji": "🎨",
-          "title": "이마트24 '유물Z' 신상품 출시",
-          "summary": "이마트24가 국내 전통 유물의 역사적 가치에 현대적 감각을 더한 차별화 상품 '유물Z' 7종 출시로 문화 마케팅 강화.",
+          "emoji": "🌏",
+          "title": "이마트24 캄보디아 확장",
+          "summary": "이마트24가 캄보디아 점포를 확대하는 가운데 GS25도 현지 시장 진출로 선점 효과가 시험대에 오름.",
           "articleIndices": [
-            11
+            3
           ],
           "relatedLinks": [
             {
-              "title": "[Weekly 편의점] CU·GS25·세븐일레븐·이마트24",
-              "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821058"
+              "title": "캄보디아 점포 늘리는 이마트24…GS25 가세에 선점 효과 시험대",
+              "url": "https://n.news.naver.com/mnews/article/092/0002448732?sid=103"
             }
           ],
           "articleCount": 1
@@ -200,21 +195,21 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍬",
-          "title": "스키틀즈·RTB 크로와상 신상",
-          "summary": "한국마즈 '스키틀즈 클라우즈' 아시아 최초 출시 및 삼양사 'RTB 크로와상' 출시로 편의점·대형마트 신상품 라인업 확대, 온·오프라인 동시 판매 전개.",
+          "emoji": "🍓",
+          "title": "GS25 딸기 디저트 시즌",
+          "summary": "GS25가 겨울 제철 딸기를 활용한 디저트 6종을 출시하며 시즌 상품 확대로 편의점 디저트 시장 공략.",
           "articleIndices": [
-            4,
-            5
+            1,
+            3
           ],
           "relatedLinks": [
             {
-              "title": "한국마즈, 아시아 최초 '스키틀즈 클라우즈' 출시…젤리 라인업 확대",
-              "url": "http://www.metroseoul.co.kr/article/20261207500193"
+              "title": "연말 소비 잡는 유통가… 소상공인 판로부터 겨울 디저트까지",
+              "url": "https://www.pressman.kr/news/articleView.html?idxno=104890"
             },
             {
-              "title": "한국마즈, '스키틀즈 클라우즈'→삼양사, 'RTB 크로와상' 출시",
-              "url": "https://www.slist.kr/news/articleView.html?idxno=787769"
+              "title": "GS25, 겨울 제철 딸기 디저트 6종 출시…시즌 상품 확대",
+              "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091244"
             }
           ],
           "articleCount": 2
