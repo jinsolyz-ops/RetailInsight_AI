@@ -1,46 +1,45 @@
 {
-  "generatedAt": "2026-12-09T06:16:29.608Z",
+  "generatedAt": "2026-12-10T10:03:14.685Z",
   "summary": [
-    "CU, 배달라이더 쉼터 3000곳 운영으로 사회공헌 마케팅 강화",
-    "GS25 셰프 협업 상품 2000만개 돌파, 프리미엄 편의점 전략 성공",
-    "세븐일레븐 헬로키티 굿즈로 캐릭터 상품 매출 350% 증가 달성"
+    "AI 에이전트 커머스 도입으로 무신사·올리브영·컬리 vs 쿠팡·네이버 진영 갈등 심화",
+    "CU 자체 와인 브랜드 550만병 판매 돌파, 연말 신제품 2종 출시로 프리미엄 전략 강화",
+    "이마트24·세븐일레븐 K-헤리티지·겨울 디저트 신상 경쟁, GS25는 셰프 협업 간편식으로 대응"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "❄️",
-          "title": "이상고온 맞춘 계절 마케팅 전환",
-          "summary": "편의점들이 겨울철 이상고온에 대응해 아이스크림·냉면 등 여름 상품 판매를 확대하며 기존 계절 마케팅 공식을 탈피하는 추세.",
+          "emoji": "🤖",
+          "title": "AI 에이전트 커머스 진영 분열",
+          "summary": "무신사·올리브영·컬리는 AI 에이전트 도입으로 고객 구매액 증대를 노리는 반면, 쿠팡·네이버는 보안·안정성 이유로 접근을 제한하며 이커머스 업계가 양분되는 추세.",
           "articleIndices": [
             2,
-            4,
-            8
+            5
           ],
           "relatedLinks": [
             {
-              "title": "한겨울에 매출 30% 늘어난 아이스크림...엘니뇨가 바꾼 겨울 식탁",
-              "url": "https://n.news.naver.com/mnews/article/014/0005616627?sid=101"
+              "title": "쿠팡·네이버 빗장, G마켓·무신사 맞손...AI 에이전트가 가른 이커머스...",
+              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55743"
             },
             {
-              "title": "전례 없이 따뜻한 12월 소비 패턴도 변화...아이스크림 매출 오르고 핫팩은",
-              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518727"
+              "title": "무신사·올리브영·컬리…AI비서 손잡는 유통가",
+              "url": "https://n.news.naver.com/mnews/article/015/0005364372?sid=101"
             }
           ],
-          "articleCount": 3
+          "articleCount": 2
         },
         {
-          "emoji": "🤖",
-          "title": "AI 추천 채널 활용한 신규 고객 확보",
-          "summary": "유통업계가 쿠팡·네이버 등 외부 AI 플랫폼을 마케팅 채널로 활용해 기존 방식으로 접근 어려웠던 잠재 고객을 확보하는 전략 추진 중.",
+          "emoji": "❄️",
+          "title": "편의점 계절 상품 경쟁 심화",
+          "summary": "크리스마스 대목 앞두고 편의점들이 핫팩 대신 아이스크림·디저트 판매에 집중하며 계절 소비 트렌드 변화에 대응.",
           "articleIndices": [
-            9
+            4
           ],
           "relatedLinks": [
             {
-              "title": "\"AI 추천이 곧 매출\"…새 판로 찾는 유통업계, 쿠팡·네이버는 '독자 정책'",
-              "url": "https://n.news.naver.com/mnews/article/117/0004131835?sid=103"
+              "title": "[아주경제 오늘의 뉴스 종합] 개인 넘어 기업으로, VDI도 무력화...",
+              "url": "https://www.ajunews.com/view/20261208211910990"
             }
           ],
           "articleCount": 1
@@ -51,39 +50,45 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "🔐",
-          "title": "AI 에이전트 차단 확산",
-          "summary": "네이버·쿠팡 등 주요 이커머스 플랫폼이 AI 에이전트의 로그인 연동을 제한하거나 차단하는 정책을 펼치며 보안·서비스 안정성 우려 반영.",
+          "emoji": "🚫",
+          "title": "AI 에이전트 서비스 차단 확산",
+          "summary": "쿠팡·네이버·여행업계 등이 AI 에이전트의 자동 거래 기능을 보안·서비스 안정성 이유로 차단하면서 규제 논의 가속화.",
           "articleIndices": [
-            2,
-            3
+            1,
+            4,
+            5
           ],
           "relatedLinks": [
-            {
-              "title": "[피클發 AI 에이전트 전쟁] ①국내외 5개사 격돌… 플랫폼은 '빗장'",
-              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081242072080412"
-            },
             {
               "title": "'AI 비서 대리 예약 안 됩니다'…여행업계, 잇따라 빗장 걸었다",
               "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091345"
+            },
+            {
+              "title": "[피클發 AI 에이전트 전쟁] ①국내외 5개사 격돌… 플랫폼은 '빗장'",
+              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081242072080412"
             }
           ],
-          "articleCount": 2
+          "articleCount": 3
         },
         {
-          "emoji": "🛍️",
-          "title": "프리미엄 가전 온라인 채널 확대",
-          "summary": "프리미�um 가전이 종합 이커머스·포털 쇼핑 플랫폼에서 디자인과 기능성을 강조한 마케팅으로 온라인 판매 비중을 확대 중.",
+          "emoji": "📊",
+          "title": "O2O 성장, 버티컬커머스 약세",
+          "summary": "2026년 BC카드 결제 데이터에서 O2O 서비스는 결제액·건수 모두 증가한 반면 배달·버티컬커머스는 감소세를 보이며 온라인 소비 구조 변화.",
           "articleIndices": [
-            1
+            9,
+            10
           ],
           "relatedLinks": [
             {
-              "title": "[가전 트렌드] 쿠쿠, 본격 난방철 맞아 가습기 2종·온열 토퍼 제안",
-              "url": "https://www.ibabynews.com/news/articleView.html?idxno=157795"
+              "title": "온라인 소비 분석 ②: O2O 결제액 6% 늘고 배달·버티컬커머스는 감소…",
+              "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204148"
+            },
+            {
+              "title": "온라인 소비 분석 ①: 온라인 결제 72% '기타e커머스·종합커머스' 집중",
+              "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204147"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -91,36 +96,16 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "💬",
-          "title": "챗GPT 광고 플랫폼 연동 본격화",
-          "summary": "카페24가 자사 D2C 쇼핑몰에 챗GPT 광고 서비스를 연동해 AI를 통한 상품 탐색·비교 소비자 증가에 대응하는 커머스 인프라 혁신 추진.",
+          "emoji": "🔐",
+          "title": "유통업계 개인정보 유출 사고 증가",
+          "summary": "롯데온 714만명, 코웨이 8만명 등 유통업계에서 개인정보 유출 사고가 잇따르며 보안 이슈 대두.",
           "articleIndices": [
-            6,
-            7
+            2
           ],
           "relatedLinks": [
             {
-              "title": "카페24 쇼핑몰서 챗GPT 광고 바로 집행한다",
-              "url": "https://n.news.naver.com/mnews/article/030/0003495042?sid=101"
-            },
-            {
-              "title": "[TOP's Pick] [전자·IT] 삼성전자, AI 네트워크 활용해 피지컬 AI 실증 外",
-              "url": "https://www.topdaily.kr/articles/113396"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🎯",
-          "title": "AI 엔진 활용한 크로스보더 상품 기획",
-          "summary": "크로스보더 커머스 기업이 자체 AI 엔진으로 크리에이터 계정을 분석해 제품 기획·마케팅을 최적화하며 미국 아마존 톱10 진입 성과 달성.",
-          "articleIndices": [
-            8
-          ],
-          "relatedLinks": [
-            {
-              "title": "'31위→13위' 美 아마존 톱10 문 두드리는 넉 달 차 K-패치…'4126만 뷰가",
-              "url": "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403056"
+              "title": "롯데온 714만명·코웨이 8만명…유통업계 개인정보 유출 '들불'",
+              "url": "https://www.mediapen.com/news/view/1143988"
             }
           ],
           "articleCount": 1
@@ -131,51 +116,36 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🤝",
-          "title": "배달라이더 쉼터 3000곳 운영",
-          "summary": "CU가 배달의민족·우아한청년들과 협력해 서울 시내 3000여 곳 편의점을 배달라이더 쉼터로 운영하며 사회공헌 마케팅 강화.",
+          "emoji": "🍷",
+          "title": "자체 와인 브랜드 550만병 돌파",
+          "summary": "CU의 자체 와인 브랜드 '음mmm!'이 누적 판매량 550만병을 넘어서며 연말 신제품 2종(리슬링·피노누아) 출시로 프리미엄 상품 라인업 강화.",
           "articleIndices": [
-            2,
-            3
+            1,
+            4
           ],
           "relatedLinks": [
             {
-              "title": "배달의민족, 서울 CU 편의점 3000여 곳 '배달라이더 쉼터' 운영...11월 '라이더 데이'",
-              "url": "https://www.thebigdata.co.kr/view.php?ud=202612090006522472d0a8833aad_23"
+              "title": "CU, 자체 와인 550만병 판매···연말 신제품 승부",
+              "url": "http://www.finomy.com/news/articleView.html?idxno=269579"
             },
             {
-              "title": "배달 중 추위 피하세요…배민, 서울 CU 3000여곳 라이더 쉼터로 운영",
-              "url": "https://n.news.naver.com/mnews/article/092/0002448774?sid=105"
+              "title": "CU, 와인 1만 원대 선택지 확대...자체 브랜드 23종으로 키웠다",
+              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142016"
             }
           ],
           "articleCount": 2
         },
         {
-          "emoji": "⭐",
-          "title": "리센느 원이 도시락 100만개 판매 돌파",
-          "summary": "CU가 아티스트 협업 도시락으로 팬덤을 넘어 일반 고객까지 확보하며 100만개 판매·매출 60억원 달성으로 차별화 전략 성공.",
+          "emoji": "🚚",
+          "title": "편의점 최초 퀵서비스 도입",
+          "summary": "CU가 편의점 업계 최초로 카카오T·생각대로 퀵과 제휴해 21일부터 전국 퀵서비스를 시작하며 배송 서비스 영역 확대.",
           "articleIndices": [
-            5
+            2
           ],
           "relatedLinks": [
             {
-              "title": "[마켓 HOT 뉴스] CU, '리센느 원이 도시락' 돌풍…100만개 판매·매출 60억",
-              "url": "http://www.bizwnews.com/news/articleView.html?idxno=154436"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "⚠️",
-          "title": "연세우유 생크림빵 식중독균 검출",
-          "summary": "CU에서 판매 중인 연세우유 생크림빵에서 식중독균이 검출되어 판매 중단 조치로 브랜드 신뢰도 타격.",
-          "articleIndices": [
-            4
-          ],
-          "relatedLinks": [
-            {
-              "title": "잘 나가던 CU 연세우유 생크림빵에 무슨 일?... '식중독균' 검출에 판매 중단",
-              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198014"
+              "title": "CU, 퀵서비스 시작…카카오T·생각대로와 제휴",
+              "url": "https://n.news.naver.com/mnews/article/030/0003495734?sid=101"
             }
           ],
           "articleCount": 1
@@ -186,60 +156,59 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "👨‍🍳",
-          "title": "GS25 셰프 협업 상품 2000만개 돌파",
-          "summary": "GS25가 넷플릭스 예능 '흑백요리사' 출연 셰프들과 협업한 상품으로 2년여 만에 2000만개 판매를 달성하며 프리미엄 편의점 전략 성공.",
+          "emoji": "🍗",
+          "title": "GS25 셰프 협업 간편식 전개",
+          "summary": "GS25가 에드워드 리 셰프와 협업한 로스트 치킨 스테이크·통닭다리 간편식 등 신제품 2종을 출시하며 고물가 시대 홈파티 수요 공략.",
           "articleIndices": [
-            1,
-            3
+            2,
+            4
           ],
           "relatedLinks": [
             {
-              "title": "GS25, 셰프 협업 상품 흥행…2000만개 팔렸다",
-              "url": "https://www.cnbizm.com/news/articleView.html?idxno=324275"
+              "title": "외식 대신 집에서…'크리스마스·연말 홈파티' 준비도 알뜰하게",
+              "url": "https://www.joongboo.com/news/articleView.html?idxno=363745068"
             },
             {
-              "title": "[굿모닝! 9일 유통가 소식] GS25·배민·bhc·콜마비앤에이치·KT&G·SK인텔",
-              "url": "https://www.goodkyung.com/news/articleView.html?idxno=294348"
+              "title": "틱톡샵, 내년 3월 한국 출범…숏폼 보며 바로 쇼핑",
+              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101249252840791"
             }
           ],
           "articleCount": 2
         },
         {
-          "emoji": "🎄",
-          "title": "세븐일레븐 헬로키티 굿즈 캐릭터 상품 350% 증가",
-          "summary": "세븐일레븐이 크리스마스 시즌 헬로키티 IP를 활용한 기획 굿즈 4종으로 올해 1~11월 캐릭터 상품 매출을 350% 증가시키며 연말 소비 공략.",
+          "emoji": "🍜",
+          "title": "세븐일레븐 성시경 협업 신상",
+          "summary": "세븐일레븐이 가수 성시경과 공동 기획한 '놀면리얼소고기육개장칼면'을 16일 출시하며 셀러브리티 협업 마케팅 강화.",
           "articleIndices": [
-            5,
+            5
+          ],
+          "relatedLinks": [
+            {
+              "title": "[오늘의 신상] 카스·롤링파스타·메가MGC커피·세븐일레븐, 겨울철 수요...",
+              "url": "http://www.kdfnews.com/news/articleView.html?idxno=192116"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🍓",
+          "title": "이마트24 K-헤리티지·딸기 디저트 신상",
+          "summary": "이마트24가 백자청화·금동반가사유상 모티브 상품과 딸기 디저트 5종을 순차 출시하며 K-헤리티지·계절 수요 동시 공략.",
+          "articleIndices": [
             7,
             8
           ],
           "relatedLinks": [
             {
-              "title": "세븐일레븐, 캐릭터 상품 매출 350% 증가…헬로키티 굿즈 확대",
-              "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198046"
+              "title": "K콘텐츠에 반한 외국인 늘더니…관심 폭발한 '뜻밖의 핫템'",
+              "url": "https://n.news.naver.com/mnews/article/015/0005364392?sid=101"
             },
             {
-              "title": "'성탄절·연말 대목 잡아라!'...유통업계, 연말연시 시즌 행사 확대",
-              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305878"
+              "title": "이마트24, 딸기 디저트 5종 선보여...겨울 디저트 수요 공략",
+              "url": "https://n.news.naver.com/mnews/article/008/0005453729?sid=101"
             }
           ],
-          "articleCount": 3
-        },
-        {
-          "emoji": "🍣",
-          "title": "이마트24 숙성회136 광고 매체 활용",
-          "summary": "이마트24가 마곡 르웨스트·이마트24 광고 매체를 통해 숙성회 전문점 브랜드 '숙성회136'을 소비자에게 노출하며 신규 입점 브랜드 마케팅 강화.",
-          "articleIndices": [
-            9
-          ],
-          "relatedLinks": [
-            {
-              "title": "숙성회136, 어종별 숙성으로 차별화…마곡·이마트24 광고로 소비자 접근",
-              "url": "https://www.itbiznews.com/news/articleView.html?idxno=234206"
-            }
-          ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -247,20 +216,25 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "겨울 디저트 수요 증가로 홈파티 미식 시장 확대",
-          "summary": "편의점들이 스타 셰프 협업 프리미엄 디저트로 집콕 송년회·홈파티 수요를 공략하며 겨울 디저트 시장 성장 주도.",
+          "emoji": "☕",
+          "title": "2027 F&B 트렌드: 대체식품·헬시플레저",
+          "summary": "삼성웰스토리가 발표한 2027년 식음 산업 9대 트렌드에서 대체식품·AI 소비자·헬시플레저가 주요 키워드로 부상.",
           "articleIndices": [
-            1,
-            2
+            11,
+            12,
+            13
           ],
           "relatedLinks": [
             {
-              "title": "'집콕' 송년회 대세…연말 홈파티 미식 수요 잡기 나선 유통가",
-              "url": "https://www.metroseoul.co.kr/article/20261209500543"
+              "title": "삼성웰스토리, 2027 F&B 키워드 선정…\"대체식품·AI 소비자\"",
+              "url": "https://n.news.naver.com/mnews/article/029/0003063883?sid=101"
+            },
+            {
+              "title": "'아아의 민족'도 커피 줄였다, 원두수입 3년만에 감소",
+              "url": "https://n.news.naver.com/mnews/article/014/0005617542?sid=101"
             }
           ],
-          "articleCount": 2
+          "articleCount": 3
         }
       ]
     }
