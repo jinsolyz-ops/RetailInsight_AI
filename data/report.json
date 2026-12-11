@@ -1,45 +1,46 @@
 {
-  "generatedAt": "2026-12-10T10:03:14.685Z",
+  "generatedAt": "2026-12-11T11:14:29.011Z",
   "summary": [
-    "AI 에이전트 커머스 도입으로 무신사·올리브영·컬리 vs 쿠팡·네이버 진영 갈등 심화",
-    "CU 자체 와인 브랜드 550만병 판매 돌파, 연말 신제품 2종 출시로 프리미엄 전략 강화",
-    "이마트24·세븐일레븐 K-헤리티지·겨울 디저트 신상 경쟁, GS25는 셰프 협업 간편식으로 대응"
+    "무신사 뷰티 오프라인 확장으로 올리브영 독주 체제 흔들기",
+    "CU 고객센터 해킹으로 개인정보 497건 유출, 유통가 보안 비상",
+    "GS25 한정선 협업 요거트 찹쌀떡 60만개 판매 돌파"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🤖",
-          "title": "AI 에이전트 커머스 진영 분열",
-          "summary": "무신사·올리브영·컬리는 AI 에이전트 도입으로 고객 구매액 증대를 노리는 반면, 쿠팡·네이버는 보안·안정성 이유로 접근을 제한하며 이커머스 업계가 양분되는 추세.",
+          "emoji": "🔥",
+          "title": "무신사 뷰티 오프라인 공략",
+          "summary": "무신사가 홍대·성수에 대형 뷰티 전문매장을 연이어 개설하며 온·오프라인 통합 전략으로 올리브영의 독주 체제에 도전하고 있다.",
           "articleIndices": [
+            1,
             2,
-            5
+            7
           ],
           "relatedLinks": [
             {
-              "title": "쿠팡·네이버 빗장, G마켓·무신사 맞손...AI 에이전트가 가른 이커머스...",
-              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55743"
+              "title": "[테크M 이슈] '올리브영 독주 흔든다'…무신사 뷰티 확장에 K뷰티 소비자...",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158247"
             },
             {
-              "title": "무신사·올리브영·컬리…AI비서 손잡는 유통가",
-              "url": "https://n.news.naver.com/mnews/article/015/0005364372?sid=101"
+              "title": "K뷰티 오프라인 패권 다툼…무신사의 '외압 프레임', 올리브영의 27년 투...",
+              "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212952"
             }
           ],
-          "articleCount": 2
+          "articleCount": 3
         },
         {
-          "emoji": "❄️",
-          "title": "편의점 계절 상품 경쟁 심화",
-          "summary": "크리스마스 대목 앞두고 편의점들이 핫팩 대신 아이스크림·디저트 판매에 집중하며 계절 소비 트렌드 변화에 대응.",
+          "emoji": "✨",
+          "title": "신년 마케팅 트렌드 변화",
+          "summary": "할인 쿠폰과 신제품 일방적 홍보 중심의 기존 신년 마케팅에서 벗어나 소비자 심리와 감정에 호소하는 경험 마케팅으로 전환되고 있다.",
           "articleIndices": [
             4
           ],
           "relatedLinks": [
             {
-              "title": "[아주경제 오늘의 뉴스 종합] 개인 넘어 기업으로, VDI도 무력화...",
-              "url": "https://www.ajunews.com/view/20261208211910990"
+              "title": "\"잘 될 거야\" 기운 필요한 시대, 서점도 호텔도 점집 됐다 [비크닉]",
+              "url": "https://n.news.naver.com/mnews/article/025/0003571807?sid=101"
             }
           ],
           "articleCount": 1
@@ -50,41 +51,35 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "🚫",
-          "title": "AI 에이전트 서비스 차단 확산",
-          "summary": "쿠팡·네이버·여행업계 등이 AI 에이전트의 자동 거래 기능을 보안·서비스 안정성 이유로 차단하면서 규제 논의 가속화.",
+          "emoji": "⚔️",
+          "title": "AI 에이전트 규제 갈등",
+          "summary": "쿠팡·네이버는 AI 에이전트 서비스를 제한하는 반면 G마켓·무신사는 도입하며, 이커머스 업계가 AI 자동화 정책을 두고 양분되고 있다.",
           "articleIndices": [
-            1,
-            4,
-            5
+            4
           ],
           "relatedLinks": [
             {
-              "title": "'AI 비서 대리 예약 안 됩니다'…여행업계, 잇따라 빗장 걸었다",
-              "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091345"
-            },
-            {
-              "title": "[피클發 AI 에이전트 전쟁] ①국내외 5개사 격돌… 플랫폼은 '빗장'",
-              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081242072080412"
+              "title": "쿠팡·네이버 빗장, G마켓·무신사 맞손...AI 에이전트가 가른 이커머스...",
+              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55743"
             }
           ],
-          "articleCount": 3
+          "articleCount": 1
         },
         {
           "emoji": "📊",
           "title": "O2O 성장, 버티컬커머스 약세",
-          "summary": "2026년 BC카드 결제 데이터에서 O2O 서비스는 결제액·건수 모두 증가한 반면 배달·버티컬커머스는 감소세를 보이며 온라인 소비 구조 변화.",
+          "summary": "2026년 O2O 결제액이 6% 증가한 반면 배달과 버티컬커머스는 감소하며, 온라인 쇼핑 채널 간 성장 격차가 확대되고 있다.",
           "articleIndices": [
-            9,
-            10
+            8,
+            9
           ],
           "relatedLinks": [
             {
-              "title": "온라인 소비 분석 ②: O2O 결제액 6% 늘고 배달·버티컬커머스는 감소…",
+              "title": "온라인 소비 분석 ②: O2O 결제액 6% 늘고 배달·버티컬커머스는 감소…...",
               "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204148"
             },
             {
-              "title": "온라인 소비 분석 ①: 온라인 결제 72% '기타e커머스·종합커머스' 집중",
+              "title": "온라인 소비 분석 ①: 온라인 결제 72% '기타e커머스·종합커머스' 집...",
               "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204147"
             }
           ],
@@ -96,16 +91,31 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🔐",
-          "title": "유통업계 개인정보 유출 사고 증가",
-          "summary": "롯데온 714만명, 코웨이 8만명 등 유통업계에서 개인정보 유출 사고가 잇따르며 보안 이슈 대두.",
+          "emoji": "🤖",
+          "title": "AI 에이전트 유통 제한",
+          "summary": "신라면세점, 무신사 등 유통업체들이 사용자 대신 업무를 수행하는 AI 에이전트 활용을 제한하는 선제적 차단 움직임을 보이고 있다.",
           "articleIndices": [
-            2
+            5
           ],
           "relatedLinks": [
             {
-              "title": "롯데온 714만명·코웨이 8만명…유통업계 개인정보 유출 '들불'",
-              "url": "https://www.mediapen.com/news/view/1143988"
+              "title": "신라면세점, AI 에이전트 제한 조치…'선제적 차단'",
+              "url": "https://n.news.naver.com/mnews/article/422/0000935418?sid=101"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🎯",
+          "title": "11번가 메타 협력 AI 커머스",
+          "summary": "11번가가 메타와 손잡고 AI 기반 상품 추천과 구매 편의성을 강화하며, 이커머스 경쟁축을 가격·배송에서 AI 기술로 확대하고 있다.",
+          "articleIndices": [
+            3
+          ],
+          "relatedLinks": [
+            {
+              "title": "'앱 밖에서 고객 찾는다' 11번가, 메타와 손잡고 AI 커머스 영토 확장",
+              "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196152"
             }
           ],
           "articleCount": 1
@@ -116,39 +126,26 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🍷",
-          "title": "자체 와인 브랜드 550만병 돌파",
-          "summary": "CU의 자체 와인 브랜드 '음mmm!'이 누적 판매량 550만병을 넘어서며 연말 신제품 2종(리슬링·피노누아) 출시로 프리미엄 상품 라인업 강화.",
+          "emoji": "🚨",
+          "title": "CU 고객센터 해킹 사고",
+          "summary": "CU 고객센터 시스템이 외부 비정상 접근으로 해킹되어 고객 개인정보 497건(이름, 휴대전화, 이메일)이 유출되었으며, BGF리테일이 보안 강화에 나섰다.",
           "articleIndices": [
             1,
+            2,
+            3,
             4
           ],
           "relatedLinks": [
             {
-              "title": "CU, 자체 와인 550만병 판매···연말 신제품 승부",
-              "url": "http://www.finomy.com/news/articleView.html?idxno=269579"
+              "title": "CU 고객센터 해킹…개인정보 497건 유출",
+              "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546843"
             },
             {
-              "title": "CU, 와인 1만 원대 선택지 확대...자체 브랜드 23종으로 키웠다",
-              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142016"
+              "title": "생크림빵 식중독균 검출 이어 고객정보 497건 유출... CU 잇단 사고",
+              "url": "http://www.ttlnews.com/news/articleView.html?idxno=3171853"
             }
           ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🚚",
-          "title": "편의점 최초 퀵서비스 도입",
-          "summary": "CU가 편의점 업계 최초로 카카오T·생각대로 퀵과 제휴해 21일부터 전국 퀵서비스를 시작하며 배송 서비스 영역 확대.",
-          "articleIndices": [
-            2
-          ],
-          "relatedLinks": [
-            {
-              "title": "CU, 퀵서비스 시작…카카오T·생각대로와 제휴",
-              "url": "https://n.news.naver.com/mnews/article/030/0003495734?sid=101"
-            }
-          ],
-          "articleCount": 1
+          "articleCount": 4
         }
       ]
     },
@@ -156,59 +153,59 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🍗",
-          "title": "GS25 셰프 협업 간편식 전개",
-          "summary": "GS25가 에드워드 리 셰프와 협업한 로스트 치킨 스테이크·통닭다리 간편식 등 신제품 2종을 출시하며 고물가 시대 홈파티 수요 공략.",
+          "emoji": "🍰",
+          "title": "GS25 한정선 협업 디저트",
+          "summary": "GS25가 한정선과 협업한 '요거트 찹쌀떡'이 사전 판매 400개 15분 완판, 출시 1개월 만에 60만개 판매를 돌파하며 편의점 디저트 시장 강자로 부상했다.",
+          "articleIndices": [
+            1,
+            3
+          ],
+          "relatedLinks": [
+            {
+              "title": "[조기자의 잇템 췍] 3900원으로 즐기는 한정선…GS25 요거트 찹쌀떡 맛은",
+              "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52065"
+            },
+            {
+              "title": "후식 서러움 털어낸 '매출 효자'…편의점도 백화점도 '디저트 잡아라'",
+              "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329696"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🌾",
+          "title": "GS25 부여 굿뜨래 상생협력",
+          "summary": "GS리테일이 부여 굿뜨래 농산물 매입을 확대하고 GS25·GS THE FRESH 전국 유통망을 활용해 지역 농산물 판매를 지원하는 상생 협력을 추진 중이다.",
           "articleIndices": [
             2,
             4
           ],
           "relatedLinks": [
             {
-              "title": "외식 대신 집에서…'크리스마스·연말 홈파티' 준비도 알뜰하게",
-              "url": "https://www.joongboo.com/news/articleView.html?idxno=363745068"
+              "title": "[위클리오늘] 이마트, GS리테일(12.11)",
+              "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805312"
             },
             {
-              "title": "틱톡샵, 내년 3월 한국 출범…숏폼 보며 바로 쇼핑",
-              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101249252840791"
+              "title": "[기업ESG 포인트] GS리테일 부여 굿뜨레 농산물 상생지원, BBQ 철원 민통...",
+              "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329691"
             }
           ],
           "articleCount": 2
         },
         {
-          "emoji": "🍜",
-          "title": "세븐일레븐 성시경 협업 신상",
-          "summary": "세븐일레븐이 가수 성시경과 공동 기획한 '놀면리얼소고기육개장칼면'을 16일 출시하며 셀러브리티 협업 마케팅 강화.",
+          "emoji": "🎬",
+          "title": "세븐일레븐 쯔위 앰버서더",
+          "summary": "트와이스 쯔위가 세븐&아이 홀딩스 대만 세븐일레븐 앰버서더로 선정되어 화보·영상 콘텐츠를 통한 브랜드 마케팅을 전개하고 있다.",
           "articleIndices": [
-            5
+            6
           ],
           "relatedLinks": [
             {
-              "title": "[오늘의 신상] 카스·롤링파스타·메가MGC커피·세븐일레븐, 겨울철 수요...",
-              "url": "http://www.kdfnews.com/news/articleView.html?idxno=192116"
+              "title": "트와이스 쯔위, OWNDAYS 안경 착용샷 공개",
+              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299098"
             }
           ],
           "articleCount": 1
-        },
-        {
-          "emoji": "🍓",
-          "title": "이마트24 K-헤리티지·딸기 디저트 신상",
-          "summary": "이마트24가 백자청화·금동반가사유상 모티브 상품과 딸기 디저트 5종을 순차 출시하며 K-헤리티지·계절 수요 동시 공략.",
-          "articleIndices": [
-            7,
-            8
-          ],
-          "relatedLinks": [
-            {
-              "title": "K콘텐츠에 반한 외국인 늘더니…관심 폭발한 '뜻밖의 핫템'",
-              "url": "https://n.news.naver.com/mnews/article/015/0005364392?sid=101"
-            },
-            {
-              "title": "이마트24, 딸기 디저트 5종 선보여...겨울 디저트 수요 공략",
-              "url": "https://n.news.naver.com/mnews/article/008/0005453729?sid=101"
-            }
-          ],
-          "articleCount": 2
         }
       ]
     },
@@ -216,25 +213,19 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "☕",
-          "title": "2027 F&B 트렌드: 대체식품·헬시플레저",
-          "summary": "삼성웰스토리가 발표한 2027년 식음 산업 9대 트렌드에서 대체식품·AI 소비자·헬시플레저가 주요 키워드로 부상.",
+          "emoji": "⚠️",
+          "title": "CU 연세우유 생크림빵 식중독",
+          "summary": "CU 인기 디저트 '연세우유 우유생크림빵'에서 식중독 원인균 황색포도상구균이 검출되어 판매 중단 및 전량 회수 조치가 이루어졌다.",
           "articleIndices": [
-            11,
-            12,
-            13
+            4
           ],
           "relatedLinks": [
             {
-              "title": "삼성웰스토리, 2027 F&B 키워드 선정…\"대체식품·AI 소비자\"",
-              "url": "https://n.news.naver.com/mnews/article/029/0003063883?sid=101"
-            },
-            {
-              "title": "'아아의 민족'도 커피 줄였다, 원두수입 3년만에 감소",
-              "url": "https://n.news.naver.com/mnews/article/014/0005617542?sid=101"
+              "title": "CU, '연세우유 생크림빵' 식중독균 검출... 판매 중단·전량 회수",
+              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198031"
             }
           ],
-          "articleCount": 3
+          "articleCount": 1
         }
       ]
     }
