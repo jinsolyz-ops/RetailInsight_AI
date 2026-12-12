@@ -1,46 +1,40 @@
 {
-  "generatedAt": "2026-12-11T11:14:29.011Z",
+  "generatedAt": "2026-12-12T11:34:56.611Z",
   "summary": [
-    "무신사 뷰티 오프라인 확장으로 올리브영 독주 체제 흔들기",
-    "CU 고객센터 해킹으로 개인정보 497건 유출, 유통가 보안 비상",
-    "GS25 한정선 협업 요거트 찹쌀떡 60만개 판매 돌파"
+    "CU, 팬덤 마케팅으로 도시락 100만개 판매 돌풍",
+    "무신사 뷰티 오프라인 확장으로 올리브영 독주 흔들기",
+    "메타 뮤즈 한국 상륙, AI 쇼핑 검색 시대 개막"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🔥",
-          "title": "무신사 뷰티 오프라인 공략",
-          "summary": "무신사가 홍대·성수에 대형 뷰티 전문매장을 연이어 개설하며 온·오프라인 통합 전략으로 올리브영의 독주 체제에 도전하고 있다.",
+          "emoji": "🎤",
+          "title": "팬덤 마케팅 100만개 판매",
+          "summary": "CU가 걸그룹 리센느 원이와 협업한 도시락으로 팬덤 기반 구매 수요를 극대화하며 기존 광고 대비 직접 구매 동기 강화.",
           "articleIndices": [
-            1,
-            2,
-            7
+            6
           ],
           "relatedLinks": [
             {
-              "title": "[테크M 이슈] '올리브영 독주 흔든다'…무신사 뷰티 확장에 K뷰티 소비자...",
-              "url": "https://www.techm.kr/news/articleView.html?idxno=158247"
-            },
-            {
-              "title": "K뷰티 오프라인 패권 다툼…무신사의 '외압 프레임', 올리브영의 27년 투...",
-              "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212952"
+              "title": "맛보다 '최애' 사진?…도시락 100만개 팔아치운 팬덤 마케팅",
+              "url": "https://n.news.naver.com/mnews/article/023/0004014977?sid=101"
             }
           ],
-          "articleCount": 3
+          "articleCount": 1
         },
         {
-          "emoji": "✨",
-          "title": "신년 마케팅 트렌드 변화",
-          "summary": "할인 쿠폰과 신제품 일방적 홍보 중심의 기존 신년 마케팅에서 벗어나 소비자 심리와 감정에 호소하는 경험 마케팅으로 전환되고 있다.",
+          "emoji": "🏪",
+          "title": "무신사 뷰티 오프라인 공략",
+          "summary": "무신사가 홍대·성수에 대형 뷰티 전문매장을 개설하며 온·오프라인 통합 전략으로 올리브영의 K뷰티 시장 독주에 도전.",
           "articleIndices": [
             4
           ],
           "relatedLinks": [
             {
-              "title": "\"잘 될 거야\" 기운 필요한 시대, 서점도 호텔도 점집 됐다 [비크닉]",
-              "url": "https://n.news.naver.com/mnews/article/025/0003571807?sid=101"
+              "title": "[테크M 이슈] '올리브영 독주 흔든다'…무신사 뷰티 확장에 K뷰티 소비자...",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158247"
             }
           ],
           "articleCount": 1
@@ -51,39 +45,19 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "⚔️",
-          "title": "AI 에이전트 규제 갈등",
-          "summary": "쿠팡·네이버는 AI 에이전트 서비스를 제한하는 반면 G마켓·무신사는 도입하며, 이커머스 업계가 AI 자동화 정책을 두고 양분되고 있다.",
+          "emoji": "⚠️",
+          "title": "지그재그 입점사 고객응대 논란",
+          "summary": "온라인 쇼핑몰 입점사의 부적절한 고객 응대가 SNS에서 화제가 되며 플랫폼 신뢰도 관리 이슈 대두.",
           "articleIndices": [
-            4
+            6
           ],
           "relatedLinks": [
             {
-              "title": "쿠팡·네이버 빗장, G마켓·무신사 맞손...AI 에이전트가 가른 이커머스...",
-              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55743"
+              "title": "손님에 'XX년아' 원색적 욕설...지그재그 입점 업체 응대 논란",
+              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=516691"
             }
           ],
           "articleCount": 1
-        },
-        {
-          "emoji": "📊",
-          "title": "O2O 성장, 버티컬커머스 약세",
-          "summary": "2026년 O2O 결제액이 6% 증가한 반면 배달과 버티컬커머스는 감소하며, 온라인 쇼핑 채널 간 성장 격차가 확대되고 있다.",
-          "articleIndices": [
-            8,
-            9
-          ],
-          "relatedLinks": [
-            {
-              "title": "온라인 소비 분석 ②: O2O 결제액 6% 늘고 배달·버티컬커머스는 감소…...",
-              "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204148"
-            },
-            {
-              "title": "온라인 소비 분석 ①: 온라인 결제 72% '기타e커머스·종합커머스' 집...",
-              "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204147"
-            }
-          ],
-          "articleCount": 2
         }
       ]
     },
@@ -92,30 +66,30 @@
       "issues": [
         {
           "emoji": "🤖",
-          "title": "AI 에이전트 유통 제한",
-          "summary": "신라면세점, 무신사 등 유통업체들이 사용자 대신 업무를 수행하는 AI 에이전트 활용을 제한하는 선제적 차단 움직임을 보이고 있다.",
+          "title": "메타 뮤즈 한국 상륙",
+          "summary": "G마켓·11번가·무신사·CJ올리브영 등 주요 유통사가 메타 뮤즈와 협력하며 AI 대화형 쇼핑 시대 개막.",
           "articleIndices": [
-            5
+            1
           ],
           "relatedLinks": [
             {
-              "title": "신라면세점, AI 에이전트 제한 조치…'선제적 차단'",
-              "url": "https://n.news.naver.com/mnews/article/422/0000935418?sid=101"
+              "title": "[카드뉴스] 메타 '뮤즈' 한국 상륙...검색창에서 AI로, 달라지는 유통업...",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158287"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🎯",
-          "title": "11번가 메타 협력 AI 커머스",
-          "summary": "11번가가 메타와 손잡고 AI 기반 상품 추천과 구매 편의성을 강화하며, 이커머스 경쟁축을 가격·배송에서 AI 기술로 확대하고 있다.",
+          "emoji": "👕",
+          "title": "무신사 AI 가상착장 기술",
+          "summary": "무신사 성수점의 AI 가상착장 솔루션이 피팅룸 대기 시간을 단축하며 AI 커머스 에이전트 기술로 협력 확대.",
           "articleIndices": [
-            3
+            5
           ],
           "relatedLinks": [
             {
-              "title": "'앱 밖에서 고객 찾는다' 11번가, 메타와 손잡고 AI 커머스 영토 확장",
-              "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196152"
+              "title": "'피팅룸 줄 서지 말고 거울 앞 3초면 끝'… 무신사 성수점 사로잡은 AI ...",
+              "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93166"
             }
           ],
           "articleCount": 1
@@ -126,26 +100,27 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🚨",
-          "title": "CU 고객센터 해킹 사고",
-          "summary": "CU 고객센터 시스템이 외부 비정상 접근으로 해킹되어 고객 개인정보 497건(이름, 휴대전화, 이메일)이 유출되었으며, BGF리테일이 보안 강화에 나섰다.",
+          "emoji": "🔒",
+          "title": "CU 고객센터 개인정보 유출",
+          "summary": "BGF리테일 CU 고객센터 시스템이 외부 해킹으로 고객 497건의 개인정보(이름·전화번호·이메일)가 유출됨.",
           "articleIndices": [
             1,
             2,
             3,
-            4
+            5,
+            6
           ],
           "relatedLinks": [
             {
-              "title": "CU 고객센터 해킹…개인정보 497건 유출",
-              "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546843"
+              "title": "CU 고객센터 문의 고객 개인정보 497건 유출",
+              "url": "https://www.vegannews.co.kr/news/article.html?no=420814"
             },
             {
-              "title": "생크림빵 식중독균 검출 이어 고객정보 497건 유출... CU 잇단 사고",
-              "url": "http://www.ttlnews.com/news/articleView.html?idxno=3171853"
+              "title": "편의점 CU도 뚫렸다... 고객 이름·휴대전화번호·이메일 주소 유출",
+              "url": "https://www.insight.co.kr/news/585892"
             }
           ],
-          "articleCount": 4
+          "articleCount": 5
         }
       ]
     },
@@ -153,56 +128,46 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "GS25 한정선 협업 디저트",
-          "summary": "GS25가 한정선과 협업한 '요거트 찹쌀떡'이 사전 판매 400개 15분 완판, 출시 1개월 만에 60만개 판매를 돌파하며 편의점 디저트 시장 강자로 부상했다.",
+          "emoji": "👨‍🍳",
+          "title": "GS25 셰프협업 2000만개 판매",
+          "summary": "GS25의 유명 셰프 협업 간편식이 출시 2년여 만에 2000만개를 돌파하며 연말 미식 수요 공략 성공.",
           "articleIndices": [
-            1,
-            3
+            1
           ],
           "relatedLinks": [
             {
-              "title": "[조기자의 잇템 췍] 3900원으로 즐기는 한정선…GS25 요거트 찹쌀떡 맛은",
-              "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52065"
-            },
-            {
-              "title": "후식 서러움 털어낸 '매출 효자'…편의점도 백화점도 '디저트 잡아라'",
-              "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329696"
+              "title": "[유통체크업] 와인부터 간편식·디저트까지… 편의점 '미식대전'",
+              "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733249"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         },
         {
-          "emoji": "🌾",
-          "title": "GS25 부여 굿뜨래 상생협력",
-          "summary": "GS리테일이 부여 굿뜨래 농산물 매입을 확대하고 GS25·GS THE FRESH 전국 유통망을 활용해 지역 농산물 판매를 지원하는 상생 협력을 추진 중이다.",
+          "emoji": "🎵",
+          "title": "세븐일레븐 성시경 라면 2탄",
+          "summary": "세븐일레븐이 성시경과의 첫 협업 바지락짬뽕라면 20만개 판매 성공 후 소고기 육개장 라면 2탄 출시.",
           "articleIndices": [
-            2,
             4
           ],
           "relatedLinks": [
             {
-              "title": "[위클리오늘] 이마트, GS리테일(12.11)",
-              "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805312"
-            },
-            {
-              "title": "[기업ESG 포인트] GS리테일 부여 굿뜨레 농산물 상생지원, BBQ 철원 민통...",
-              "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329691"
+              "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
+              "url": "https://n.news.naver.com/mnews/article/015/0005364996?sid=101"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         },
         {
-          "emoji": "🎬",
-          "title": "세븐일레븐 쯔위 앰버서더",
-          "summary": "트와이스 쯔위가 세븐&아이 홀딩스 대만 세븐일레븐 앰버서더로 선정되어 화보·영상 콘텐츠를 통한 브랜드 마케팅을 전개하고 있다.",
+          "emoji": "🏪",
+          "title": "이마트24 로또 판매점",
+          "summary": "이마트24 울산삼산본동점이 로또 1등 배출점으로 선정되며 편의점 복권 판매 채널로서의 위상 강화.",
           "articleIndices": [
             6
           ],
           "relatedLinks": [
             {
-              "title": "트와이스 쯔위, OWNDAYS 안경 착용샷 공개",
-              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299098"
+              "title": "로또 1254회 오늘 오후 8시 35분 추첨…1253회 1등 배출점",
+              "url": "https://www.vegannews.co.kr/news/article.html?no=420708"
             }
           ],
           "articleCount": 1
@@ -213,16 +178,31 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "⚠️",
-          "title": "CU 연세우유 생크림빵 식중독",
-          "summary": "CU 인기 디저트 '연세우유 우유생크림빵'에서 식중독 원인균 황색포도상구균이 검출되어 판매 중단 및 전량 회수 조치가 이루어졌다.",
+          "emoji": "🍰",
+          "title": "연말 디저트 신상 경쟁",
+          "summary": "편의점들이 딸기 케이크·크리스마스 케이크 등 2000~3000원대 프리미엄 디저트로 연말 소비 수요 공략.",
           "articleIndices": [
-            4
+            1
           ],
           "relatedLinks": [
             {
-              "title": "CU, '연세우유 생크림빵' 식중독균 검출... 판매 중단·전량 회수",
-              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198031"
+              "title": "[리테일 위클리] '동물복지 유정란부터 딸기 케이크까지'…유통가 연말...",
+              "url": "https://www.seoultimes.news/news/article.html?no=2000103425"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🍷",
+          "title": "편의점 와인 연말 수요 증가",
+          "summary": "CU 분석 결과 12월 와인 매출이 월평균 대비 63% 높아지며 연말 모임·술자리 증가에 따른 편의점 주류 시장 확대.",
+          "articleIndices": [
+            5
+          ],
+          "relatedLinks": [
+            {
+              "title": "[금주의 주류 신상] 2026년 12월 첫째주",
+              "url": "https://www.sommeliertimes.com/news/articleView.html?idxno=131987"
             }
           ],
           "articleCount": 1
