@@ -1,45 +1,40 @@
 {
-  "generatedAt": "2026-12-13T09:21:16.021Z",
+  "generatedAt": "2026-12-15T15:50:51.412Z",
   "summary": [
-    "CU, SNS 인기 머랭롤 2종 업계 최초 출시로 디저트 시장 선점",
-    "세븐일레븐 일본 디저트 600만개 판매·GS25 북미 고객 매출 35% 달성",
-    "BGF리테일, AI·OCR 기술로 CU 점포 위생 관리 자동화 추진"
+    "BGF리테일, AI 스마트 발주·물류 자동화로 기업혁신대상 대통령상 수상",
+    "GS25 신선강화형 매장 매출 1조원 돌파, 편의점 장보기 시장 확대",
+    "올리브영 독주 체제에 균열, 주요 이커머스 기업들 뷰티 사업 투자 확대"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🛍️",
-          "title": "유통업계 AI 활용 확대",
-          "summary": "유통업계가 AI를 활용한 와인 마케팅, 제조 현장 피지컬 AI 실증 등으로 오프라인 경험 강화 및 고객 접점 확대에 나서고 있음.",
+          "emoji": "🛒",
+          "title": "올리브영 독주 체제 균열",
+          "summary": "국내 주요 이커머스 기업들이 뷰티 사업을 핵심 성장동력으로 삼고 투자를 확대하며 올리브영의 시장 독주 체제에 균열이 생기고 있다.",
           "articleIndices": [
-            5,
-            1
+            3
           ],
           "relatedLinks": [
             {
-              "title": "추천부터 픽업까지..유통업계, AI로 와인 마케팅 강화",
-              "url": "http://www.4th.kr/news/articleView.html?idxno=2124060"
-            },
-            {
-              "title": "[DD 주간브리핑] 李 대통령 16일 페루 공식 방문",
-              "url": "https://n.news.naver.com/mnews/article/138/0002251931?sid=105"
+              "title": "[테크M 이슈] '올리브영 독주 체제에 균열 조짐'…K뷰티 유통시장 흔드...",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158366"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         },
         {
-          "emoji": "🌡️",
-          "title": "이상 기온 대응 상품 전략",
-          "summary": "12월 25도 이상 이상 고온으로 유통업계가 계절 상품 판매 변동에 대응하는 전략 조정 중.",
+          "emoji": "🧴",
+          "title": "2030세대 사우나·목욕용품 열풍",
+          "summary": "젊은 세대가 사우나 문화에 빠지면서 목욕용품 소비가 증가하고 있으며, 유통업계가 이 트렌드에 발맞춰 관련 상품 판매를 확대하고 있다.",
           "articleIndices": [
             4
           ],
           "relatedLinks": [
             {
-              "title": "'12월인데 25도?'…유통업계, '이상 기온'에 골머리",
-              "url": "https://n.news.naver.com/mnews/article/648/0000053479?sid=101"
+              "title": "[핫클릭] 사우나에 빠진 2030",
+              "url": "https://n.news.naver.com/mnews/article/422/0000936429?sid=102"
             }
           ],
           "articleCount": 1
@@ -50,16 +45,16 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "🍜",
-          "title": "온라인 음식 유행의 오프라인 영향",
-          "summary": "SNS 중심 온라인 음식 유행(봄동 가격 30% 상승)이 실제 장바구니 물가에 영향을 미치며 온·오프라인 경계 붕괴.",
+          "emoji": "🚚",
+          "title": "간편식 이커머스 경쟁 심화",
+          "summary": "쿠팡이 간편식 카테고리에서 1위를 차지하며 CU, 이마트가 뒤를 따르고 있으며, 온라인 장보기 수요 증가로 편의점과 이커머스 간 경계가 모호해지고 있다.",
           "articleIndices": [
-            2
+            5
           ],
           "relatedLinks": [
             {
-              "title": "이 모든 게 1년 사이에 일어났다…한눈에 돌아보는 2026년 주요 이슈",
-              "url": "https://www.wikitree.co.kr/articles/1182401"
+              "title": "간편식 소비자 관심 커졌다…쿠팡 1위, CU·이마트 2·3위",
+              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514077"
             }
           ],
           "articleCount": 1
@@ -71,30 +66,36 @@
       "issues": [
         {
           "emoji": "🤖",
-          "title": "AI 쇼핑 비서 경쟁 심화",
-          "summary": "G마켓·무신사 등이 ChatGPT 연동에 적극적인 반면 쿠팡·네이버는 신중한 입장으로, AI 비서 시장 진입 전략 양극화.",
+          "title": "BGF리테일 AI 리테일테크 혁신",
+          "summary": "BGF리테일이 AI 스마트 발주, 자동화 물류 시스템, 도움벨 QR 등 AI·데이터 기반 혁신으로 기업혁신대상 대통령상을 수상하며 유통업계 AI 활용 선도.",
           "articleIndices": [
-            4
+            9,
+            10,
+            11
           ],
           "relatedLinks": [
             {
-              "title": "'AI 쇼핑' 문 활짝 연 G마켓·무신사 vs 문턱 높인 쿠팡·네이버···왜",
-              "url": "https://n.news.naver.com/mnews/article/032/0003488668?sid=101"
+              "title": "BGF리테일, '기업혁신대상' 대통령상...CU 스마트 발주·물류 자동화 인...",
+              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56007"
+            },
+            {
+              "title": "BGF리테일, 제33회 기업혁신대상 '대통령상' 수상",
+              "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364398"
             }
           ],
-          "articleCount": 1
+          "articleCount": 3
         },
         {
-          "emoji": "🔐",
-          "title": "AI 자동화 공격으로 유통 보안 위협",
-          "summary": "AI를 활용한 자동화 공격으로 해킹 진입장벽이 낮아지며 유통업계 개인정보 유출 사태 증가.",
+          "emoji": "🛍️",
+          "title": "AI 기반 유통 전략 다양화",
+          "summary": "쿠팡·네이버 등 주요 플레이어들이 자체 AI 서비스 고도화에 주력하는 한편, 외부 AI 플랫폼과의 협력도 확대되며 유통업계의 AI 활용 전략이 다층화되고 있다.",
           "articleIndices": [
-            3
+            1
           ],
           "relatedLinks": [
             {
-              "title": "[유통가 보안 비상] 계좌번호·공동현관 비번까지 줄줄",
-              "url": "https://www.ajunews.com/view/20261213144354253"
+              "title": "[라지현 직썰] AI가 대신 쇼핑하는 시대, 유통의 진짜 경쟁력은",
+              "url": "https://www.ziksir.com/news/articleView.html?idxno=156951"
             }
           ],
           "articleCount": 1
@@ -105,40 +106,23 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "머랭롤 2종 업계 최초 출시",
-          "summary": "CU가 SNS 인기 디저트 머랭롤을 피스타치오·라즈베리요거트 2종으로 17일부터 순차 출시하며 편디족 공략.",
+          "emoji": "🏆",
+          "title": "CU AI 혁신 대통령상 수상",
+          "summary": "BGF리테일이 CU 편의점의 AI 스마트 발주, 자동화 물류, 도움벨 QR, 시각장애인 CU 모드 등 혁신으로 제33회 기업혁신대상 대통령상을 수상했다.",
           "articleIndices": [
             1,
             2,
-            3
+            3,
+            4,
+            5
           ],
           "relatedLinks": [
             {
-              "title": "CU, SNS 인기 디저트 '머랭롤' 2종 출시",
-              "url": "https://n.news.naver.com/mnews/article/366/0001211329?sid=101"
-            },
-            {
-              "title": "CU, 두쫀쿠 다음은 '머랭롤'⋯SNS 인기 디저트 시장 공략",
-              "url": "https://n.news.naver.com/mnews/article/031/0001083541?sid=101"
+              "title": "BGF리테일, 'AI 혁신·사회적 가치'로 제33회 기업혁신대상 대통령상…K...",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=155295"
             }
           ],
-          "articleCount": 3
-        },
-        {
-          "emoji": "⚙️",
-          "title": "AI·OCR 기술 점포 관리 자동화",
-          "summary": "BGF리테일이 AI와 OCR 기술로 CU 전국 점포의 위생 서류 검토 업무를 자동화하며 현장형 AX 확산.",
-          "articleIndices": [
-            4
-          ],
-          "relatedLinks": [
-            {
-              "title": "CU, 점포 운영부터 품질관리까지…현장형 AX 확산",
-              "url": "https://n.news.naver.com/mnews/article/030/0003496317?sid=101"
-            }
-          ],
-          "articleCount": 1
+          "articleCount": 5
         }
       ]
     },
@@ -146,46 +130,51 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "📈",
-          "title": "GS25 북미 고객 매출 35% 달성",
-          "summary": "GS25의 북미권 고객 매출 비중이 중화권과 동률 35%를 기록하며 SNS 인기 상품 조합으로 외국인 고객 확보.",
+          "emoji": "🥬",
+          "title": "GS25 신선강화형 매장 1조원 돌파",
+          "summary": "GS25의 신선강화형 매장이 올해 누적 매출 1조원을 돌파하며 편의점 시장의 성장 둔화 속에서 장보기 수요를 통한 새로운 성장 동력을 확보했다.",
           "articleIndices": [
+            1,
             2
           ],
           "relatedLinks": [
             {
-              "title": "SNS서 본 '꿀조합'에 푹…편의점 큰손 된 북미 고객",
-              "url": "https://n.news.naver.com/mnews/article/011/0004692304?sid=101"
+              "title": "GS25, 신선강화형 매장 매출 1조…장보기 수요로 성장 돌파구",
+              "url": "https://www.sentv.co.kr/article/view/sentv202612150116"
+            },
+            {
+              "title": "삼겹살·생선도 있네… 마트 넘보는 동네 편의점",
+              "url": "https://n.news.naver.com/mnews/article/023/0004015572?sid=101"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🎮",
+          "title": "세븐일레븐 게임 IP 콜라보 강화",
+          "summary": "세븐일레븐이 캐릭터 케이크 라인업 강화 및 해외 프리미엄 디저트 협업 등으로 연말 홈파티 시즌 수요를 공략하며 프리미엄 상품 전략을 강화하고 있다.",
+          "articleIndices": [
+            5
+          ],
+          "relatedLinks": [
+            {
+              "title": "'딸기도, 산타 장식도 없어요'…소박해진 성탄 케이크 '씁쓸' [글로벌 p...",
+              "url": "https://n.news.naver.com/mnews/article/215/0001276329?sid=104"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🍮",
-          "title": "세븐일레븐 일본 디저트 600만개 판매",
-          "summary": "세븐일레븐이 자체 해상 물류망을 구축해 일본 냉장·냉동 디저트 600만개를 판매하며 연말 할인 행사 진행.",
+          "emoji": "📊",
+          "title": "이마트24 데이터 기반 점포 운영",
+          "summary": "이마트24가 세븐일레븐, GS25와 함께 데이터 기반 점포 운영으로 편의점 산업의 AI·자동화 혁신에 동참하고 있다.",
           "articleIndices": [
-            8
+            7
           ],
           "relatedLinks": [
             {
-              "title": "일본 디저트 600만개 팔렸다…세븐일레븐, 연말 할인 행사",
-              "url": "https://n.news.naver.com/mnews/article/031/0001083538?sid=101"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🍓",
-          "title": "이마트24 딸기 상품 차별화 전략",
-          "summary": "이마트24가 딸기 카스테라·쫀득쿠키·아이스크림 등 딸기를 활용한 차별화 상품 5종으로 연말 홈파티 시장 공략.",
-          "articleIndices": [
-            10
-          ],
-          "relatedLinks": [
-            {
-              "title": "편의점들 연말 홈파티 식탁 전쟁…디저트 자리 두고도 경쟁 치열",
-              "url": "https://n.news.naver.com/mnews/article/003/0014380442?sid=101"
+              "title": "CU가 대통령상 받은 이유…편의점은 왜 AI와 일자리에 투자하나",
+              "url": "https://n.news.naver.com/mnews/article/022/0004183269?sid=101"
             }
           ],
           "articleCount": 1
@@ -196,19 +185,44 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🌟",
-          "title": "편의점 신상 제품 바이럴 마케팅",
-          "summary": "알바생 영상 등 SNS 콘텐츠를 통해 편의점 신상 제품이 빠르게 확산되며 입소문 기반 판매 전략 강화.",
+          "emoji": "🍰",
+          "title": "편의점 디저트 신상 경쟁 심화",
+          "summary": "CU가 머랭롤을 편의점 업계 최초로 출시하고, 세븐일레븐이 해외 인기 간식을 선보이며 연말 홈파티 시즌을 겨냥한 프리미엄 디저트 경쟁이 심화되고 있다.",
           "articleIndices": [
+            5,
             6
           ],
           "relatedLinks": [
             {
-              "title": "\"오늘 뭐 먹지?\" 알바생 영상 하나에 전국이 줄 섰다",
-              "url": "https://n.news.naver.com/mnews/article/018/0006424417?sid=101"
+              "title": "[신상브리핑] 정관장, 크라운제과, 쇼핑엔티, 동서식품, 동원F&B 뷰틱, 에...",
+              "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435056"
+            },
+            {
+              "title": "세븐일레븐, 연말 홈파티 겨냥…대만·일본 인기 간식 3종 출시",
+              "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000093754"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
+        },
+        {
+          "emoji": "🍽️",
+          "title": "홈스토랑 트렌드 확산",
+          "summary": "고물가로 외식비 부담이 커지면서 집에서 레스토랑처럼 요리를 즐기는 홈스토랑 트렌드가 확산하고 있으며, 현대백화점 식품관 2030세대 매출이 21.8% 증가했다.",
+          "articleIndices": [
+            7,
+            9
+          ],
+          "relatedLinks": [
+            {
+              "title": "'현백코어'의 힘…현대백화점 식품관 2030 매출 급증",
+              "url": "https://n.news.naver.com/mnews/article/025/0003572799?sid=101"
+            },
+            {
+              "title": "현대백화점 식품관, 2030세대 매출 21.8% 증가...전체 신장률 6배 넘어",
+              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56005"
+            }
+          ],
+          "articleCount": 2
         }
       ]
     }
