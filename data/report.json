@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T09:40:25.822Z",
+  "generatedAt": "2026-12-17T01:59:00.439Z",
   "summary": [
-    "AI 에이전트 쇼핑 확산으로 편의점·이커머스 마케팅 효과 변화 가속화",
-    "CU·GS25·세븐일레븐, 협업 주류·디저트로 프리미엄 상품 경쟁 심화",
-    "카카오·메타 등 빅테크, 편의점과 AI 커머스 연동으로 쇼핑 생태계 재편"
+    "CU 외국인 매출 50% 증가로 역대 최대 기록, 전국 확대 추세",
+    "세븐일레븐 비빔밥 AI 광고제로 참여형 마케팅 강화, K푸드 세계화 추진",
+    "AI 에이전트 쇼핑 플랫폼 확산으로 유통업계 광고·데이터 사업 기반 흔들림"
   ],
   "categories": [
     {
@@ -11,30 +11,30 @@
       "issues": [
         {
           "emoji": "🛍️",
-          "title": "편의점 신선강화·체험공간 차별화",
-          "summary": "편의점은 생활밀착형 신선식품·체험 공간으로, 쇼핑몰은 체류·문화 공간으로 포지셔닝하며 유통업계 차별화 경쟁 심화.",
+          "title": "AI 에이전트 쇼핑 혁신",
+          "summary": "AI 대화창이 소비자-기업 접점으로 이동하면서 유통업계의 광고·데이터 사업 기반이 흔들릴 전망.",
           "articleIndices": [
-            1
+            4
           ],
           "relatedLinks": [
             {
-              "title": "[동향] 달라지는 소비지도…편의점은 생활밀착·쇼핑몰은 체류·체험",
-              "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369032"
+              "title": "쇼핑부터 결제까지 파고드는 AI 에이전트…유통·카드업계 지각변동 예...",
+              "url": "https://www.ajunews.com/view/20261217094910290"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🤖",
-          "title": "AI 에이전트 쇼핑 확산의 마케팅 영향",
-          "summary": "AI 대리쇼핑 서비스 확대로 소비자 직접 탐색 과정 생략되면서 광고·충동구매 효과 감소 우려 대두.",
+          "emoji": "📱",
+          "title": "앱 경쟁 큐레이션·커뮤니티 전환",
+          "summary": "유통업계 앱이 단순 검색·할인에서 벗어나 큐레이션과 커뮤니티 결합으로 고객 체류시간 확대 경쟁.",
           "articleIndices": [
-            5
+            6
           ],
           "relatedLinks": [
             {
-              "title": "충동구매 줄고 광고 효과 '뚝'?…AI 대리쇼핑에 복잡해진 이커머스 셈...",
-              "url": "https://www.kukinews.com/article/view/kuk202612160162?mtm_campaign=naver"
+              "title": "현대百 '더현대 하이', 스마트앱어워드 최고대상…200여 곳 중 최고점",
+              "url": "https://n.news.naver.com/mnews/article/421/0009349826?sid=101"
             }
           ],
           "articleCount": 1
@@ -46,11 +46,10 @@
       "issues": [
         {
           "emoji": "💄",
-          "title": "올리브영 독주 체제 균열, K뷰티 경쟁 격화",
-          "summary": "주요 이커머스 기업들이 뷰티 사업을 핵심 성장동력으로 삼고 투자 확대하며 올리브영의 시장 지배력 약화 조짐.",
+          "title": "올리브영 독주 체제 균열",
+          "summary": "국내 주요 이커머스 기업들이 뷰티를 핵심 성장동력으로 삼으며 올리브영 독주 체제에 균열 발생.",
           "articleIndices": [
-            2,
-            4
+            3
           ],
           "relatedLinks": [
             {
@@ -58,22 +57,27 @@
               "url": "https://www.techm.kr/news/articleView.html?idxno=158366"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         },
         {
-          "emoji": "🚀",
-          "title": "AI 에이전트 플랫폼 경쟁 본격화",
-          "summary": "네이버 '버드', 카카오 '카나나', 메타 '뮤즈' 등 빅테크 AI 에이전트가 쇼핑·예약 통합 서비스로 이커머스 생태계 재편 중.",
+          "emoji": "🤖",
+          "title": "네이버 AI 에이전트 '버드' 출시",
+          "summary": "네이버의 로컬 버티컬 서비스 기반 AI 에이전트 버드가 높은 트래픽으로 광고·커머스 점유율 확대 전망.",
           "articleIndices": [
-            6
+            9,
+            10
           ],
           "relatedLinks": [
             {
-              "title": "[이슈플러스] 네이버 '버드'도 가세…AI 에이전트 경쟁 격화",
-              "url": "https://www.sentv.co.kr/article/view/sentv202612160093"
+              "title": "[클릭 e종목]'네이버, '버드'가 주가 핵심…목표가는 하향'",
+              "url": "https://n.news.naver.com/mnews/article/277/0005857600?sid=101"
+            },
+            {
+              "title": "하나증권 '네이버, AI 에이전트 버드 출시…목표가는 하향'",
+              "url": "https://www.jasm.co.kr/news/view/328445/?sc=Naver"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -81,31 +85,36 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🎨",
-          "title": "롯데, AI 디자인 전략으로 브랜드 혁신",
-          "summary": "롯데가 KAIST와 협력해 그룹 브랜드 철학에 AI 생성형 디자인을 접목하는 산학협력 확대로 AI 기반 경영 전략 추진.",
+          "emoji": "🛡️",
+          "title": "AI 해킹 공격 확산 보안 투자",
+          "summary": "AI 기반 해킹 공격 확산으로 유통·제조 업계의 보안 투자 필요성 급증, 보안주 급등.",
           "articleIndices": [
-            1
+            3,
+            7
           ],
           "relatedLinks": [
             {
-              "title": "카이스트서 '디자인' 외친 신유열… 산학협력 폭 넓히는 롯데",
-              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010006910"
+              "title": "잇단 해킹 사고에 보안株 급등…안랩 14%↑[코주부]",
+              "url": "https://n.news.naver.com/mnews/article/011/0004693807?sid=101"
+            },
+            {
+              "title": "우리만 잘하면 뭐하나…협력사 한 곳 뚫리면 30곳 '우르르' 피해",
+              "url": "https://n.news.naver.com/mnews/article/015/0005366792?sid=101"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         },
         {
-          "emoji": "🛒",
-          "title": "카카오 AI 커머스 동맹, 14개사 20개 브랜드 연동",
-          "summary": "카카오가 GS25·CU·아디다스·현대홈쇼핑 등 14개사와 AI 에이전트 연동 플랫폼 '카나나 비즈니스 커넥트' 출범으로 쇼핑·결제 생태계 확장.",
+          "emoji": "📊",
+          "title": "웰니스 트렌드 AI 데이터 검증",
+          "summary": "팀리미티드가 300만 장 영수증 분석으로 그릭요거트·디카페인 커피 등 웰니스 열풍 검증.",
           "articleIndices": [
-            4
+            9
           ],
           "relatedLinks": [
             {
-              "title": "카카오, 14개사와 AI 커머스 동맹… 쇼핑·결제 생태계 확장",
-              "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364495"
+              "title": "팀리미티드, 영수증 300만 장으로 검증한 웰니스 열풍…그릭요거트·디...",
+              "url": "https://www.venturesquare.net/1138065/"
             }
           ],
           "articleCount": 1
@@ -116,49 +125,26 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "📊",
-          "title": "BGF, CU 정착 속 그룹 성장 방정식 모색",
-          "summary": "BGF그룹이 CU를 앞세워 편의점 시장을 장악했으나 내수 시장 한계로 새로운 성장 방정식 찾는 중, 외국인 관광객 수요 활용 전략 추진.",
+          "emoji": "🌍",
+          "title": "외국인 매출 50% 증가 역대 최대",
+          "summary": "CU 외국인 결제 4000만건 돌파, 매출 50.3% 증가로 역대 최대 기록하며 전국 확대 추세.",
           "articleIndices": [
-            1
+            1,
+            2,
+            3,
+            4
           ],
           "relatedLinks": [
             {
-              "title": "[2026 유통총수 경영결산] 홍석조 BGF, CU 정착 속 그룹은 미달",
-              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317877"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🥛",
-          "title": "CU 그릭타임 라인업 확대, 웨이온과 협업",
-          "summary": "CU의 그릭요거트 브랜드 '그릭타임'이 웨이온과 협력해 스트로베리·말차 크래커 등 3종 신상품 출시로 프리미엄 요거트 시장 강화.",
-          "articleIndices": [
-            2
-          ],
-          "relatedLinks": [
+              "title": "CU, 올해 외국인 결제 4000만건 돌파…외국인 매출 50.3% 증가",
+              "url": "https://byline.network/?p=9004111222632367"
+            },
             {
-              "title": "웨이온, CU '그릭타임' 스트로베리·말차 그릭요거트 크래커 등 3종 선보...",
-              "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075379"
+              "title": "CU, 외국인 고객 4000만명 돌파…매출 전년比 50%↑",
+              "url": "https://n.news.naver.com/mnews/article/030/0003497902?sid=101"
             }
           ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "💰",
-          "title": "CU 2026년 상생안, 신상품 지원금 소폭 인상",
-          "summary": "CU가 2026년 상생안에서 신상품 도입 지원금을 180만원에서 192만원으로 인상했으나 핵심 지원 체계는 전년도 수준 유지로 점주 불만 지속.",
-          "articleIndices": [
-            3
-          ],
-          "relatedLinks": [
-            {
-              "title": "[기자수첩] 소통 없는 상생안…CU 점주들 이유 있는 한숨",
-              "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52144"
-            }
-          ],
-          "articleCount": 1
+          "articleCount": 4
         }
       ]
     },
@@ -166,51 +152,61 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🍺",
-          "title": "GS25, 역전할머니맥주 협업 '할맥 시리즈' 출시",
-          "summary": "GS25가 소비자 인기 브랜드 역전할머니맥주와 협업해 캔 형태의 '할맥 시리즈' 2종 단독 출시로 주류 상품 경쟁력 강화.",
+          "emoji": "💳",
+          "title": "GS25 전 품목 20% 할인 카드 프로모션",
+          "summary": "KB국민카드 '바로할인' 14만명 돌파 기념으로 GS25 전 품목 20% 할인 행사 진행.",
           "articleIndices": [
-            1
+            1,
+            2
           ],
           "relatedLinks": [
             {
-              "title": "GS25, 역전할머니맥주 인기 주류 캔에 담은 '할맥 시리즈' 2종 선봬",
-              "url": "https://www.tournews21.com/news/articleView.html?idxno=150573"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🌍",
-          "title": "세븐일레븐, 글로벌 소싱 상품 경쟁력 강화",
-          "summary": "세븐일레븐이 대만·일본 인기 간식과 캐릭터 IP 협업 상품으로 글로벌 유통망을 활용한 차별화 전략 추진, 최근 3년간 약 270종 출시.",
-          "articleIndices": [
-            6
-          ],
-          "relatedLinks": [
-            {
-              "title": "[2026 유통 결산] 오프라인 유통업계 실적 회복…백화점·마트·편의점 ...",
-              "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372232"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🥃",
-          "title": "이마트24, 프리미엄 증류식 소주 단독 판매·체질 개선",
-          "summary": "이마트24가 프리미엄 소주 '소주한잔 26도' 편의점 단독 판매 및 딸기 디저트 5종 출시로 수익성 중심 체질 개선에 집중.",
-          "articleIndices": [
-            7,
-            8
-          ],
-          "relatedLinks": [
-            {
-              "title": "연말엔 프리미엄 소주 찾는다… 이마트24, '소주한잔 26도' 편의점 단독...",
-              "url": "https://www.tournews21.com/news/articleView.html?idxno=150571"
+              "title": "KB국민카드, GS25 전 품목 20% 할인 행사...하나·신한카드는?",
+              "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174108"
             },
             {
-              "title": "\"출점 대신 수익 우선\"…이마트24, 체질 개선 '속도전'",
-              "url": "https://www.ekn.kr/web/view.php?key=20261216029154104"
+              "title": "KB국민카드, '바로할인' 14만명 돌파 기념 GS25 전 품목 20% 할인",
+              "url": "https://www.apnews.kr/news/articleView.html?idxno=3054261"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🎬",
+          "title": "세븐일레븐 비빔밥 AI 광고제",
+          "summary": "세븐일레븐이 고객 참여형 마케팅으로 비빔밥 AI 광고제 시상식 개최, K푸드 세계화 추진.",
+          "articleIndices": [
+            3,
+            4
+          ],
+          "relatedLinks": [
+            {
+              "title": "세븐일레븐, '비빔밥 AI 광고제' 시상식 개최",
+              "url": "https://n.news.naver.com/mnews/article/011/0004693816?sid=101"
+            },
+            {
+              "title": "점포운영도 고객 마케팅도 'AI' … 세븐일레븐, AI '비빔밥' 광고제에 5...",
+              "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750048.html"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🚚",
+          "title": "이마트24 쿠팡이츠 노브랜드 배달 확대",
+          "summary": "쿠팡이츠가 이마트24에 이어 노브랜드 156개 매장 입점으로 퀵커머스 사업 확대.",
+          "articleIndices": [
+            6,
+            7
+          ],
+          "relatedLinks": [
+            {
+              "title": "노브랜드도 쿠팡이츠로 배달…전국 156개 매장 입점",
+              "url": "https://www.thepowernews.co.kr/view.php?ud=202612171046093387de3f0aa1be_7"
+            },
+            {
+              "title": "쿠팡이츠, 노브랜드 156개 매장 배달 서비스 시작…최대 5000원 할인",
+              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93956"
             }
           ],
           "articleCount": 2
@@ -221,25 +217,9 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "연말 홈파티 수요, 편의점 디저트·플래터 전쟁",
-          "summary": "CU·이마트24·GS25가 연말 모임 수요 겨냥해 치즈 플래터·딸기 카스텔라·쫀득쿠키 등 프리미엄 디저트 5종 이상 순차 출시로 경쟁 심화.",
-          "articleIndices": [
-            3,
-            1
-          ],
-          "relatedLinks": [
-            {
-              "title": "연말 홈파티 수요 잡아라…편의점업계 '디저트 전쟁'",
-              "url": "https://www.namdonews.com/news/articleView.html?idxno=932520"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🍻",
-          "title": "편의점 프리미엄 주류 협업 상품 확대",
-          "summary": "GS25 '할맥 시리즈', 이마트24 '소주한잔 26도' 등 편의점 브랜드별 프리미엄 주류 협업·단독 상품 출시로 주류 매출 성장 가속.",
+          "emoji": "🍺",
+          "title": "프리미엄 주류 협업 상품 경쟁",
+          "summary": "GS25 역전할머니맥주 캔 시리즈, 이마트24 프리미엄 소주 단독 판매로 연말 주류 상품 차별화 경쟁.",
           "articleIndices": [
             5,
             6
@@ -252,6 +232,26 @@
             {
               "title": "[오늘의신상]이마트24, 프리미엄 증류식 소주 '소주한잔 26도' 단독 판매",
               "url": "https://n.news.naver.com/mnews/article/277/0005857002?sid=101"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🍫",
+          "title": "편의점 신상 한정판 인기 확산",
+          "summary": "칸쵸 호빵, 테리아 글래시어 펄 등 편의점 한정 신상 상품이 SNS 화제로 구매 문의 증가.",
+          "articleIndices": [
+            3,
+            4
+          ],
+          "relatedLinks": [
+            {
+              "title": "[오늘의신상]'청량·상쾌한 경험'… '테리아 글래시어 펄'",
+              "url": "https://n.news.naver.com/mnews/article/277/0005857531?sid=101"
+            },
+            {
+              "title": "[유프로의 AI픽] \"호빵서 이름 찾고, 카페서 어묵탕 먹고\"…식품·외...",
+              "url": "https://www.mediapen.com/news/view/1145218"
             }
           ],
           "articleCount": 2
