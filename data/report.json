@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-18T01:04:43.639Z",
+  "generatedAt": "2026-12-19T00:58:05.682Z",
   "summary": [
-    "CU 외국인 고객 4000만명 돌파, 역대 최대 매출 50.3% 증가 기록",
-    "BGF리테일, 글로벌 AI 에이전트 표준 '포피' 국내 첫 합류로 편의점 AI 혁신 추진",
-    "GS25 웰니스 트렌드 반영 '닭양쌈' 출시, 편의점 건강식 경쟁 심화"
+    "CU 외국인 고객 4000만명 돌파, 관광특화상품 전략으로 K-편의점 글로벌 위상 강화",
+    "연말 홈파티 수요 공략으로 편의점·외식업계 프리미엄 디저트·주류 경쟁 심화",
+    "BGF리테일, 글로벌 AI 표준 '포피' 국내 설계 파트너 참여로 AI 에이전트 시장 선점"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🌍",
-          "title": "식품 IP 패션화 확대",
-          "summary": "육개장·스팸 등 식품 브랜드가 의류·패션 상품으로 영역을 확장하며 IP 활용의 새로운 마케팅 수단으로 진화 중.",
+          "emoji": "🎄",
+          "title": "연말 홈파티 수요 경쟁",
+          "summary": "편의점·외식업계가 프리미엄 디저트, 주류, 간편식으로 연말 모임 수요를 공략하며 상품 차별화 경쟁 심화.",
           "articleIndices": [
-            7
+            6
           ],
           "relatedLinks": [
             {
-              "title": "육개장 사발면·스팸을 '입는다'…패션으로 영역 넓히는 식품 IP",
-              "url": "https://n.news.naver.com/mnews/article/018/0006427377?sid=101"
+              "title": "맥도날드, 치이카와 해피밀 구매 제한에도 품절…'3차 출시 계획 없다'",
+              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515942"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🛍️",
-          "title": "외국인 관광객 쇼핑 명소화",
-          "summary": "K-편의점이 외국인 관광객의 주요 쇼핑 목적지로 부상하며 유통업계의 글로벌 고객 확보 경쟁 심화.",
+          "emoji": "🌏",
+          "title": "K-뷰티 글로벌 확산",
+          "summary": "CJ올리브영이 미국 시장에서 K-뷰티 플랫폼으로 인정받으며 국내 브랜드의 글로벌 진출 거점 역할 강화.",
           "articleIndices": [
-            5
+            7
           ],
           "relatedLinks": [
             {
-              "title": "CJ올리브영, 美매장 리테일혁신 '인정'…내년 상반기 7곳으로 확대",
-              "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436827"
+              "title": "CJ올리브영, 글로시 50 '리테일 혁신' 부문 선정…미국 시장서 K뷰티 플랫폼",
+              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065545488922812"
             }
           ],
           "articleCount": 1
@@ -47,31 +47,34 @@
         {
           "emoji": "🤖",
           "title": "AI 에이전트 커머스 경쟁",
-          "summary": "네이버 '버드', 카카오페이 등 플랫폼들이 AI 에이전트 기반 쇼핑 경험을 강화하며 버티컬 커머스 시장 재편 중.",
-          "articleIndices": [
-            9,
-            11
-          ],
-          "relatedLinks": [
-            {
-              "title": "네이버 AI 에이전트 버드 출시, 이용자 수가 주가를 좌우할까",
-              "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38938"
-            },
-            {
-              "title": "[클릭 e종목]'네이버, '버드'가 주가 핵심…목표가는 하향'",
-              "url": "https://n.news.naver.com/mnews/article/277/0005857600?sid=101"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🎯",
-          "title": "중소기업 판로 확대 지원",
-          "summary": "한유원 등 플랫폼이 중소기업의 마케팅 부담을 덜어주며 판로 확대를 지원, 매출 108% 증가 사례 창출.",
+          "summary": "네이버·카카오가 AI 에이전트 기술로 플랫폼 경쟁력을 강화하며 검색·광고·커머스 수익 구조 재편 예상.",
           "articleIndices": [
             8
           ],
           "relatedLinks": [
+            {
+              "title": "네이버·카카오도 AI 에이전트 참전…플랫폼 경쟁력 시험대",
+              "url": "https://n.news.naver.com/mnews/article/629/0000563173?sid=105"
+            },
+            {
+              "title": "[2026 포털 10대 뉴스] 검색·톡 넘어 'AI 에이전트로'…네이버·카카오",
+              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307715"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🎯",
+          "title": "버티컬 커머스 플랫폼 확산",
+          "summary": "더현대 하이, 29CM 등 취향 기반 큐레이션과 커뮤니티 기능을 결합한 버티컬 전문몰 경쟁 심화.",
+          "articleIndices": [
+            10
+          ],
+          "relatedLinks": [
+            {
+              "title": "더현대 하이 스마트앱어워드 2026 최고대상 수상",
+              "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087389"
+            },
             {
               "title": "마케팅 부담 덜었더니 매출 108%↑…中企 판로 넓히는 한유원",
               "url": "https://n.news.naver.com/mnews/article/421/0009352115?sid=101"
@@ -85,34 +88,43 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🛒",
-          "title": "AI 상품 추천 vs 대리 상담",
-          "summary": "패션 플랫폼들이 AI 상품 추천은 확대하되 개인정보 노출 우려로 AI 대리 상담은 제한하는 선별적 도입 전략 추진.",
+          "emoji": "🧠",
+          "title": "AI 에이전트 시장 개막",
+          "summary": "네카오와 글로벌 빅테크의 AI 에이전트 경쟁이 본격화되며 국내 시장 점유율 경쟁 예고.",
           "articleIndices": [
-            1
+            9
           ],
           "relatedLinks": [
             {
-              "title": "패션 플랫폼업계, AI 상품 추천·구매 연계 확대…대리 상담은 제한",
-              "url": "https://www.youthdaily.co.kr/news/article.html?no=231377"
+              "title": "AI 에이전트 시대 개막...네카오·정부 VS 빅테크 AI, '경쟁 예고'",
+              "url": "https://www.g-enews.com/view.php?ud=2026121809020096593d7a510102_1"
+            },
+            {
+              "title": "에이전트 AI '춘추전국'…네이버·카카오 수익 공식 흔들리나",
+              "url": "https://www.etoday.co.kr/news/view/2662715"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "💬",
-          "title": "에이전틱 커머스 구현",
-          "summary": "카카오페이가 AI 에이전트와 결제 인프라를 연동해 대화 기반 상품 추천부터 결제까지 완결하는 에이전틱 커머스 실현.",
+          "emoji": "🛍️",
+          "title": "리테일 테크 오프라인 체험",
+          "summary": "컬리가 주최한 컬리푸드페스타에서 리테일 테크 기업의 오프라인 미식 축제 개최로 온·오프라인 경험 융합.",
           "articleIndices": [
-            5
+            7,
+            8
           ],
           "relatedLinks": [
             {
-              "title": "카카오페이, AI 금융 에이전트·결제 인프라 연동으로 AI 에이전트 시장...",
-              "url": "https://n.news.naver.com/mnews/article/015/0005367223?sid=101"
+              "title": "대상 청정원, 파스타소스 리뉴얼 통했다…컬리푸드페스타 첫날 3800명 방문",
+              "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216872"
+            },
+            {
+              "title": "[포토] ''컬리푸드페스타 2026'에는 맛있는 체험이 가득\"",
+              "url": "https://www.betanews.net/article/view/beta202612180153"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -120,37 +132,51 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🌟",
+          "emoji": "🌍",
           "title": "외국인 고객 4000만명 돌파",
-          "summary": "CU의 외국인 고객 수가 역대 최대 4000만명을 기록하며 매출 50.3% 증가, K-편의점의 글로벌 쇼핑 명소 위상 확립.",
+          "summary": "CU 외국인 방문객이 4000만명을 기록하며 외국인 매출 50.3% 증가, 관광특화상품 전략으로 K-편의점 글로벌 위상 확립.",
           "articleIndices": [
-            1,
-            2,
+            3,
             4,
             5
           ],
           "relatedLinks": [
             {
-              "title": "CU, 외국인 매출 50.3% 증가...K-편의점 인기에 4000만명 이용",
-              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56136"
+              "title": "CU 찾은 외국인 4000만명 돌파…역대 최대",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=761449"
             },
             {
-              "title": "CU, 외국인 매출 역대 최대…'미국 고객 매출 전년 대비 179% 늘어'",
-              "url": "https://www.newspost.kr/news/articleView.html?idxno=228599"
+              "title": "CU, 외국인 매출 50.3% 증가...K-편의점 인기에 4000만명 이용",
+              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56136"
             }
           ],
-          "articleCount": 4
+          "articleCount": 3
         },
         {
-          "emoji": "🤖",
-          "title": "글로벌 AI 표준 '포피' 합류",
-          "summary": "BGF리테일이 시에라·메타 주도의 개방형 AI 기술 규격 '퍼스널 에이전트 프로토콜'에 국내 첫 합류, 편의점 AI 비서 서비스 추진.",
+          "emoji": "🎄",
+          "title": "연말 홈파티 상품 강화",
+          "summary": "CU가 다마고치·포켓몬 케이크, 콰트로 안주 플래터 등 캐릭터 협업 상품으로 연말 모임 수요 공략.",
           "articleIndices": [
-            3
+            1
           ],
           "relatedLinks": [
             {
-              "title": "\"편의점도 AI 비서가 검색·주문\"…BGF리테일, 글로벌 AI 표준 '포피...",
+              "title": "다마고치·포켓몬 케이크까지… CU, 연말 홈파티 수요 공략",
+              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199405"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🤖",
+          "title": "글로벌 AI 표준 포피 참여",
+          "summary": "BGF리테일이 시에라·메타 주도 개방형 AI 기술 규격 '포피' 국내 설계 파트너로 참여, 편의점 AI 에이전트 서비스 선점.",
+          "articleIndices": [
+            6
+          ],
+          "relatedLinks": [
+            {
+              "title": "\"편의점도 AI 비서가 검색·주문\"…BGF리테일, 글로벌 AI 표준 '포피' 참여",
               "url": "https://n.news.naver.com/mnews/article/117/0004134088?sid=103"
             }
           ],
@@ -162,64 +188,49 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "💪",
-          "title": "GS25 웰니스 신상품",
-          "summary": "GS25가 고단백·저탄수 트렌드에 맞춰 양배추로 감싼 '닭양쌈'을 출시, 건강식 편의점 상품 차별화 전략 강화.",
+          "emoji": "🎀",
+          "title": "GS25 캐릭터 상품 열풍",
+          "summary": "GS25의 '먼작귀 스트레스볼' 3종이 출시 1주일 만에 5만개 판매, 캐릭터 IP 활용 마케팅 성공.",
           "articleIndices": [
-            1,
+            2
+          ],
+          "relatedLinks": [
+            {
+              "title": "애들 장난감에 어른이 더 난리…새벽잠까지 포기한 이유",
+              "url": "https://n.news.naver.com/mnews/article/215/0001276779?sid=103"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🍰",
+          "title": "세븐일레븐 프리미엄 케이크",
+          "summary": "세븐일레븐이 1~2인 가구 겨냥 프리미엄 크리스마스 케이크로 가격대 다층화 전략 추진.",
+          "articleIndices": [
+            3
+          ],
+          "relatedLinks": [
+            {
+              "title": "[#유통365] 60만원짜리도 1만원짜리도 팔린다···크리스마스 케이크 시장",
+              "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425886"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🍷",
+          "title": "이마트24 프리미엄 주류 할인",
+          "summary": "이마트24가 꼬모 와인·프리미�m 와인을 KB스타뱅킹 QR 결제 시 최대 53% 할인으로 연말 주류 수요 공략.",
+          "articleIndices": [
             4
           ],
           "relatedLinks": [
             {
-              "title": "GS25, 고단백 양배추로 닭가슴살 감싼 '닭양쌈' 선봬",
-              "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7028"
-            },
-            {
-              "title": "편의점 아메리카노 가격 내린다…GS25, 내년부터 커피값 300원 인하",
-              "url": "https://n.news.naver.com/mnews/article/422/0000937557?sid=101"
+              "title": "12/19~ 12/20이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간",
+              "url": "http://www.newskr.kr/news/articleView.html?idxno=109045"
             }
           ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🎁",
-          "title": "세븐일레븐 포인트 생태계 확대",
-          "summary": "세븐일레븐이 엘포인트를 여행 플랫폼 여기어때와 연계, 숙소 예약 결제 가능하게 하며 생활 밀착형 포인트 생태계 확장.",
-          "articleIndices": [
-            6,
-            7
-          ],
-          "relatedLinks": [
-            {
-              "title": "'내 엘포인트 얼마나 쌓였지?'···이제 여기어때서 숙소 예약 'OK'",
-              "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505908"
-            },
-            {
-              "title": "[IT라운지] 인크로스 '크리테오 상'·'나를 위한 선물↑'·모픽 '상명대...",
-              "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907235"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🚀",
-          "title": "이마트24 쿠팡이츠 연계 확대",
-          "summary": "이마트24가 쿠팡이츠 장보기에 노브랜드 156곳 입점, 이마트 계열 퀵커머스 라인업 강화로 온라인 편의점 경쟁 심화.",
-          "articleIndices": [
-            10,
-            11
-          ],
-          "relatedLinks": [
-            {
-              "title": "쿠팡이츠, 장보기·쇼핑에 노브랜드 입점…첫 주문 최대 5천원 할인",
-              "url": "https://www.thepublic.kr/news/articleView.html?idxno=331931"
-            },
-            {
-              "title": "쿠팡이츠 장보기, 노브랜드 156곳 입점…이마트 계열 라인업 확대",
-              "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907223"
-            }
-          ],
-          "articleCount": 2
+          "articleCount": 1
         }
       ]
     },
@@ -227,44 +238,34 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍗",
-          "title": "편의점 웰니스 신상 경쟁",
-          "summary": "GS25 '닭양쌈', 권셰프 협업 메뉴 등 편의점들이 고단백·저탄수 웰니스 트렌드를 반영한 신상품 출시로 건강식 시장 선점.",
+          "emoji": "🎂",
+          "title": "크리스마스 케이크 시장 확대",
+          "summary": "편의점·대형마트가 유명 디저트 브랜드·인기 캐릭터와 협업해 프리미엄 크리스마스 케이크로 상품 경쟁력 강화.",
           "articleIndices": [
-            1,
             2
           ],
           "relatedLinks": [
             {
-              "title": "[똑똑한쇼핑] 레고그룹, 롯데하이마트, 신세계몰, 홈플러스 익스프레스...",
-              "url": "https://www.ekn.kr/web/view.php?key=20261218025465168"
-            },
-            {
-              "title": "샤브샤브 먹고 죽 대신 리조또…19일 만에 56만명 찾은 곳",
-              "url": "https://n.news.naver.com/mnews/article/022/0004184034?sid=101"
+              "title": "[유통가 패트롤] 집으로 들어온 연말 외식...홈파티 수요 공략",
+              "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148592"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         },
         {
-          "emoji": "🎉",
-          "title": "편의점 한정판 신상 열풍",
-          "summary": "칸쵸 호빵 '이름 찾기', KB국민카드 '25시간 한정 할인' 등 편의점 신상이 SNS 화제성과 한정성으로 고객 수요 창출.",
+          "emoji": "🥛",
+          "title": "제로 요거트 폭풍성장",
+          "summary": "헬시플레저·저속노화 트렌드로 고단백·저당 제로 요거트가 5060세대 중심 폭풍성장, 유업계·건강기능식품사 진출 확대.",
           "articleIndices": [
-            3,
-            4
+            7
           ],
           "relatedLinks": [
             {
-              "title": "NOL과 논 현대카드·그림 1289점 모은 하나카드·25시간 통 큰 KB국민카드...",
-              "url": "https://www.m-i.kr/news/articleView.html?idxno=2032362"
-            },
-            {
-              "title": "[유프로의 AI픽] \"호빵서 이름 찾고, 카페서 어묵탕 먹고\"…식품·외...",
-              "url": "https://www.mediapen.com/news/view/1145218"
+              "title": "'혈당 낮추고 고단백'…5060세대 푹 빠진 '제로 요거트' 폭풍성장",
+              "url": "https://n.news.naver.com/mnews/article/277/0005858552?sid=101"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         }
       ]
     }
