@@ -1,40 +1,45 @@
 {
-  "generatedAt": "2026-12-19T00:58:05.682Z",
+  "generatedAt": "2026-12-20T00:15:24.359Z",
   "summary": [
-    "CU 외국인 고객 4000만명 돌파, 관광특화상품 전략으로 K-편의점 글로벌 위상 강화",
-    "연말 홈파티 수요 공략으로 편의점·외식업계 프리미엄 디저트·주류 경쟁 심화",
-    "BGF리테일, 글로벌 AI 표준 '포피' 국내 설계 파트너 참여로 AI 에이전트 시장 선점"
+    "CU 리센느 협업 800만개 돌파, 호빵·삼각김밥 등 14종 추가 출시로 확대",
+    "GS25 떡볶퀸 150만개, 먼작귀 스트레스볼 5만개 판매로 IP 협업 전략 성공",
+    "이마트24 올라잇택배 2주차 38% 증가, 편의점 택배 서비스 경쟁 본격화"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🎄",
-          "title": "연말 홈파티 수요 경쟁",
-          "summary": "편의점·외식업계가 프리미엄 디저트, 주류, 간편식으로 연말 모임 수요를 공략하며 상품 차별화 경쟁 심화.",
+          "emoji": "🎭",
+          "title": "IP 협업 마케팅 확대",
+          "summary": "캐릭터·인플루언서 협업이 편의점 주요 전략으로 자리잡으며, 차별화된 상품으로 SNS 홍보 효과와 고객 유입을 동시에 창출하는 추세.",
+          "articleIndices": [
+            3,
+            7
+          ],
+          "relatedLinks": [
+            {
+              "title": "[MZ트렌드] 퍼프에서 노천탕까지…청년 일상 파고든 '치이카와' 세계관",
+              "url": "https://www.youthdaily.co.kr/news/article.html?no=231403"
+            },
+            {
+              "title": "빵부터 테마파크까지…높아진 눈높이에 차별화 관건[유통가 IP 전쟁②]",
+              "url": "https://n.news.naver.com/mnews/article/003/0014393904?sid=101"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🎯",
+          "title": "멤버십 기반 맞춤형 마케팅",
+          "summary": "개인별 할인쿠폰·상품 추천 등 데이터 기반 맞춤형 마케팅으로 가격 경쟁을 벗어나 고객 충성도를 높이는 전략 강화.",
           "articleIndices": [
             6
           ],
           "relatedLinks": [
             {
-              "title": "맥도날드, 치이카와 해피밀 구매 제한에도 품절…'3차 출시 계획 없다'",
-              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515942"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🌏",
-          "title": "K-뷰티 글로벌 확산",
-          "summary": "CJ올리브영이 미국 시장에서 K-뷰티 플랫폼으로 인정받으며 국내 브랜드의 글로벌 진출 거점 역할 강화.",
-          "articleIndices": [
-            7
-          ],
-          "relatedLinks": [
-            {
-              "title": "CJ올리브영, 글로시 50 '리테일 혁신' 부문 선정…미국 시장서 K뷰티 플랫폼",
-              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065545488922812"
+              "title": "마트서 3만원어치 장 봤더니…새로 생긴 '뜻밖의 혜택' [류은혁의 유통...]",
+              "url": "https://n.news.naver.com/mnews/article/015/0005367642?sid=101"
             }
           ],
           "articleCount": 1
@@ -45,39 +50,31 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "🤖",
-          "title": "AI 에이전트 커머스 경쟁",
-          "summary": "네이버·카카오가 AI 에이전트 기술로 플랫폼 경쟁력을 강화하며 검색·광고·커머스 수익 구조 재편 예상.",
+          "emoji": "⚠️",
+          "title": "온라인 쇼핑 신뢰도 이슈",
+          "summary": "의류 택갈이 의혹, 가격 품질 논란 등 온라인 리셀러·쇼핑몰의 투명성 문제가 소비자 신뢰를 훼손하는 상황 발생.",
           "articleIndices": [
-            8
+            1
           ],
           "relatedLinks": [
             {
-              "title": "네이버·카카오도 AI 에이전트 참전…플랫폼 경쟁력 시험대",
-              "url": "https://n.news.naver.com/mnews/article/629/0000563173?sid=105"
-            },
-            {
-              "title": "[2026 포털 10대 뉴스] 검색·톡 넘어 'AI 에이전트로'…네이버·카카오",
-              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307715"
+              "title": "아옳이, 의류 택갈이 의혹·가격 품질 논란에 입 열었다 '나도 너무 당혹...",
+              "url": "https://m.entertain.naver.com/article/108/0003496464"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🎯",
-          "title": "버티컬 커머스 플랫폼 확산",
-          "summary": "더현대 하이, 29CM 등 취향 기반 큐레이션과 커뮤니티 기능을 결합한 버티컬 전문몰 경쟁 심화.",
+          "emoji": "🚀",
+          "title": "배달·물류 플랫폼 경쟁 심화",
+          "summary": "우버의 배민 추격, 네이버의 물류 사업 본격화 등 배달·새벽배송 시장에서 플랫폼 간 주도권 경쟁이 격화되는 추세.",
           "articleIndices": [
-            10
+            3
           ],
           "relatedLinks": [
             {
-              "title": "더현대 하이 스마트앱어워드 2026 최고대상 수상",
-              "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087389"
-            },
-            {
-              "title": "마케팅 부담 덜었더니 매출 108%↑…中企 판로 넓히는 한유원",
-              "url": "https://n.news.naver.com/mnews/article/421/0009352115?sid=101"
+              "title": "[2026 플랫폼 10대 뉴스] 배민 품으려는 우버…배달시장 주도권 경쟁 격...",
+              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307699"
             }
           ],
           "articleCount": 1
@@ -88,40 +85,36 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🧠",
-          "title": "AI 에이전트 시장 개막",
-          "summary": "네카오와 글로벌 빅테크의 AI 에이전트 경쟁이 본격화되며 국내 시장 점유율 경쟁 예고.",
+          "emoji": "🤖",
+          "title": "AI 비서 쇼핑 보조 서비스",
+          "summary": "OpenAI 닷츠 등 개인 AI 에이전트가 쇼핑 추천·가격 비교 기능으로 유통업계의 새로운 고객 유입 채널로 주목받는 중.",
           "articleIndices": [
-            9
+            1
           ],
           "relatedLinks": [
             {
-              "title": "AI 에이전트 시대 개막...네카오·정부 VS 빅테크 AI, '경쟁 예고'",
-              "url": "https://www.g-enews.com/view.php?ud=2026121809020096593d7a510102_1"
-            },
-            {
-              "title": "에이전트 AI '춘추전국'…네이버·카카오 수익 공식 흔들리나",
-              "url": "https://www.etoday.co.kr/news/view/2662715"
+              "title": "\"30만원으로 주말 여행룩 좀 골라줘\"…쇼핑 돕는 AI 비서 닷츠 써보니...",
+              "url": "https://n.news.naver.com/mnews/article/009/0005780136?sid=103"
             }
           ],
           "articleCount": 1
         },
         {
           "emoji": "🛍️",
-          "title": "리테일 테크 오프라인 체험",
-          "summary": "컬리가 주최한 컬리푸드페스타에서 리테일 테크 기업의 오프라인 미식 축제 개최로 온·오프라인 경험 융합.",
+          "title": "AI 에이전트 시장 경쟁",
+          "summary": "피클 성공 이후 네이버·카카오·스타트업들이 AI 비서 시장에 진입하며, 커머스 고객 접점 이동에 따른 수익성 변화 우려 증가.",
           "articleIndices": [
             7,
             8
           ],
           "relatedLinks": [
             {
-              "title": "대상 청정원, 파스타소스 리뉴얼 통했다…컬리푸드페스타 첫날 3800명 방문",
-              "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216872"
+              "title": "'내 손안의 AI 비서' 춘추전국시대…오픈AI·피클부터 네이버·카카오까...",
+              "url": "https://www.theguru.co.kr/news/article.html?no=111287"
             },
             {
-              "title": "[포토] ''컬리푸드페스타 2026'에는 맛있는 체험이 가득\"",
-              "url": "https://www.betanews.net/article/view/beta202612180153"
+              "title": "'제2의 피클' 노려라…부이·클릭·키링 등 K-스타트업 AI 비서 전쟁 합...",
+              "url": "https://n.news.naver.com/mnews/article/003/0014394291?sid=105"
             }
           ],
           "articleCount": 2
@@ -132,55 +125,27 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🌍",
-          "title": "외국인 고객 4000만명 돌파",
-          "summary": "CU 외국인 방문객이 4000만명을 기록하며 외국인 매출 50.3% 증가, 관광특화상품 전략으로 K-편의점 글로벌 위상 확립.",
+          "emoji": "🎤",
+          "title": "리센느 협업 800만개 돌파",
+          "summary": "CU의 리센느 협업 빵·도시락이 3개월 만에 800만개 판매를 달성하며, 호빵·삼각김밥·스낵 14종 추가 출시로 협업 라인업 확대.",
           "articleIndices": [
+            1,
+            2,
             3,
             4,
             5
           ],
           "relatedLinks": [
             {
-              "title": "CU 찾은 외국인 4000만명 돌파…역대 최대",
-              "url": "https://www.econovill.com/news/articleView.html?idxno=761449"
+              "title": "CU, '리센느' 협업 호빵·삼각김밥·스낵 등 14종 추가 출시",
+              "url": "https://n.news.naver.com/mnews/article/001/0016509451?sid=103"
             },
             {
-              "title": "CU, 외국인 매출 50.3% 증가...K-편의점 인기에 4000만명 이용",
-              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56136"
+              "title": "리센느 먹거리 800만개 팔렸다…CU, 호빵·삼각김밥 등으로 확대",
+              "url": "https://n.news.naver.com/mnews/article/092/0002450275?sid=103"
             }
           ],
-          "articleCount": 3
-        },
-        {
-          "emoji": "🎄",
-          "title": "연말 홈파티 상품 강화",
-          "summary": "CU가 다마고치·포켓몬 케이크, 콰트로 안주 플래터 등 캐릭터 협업 상품으로 연말 모임 수요 공략.",
-          "articleIndices": [
-            1
-          ],
-          "relatedLinks": [
-            {
-              "title": "다마고치·포켓몬 케이크까지… CU, 연말 홈파티 수요 공략",
-              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199405"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🤖",
-          "title": "글로벌 AI 표준 포피 참여",
-          "summary": "BGF리테일이 시에라·메타 주도 개방형 AI 기술 규격 '포피' 국내 설계 파트너로 참여, 편의점 AI 에이전트 서비스 선점.",
-          "articleIndices": [
-            6
-          ],
-          "relatedLinks": [
-            {
-              "title": "\"편의점도 AI 비서가 검색·주문\"…BGF리테일, 글로벌 AI 표준 '포피' 참여",
-              "url": "https://n.news.naver.com/mnews/article/117/0004134088?sid=103"
-            }
-          ],
-          "articleCount": 1
+          "articleCount": 5
         }
       ]
     },
@@ -188,49 +153,62 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🎀",
-          "title": "GS25 캐릭터 상품 열풍",
-          "summary": "GS25의 '먼작귀 스트레스볼' 3종이 출시 1주일 만에 5만개 판매, 캐릭터 IP 활용 마케팅 성공.",
+          "emoji": "🌟",
+          "title": "GS25 떡볶퀸 150만개 판매",
+          "summary": "GS25의 유튜버 떡볶퀸 협업 떡볶이 3종이 누적 150만개 판매를 돌파하며 냉장 떡볶이 매출 1~3위 독점, IP 협업 성공 사례.",
           "articleIndices": [
-            2
+            3,
+            4,
+            5
           ],
           "relatedLinks": [
             {
-              "title": "애들 장난감에 어른이 더 난리…새벽잠까지 포기한 이유",
-              "url": "https://n.news.naver.com/mnews/article/215/0001276779?sid=103"
+              "title": "GS25 '떡볶퀸' 시리즈 150만개 돌파…IP 협업 흥행",
+              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220840"
+            },
+            {
+              "title": "GS25 '떡볶퀸' 150만개 판매…냉장 떡볶이 매출 1~3위",
+              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307767"
+            }
+          ],
+          "articleCount": 3
+        },
+        {
+          "emoji": "🥪",
+          "title": "세븐일레븐 로스카츠산도 1위",
+          "summary": "세븐일레븐의 100% 국내산 냉장 통등심 샌드위치 로스카츠산도가 샌드위치 카테고리 매출 1위를 달성하며 프리미엄 전략 성공.",
+          "articleIndices": [
+            6
+          ],
+          "relatedLinks": [
+            {
+              "title": "세븐일레븐, '로스카츠산도' 샌드위치 카테고리 매출 1위 달성",
+              "url": "https://n.news.naver.com/mnews/article/030/0003498794?sid=101"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🍰",
-          "title": "세븐일레븐 프리미엄 케이크",
-          "summary": "세븐일레븐이 1~2인 가구 겨냥 프리미엄 크리스마스 케이크로 가격대 다층화 전략 추진.",
+          "emoji": "📦",
+          "title": "이마트24 올라잇택배 38% 증가",
+          "summary": "이마트24의 신규 택배 서비스 올라잇택배가 출시 2주차 이용 건수 38% 증가, 초저가 가격 경쟁력으로 편의점 택배 시장 진출.",
           "articleIndices": [
-            3
+            8,
+            9,
+            10,
+            11
           ],
           "relatedLinks": [
             {
-              "title": "[#유통365] 60만원짜리도 1만원짜리도 팔린다···크리스마스 케이크 시장",
-              "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425886"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🍷",
-          "title": "이마트24 프리미엄 주류 할인",
-          "summary": "이마트24가 꼬모 와인·프리미�m 와인을 KB스타뱅킹 QR 결제 시 최대 53% 할인으로 연말 주류 수요 공략.",
-          "articleIndices": [
-            4
-          ],
-          "relatedLinks": [
+              "title": "이마트24 '올라잇택배', 2주차 이용 건수 38% 증가",
+              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220841"
+            },
             {
-              "title": "12/19~ 12/20이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간",
-              "url": "http://www.newskr.kr/news/articleView.html?idxno=109045"
+              "title": "'권역 달라도 2500원' 이마트24 '올라잇택배' 이용 건수 38%↑",
+              "url": "https://n.news.naver.com/mnews/article/003/0014394347?sid=101"
             }
           ],
-          "articleCount": 1
+          "articleCount": 4
         }
       ]
     },
@@ -238,34 +216,24 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🎂",
-          "title": "크리스마스 케이크 시장 확대",
-          "summary": "편의점·대형마트가 유명 디저트 브랜드·인기 캐릭터와 협업해 프리미엄 크리스마스 케이크로 상품 경쟁력 강화.",
+          "emoji": "🍰",
+          "title": "머랭롤 편의점 열풍",
+          "summary": "백화점 프리미엄 디저트 머랭롤이 편의점에 4900원대로 출시되며, 두쫀쿠·버터떡에 이은 올해 디저트 유행 트렌드 주도.",
           "articleIndices": [
-            2
+            1,
+            4
           ],
           "relatedLinks": [
             {
-              "title": "[유통가 패트롤] 집으로 들어온 연말 외식...홈파티 수요 공략",
-              "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148592"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🥛",
-          "title": "제로 요거트 폭풍성장",
-          "summary": "헬시플레저·저속노화 트렌드로 고단백·저당 제로 요거트가 5060세대 중심 폭풍성장, 유업계·건강기능식품사 진출 확대.",
-          "articleIndices": [
-            7
-          ],
-          "relatedLinks": [
+              "title": "1만2500원 백화점vs4900원 편의점…요즘 난리 난 '머랭롤'[먹어보고서...",
+              "url": "https://n.news.naver.com/mnews/article/018/0006428099?sid=103"
+            },
             {
-              "title": "'혈당 낮추고 고단백'…5060세대 푹 빠진 '제로 요거트' 폭풍성장",
-              "url": "https://n.news.naver.com/mnews/article/277/0005858552?sid=101"
+              "title": "두쫀쿠·버터떡 다음은?…편의점에 등장한 4900원 '머랭롤'",
+              "url": "https://n.news.naver.com/mnews/article/022/0004184358?sid=101"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     }
