@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-21T00:50:30.477Z",
+  "generatedAt": "2026-12-22T02:57:19.207Z",
   "summary": [
-    "CU 리센느 협업 상품 800만개 돌파, 추가 14종 출시로 팬덤 마케팅 강화",
-    "편의점 4사 연말 홈파티 수요 공략, 디저트·주류·치킨 할인 경쟁 심화",
-    "GS25 떡볶퀸 협업 150만개 판매, 유튜버 협업 상품 트렌드 확산"
+    "CU, 2027년 'BOUNCE' 전략으로 외국인·포켓CU 강화 및 체험형 점포 확대",
+    "편의점 한정판·디저트 상품 경쟁 심화, 크라운제과 레드벨벳 스낵 CU 독점 판매",
+    "AI 에이전트 커머스 확산, G마켓·LG유플러스 등 전사 AI 역량 강화"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🎯",
-          "title": "대형마트 시장 재편",
-          "summary": "홈플러스 영업 공백으로 대형마트 업계 구조 변화, 온라인 수요 흡수가 과제로 대두.",
+          "emoji": "🎄",
+          "title": "어드벤트 캘린더 열풍",
+          "summary": "다이소부터 명품까지 가격대별 어드벤트 캘린더 출시 확대로 크리스마스 시즌 마케팅 경쟁 심화.",
           "articleIndices": [
-            2
+            7
           ],
           "relatedLinks": [
             {
-              "title": "[2026 결산] 외국인에 웃은 백화점, 홈플러스에 흔들린 대형마트",
-              "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433931"
+              "title": "5000원 다이소부터 100만원대 명품까지…'어드벤트 캘린더' 가격 '극과 극'",
+              "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907585"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🌾",
-          "title": "전통공예 협업 마케팅",
-          "summary": "식품·유통업계가 전통문화 창작자와 협업하며 6조 시장 규모의 공예 상품화 트렌드 확산.",
+          "emoji": "💄",
+          "title": "뷰티 플랫폼 환승 전쟁",
+          "summary": "무신사의 저격 마케팅으로 올리브영 고객 361만명이 양쪽 앱 동시 사용, 재구매 전환율이 경쟁 관건.",
           "articleIndices": [
             5
           ],
           "relatedLinks": [
             {
-              "title": "이게 돈이 된다고?…대기업까지 뛰어든 '6조 시장' 정체 [트렌드+]",
-              "url": "https://n.news.naver.com/mnews/article/015/0005367907?sid=101"
+              "title": "올리브영·무신사 앱 같이 쓰는 361만명… '뷰티 환승' 쟁탈전",
+              "url": "https://n.news.naver.com/mnews/article/366/0001213241?sid=101"
             }
           ],
           "articleCount": 1
@@ -45,31 +45,37 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "🤖",
-          "title": "AI 에이전트 커머스 주도권",
-          "summary": "챗GPT 월렛 재진입으로 아마존·네이버·쿠팡 등 주요 플랫폼의 AI 커머스 경쟁 심화, 고객 접점 이동 우려.",
+          "emoji": "🎯",
+          "title": "포켓CU 목적형 쇼핑 플랫폼화",
+          "summary": "CU가 포켓CU를 이슈·한정판 상품 중심 플랫폼으로 육성, 주간 팝업 기획전 확대로 온라인 전환 가속화.",
           "articleIndices": [
-            3
+            3,
+            4,
+            6
           ],
           "relatedLinks": [
             {
-              "title": "챗GPT 월렛 재진입에 아마존·네이버·쿠팡 '빗장'…AI 커머스 주도권 전",
-              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307802"
+              "title": "내년엔 더 높이 뛸 거'양'…CU, 새해 키워드 '바운스'",
+              "url": "https://n.news.naver.com/mnews/article/008/0005458612?sid=101"
+            },
+            {
+              "title": "CU, 2027년 키워드 'BOUNCE'…외국인 공략·포켓CU 강화",
+              "url": "https://www.seoultimes.news/news/article.html?no=2000103842"
             }
           ],
-          "articleCount": 1
+          "articleCount": 3
         },
         {
-          "emoji": "📱",
-          "title": "소셜 리뷰 기반 쇼핑 플랫폼",
-          "summary": "AI 기반 소셜미디어·이커머스 리뷰 통합 플랫폼 등장으로 브랜드별·효능별 맞춤형 쇼핑 경험 제공 트렌드.",
+          "emoji": "📊",
+          "title": "온라인 유통 8.1% 성장",
+          "summary": "2026년 온라인 유통업체 매출 8.1% 증가로 오프라인 부진 속 디지털 채널 확대 추세 가속.",
           "articleIndices": [
-            1
+            5
           ],
           "relatedLinks": [
             {
-              "title": "[한국보건산업진흥원 2026년 창업도약패키지 선정기업] AI 기반 소셜 리...",
-              "url": "https://magazine.hankyung.com/job-joy/article/202612201474d"
+              "title": "[2026결산/유통] 홈플러스 멈추고 K뷰티·K푸드 날았다···유통업계, 생...",
+              "url": "https://www.smartbizn.com/news/articleView.html?idxno=163039"
             }
           ],
           "articleCount": 1
@@ -80,34 +86,44 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🎨",
-          "title": "AI 관람 경험 개인화",
-          "summary": "2026 공예트렌드페어에서 AI 활용 관람객 취향 맞춤 동선 안내, 공예·유통 비즈니스 연결 강화.",
+          "emoji": "🤖",
+          "title": "AI 에이전트 커머스 확산",
+          "summary": "2027년 AI 에이전트가 상품 탐색부터 결제까지 대행하는 에이전틱 커머스 시장 본격 개시, 반복 구매 중심.",
           "articleIndices": [
-            1
+            3,
+            4
           ],
           "relatedLinks": [
             {
-              "title": "2026 공예트렌드페어, 일상의 쓰임에서 소장의 가치까지",
-              "url": "https://www.mhj21.com/news/articleView.html?idxno=255399"
+              "title": "2027년 광고 키워드 '크로스오버'…상품 탐색부터 결제까지 AI가",
+              "url": "https://n.news.naver.com/mnews/article/138/0002252997?sid=105"
+            },
+            {
+              "title": "AI 에이전트 판 커진다…LG유플러스, '피클'과 전방위 협력",
+              "url": "https://n.news.naver.com/mnews/article/020/0003771592?sid=101"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         },
         {
-          "emoji": "🛍️",
-          "title": "커머스 기업 AI 혁신 사례",
-          "summary": "CJ ENM 등 커머스 기업의 3년 AI 실증 경험 공유, 외주 대비 자체 역량 강화 필요성 강조.",
+          "emoji": "💼",
+          "title": "G마켓 전사 AI 역량 강화",
+          "summary": "G마켓이 오픈AI·메타와 협력하며 기술팀뿐 아니라 전 직군 임직원 대상 AI 교육 확대로 'AI 네이티브' 전환.",
           "articleIndices": [
+            6,
             5
           ],
           "relatedLinks": [
             {
-              "title": "중견·중소기업의 AI 전환은 ... '현업 주도 AI 혁신... 쌓인 성과 경쟁...",
-              "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134951"
+              "title": "오픈AI·메타와 손잡은 G마켓, 내부 체질도 바꾼다…'AI 네이티브' 전환...",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158573"
+            },
+            {
+              "title": "G마켓, 전사 AI 컨퍼런스 개최…일하는 방식 바꾼다",
+              "url": "https://www.seoultimes.news/news/article.html?no=2000103862"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -115,41 +131,26 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🎤",
-          "title": "리센느 협업 800만개 돌파",
-          "summary": "CU 리센느 협업 상품 출시 3개월 만에 800만개 판매 달성, 팬덤 수요 극대화 전략으로 추가 14종 출시.",
+          "emoji": "🚀",
+          "title": "CU 'BOUNCE' 2027 전략",
+          "summary": "CU가 점포 수 중심 성장에서 벗어나 외국인·세대별 맞춤형 마케팅, 포켓CU 강화, 체험형 특화점포 확대로 질적 성장 추진.",
           "articleIndices": [
             1,
+            2,
             3,
-            4,
-            5
+            4
           ],
           "relatedLinks": [
             {
-              "title": "CU, 리센느 협업 상품 800만개 돌파…호빵 등 먹거리 14종 출시",
-              "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095453"
+              "title": "CU, 편의점 키워드 'BOUNCE'…관광 특화점·스마트 쿠커 확대",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=791647"
             },
             {
-              "title": "호빵·삼김·스낵까지... CU, 리센느 협업 먹거리 14종 추가 출시",
-              "url": "https://www.insight.co.kr/news/586837"
+              "title": "'맞춤형 쇼핑부터 해외 1000호점까지'…CU, 2027년 전략 'BOUNCE' 공개",
+              "url": "https://n.news.naver.com/mnews/article/123/0002396704?sid=101"
             }
           ],
           "articleCount": 4
-        },
-        {
-          "emoji": "🚴",
-          "title": "배달라이더 겨울 쉼터 운영",
-          "summary": "BGF리테일, 서울 CU 3000곳을 배달라이더 겨울 쉼터로 운영, 사회적 책임 강화 및 브랜드 이미지 제고.",
-          "articleIndices": [
-            2
-          ],
-          "relatedLinks": [
-            {
-              "title": "서울 CU 3000곳, 배달라이더 겨울 쉼터로 운영",
-              "url": "https://www.vegannews.co.kr/news/article.html?no=426676"
-            }
-          ],
-          "articleCount": 1
         }
       ]
     },
@@ -157,56 +158,46 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🌶️",
-          "title": "GS25 떡볶퀸 협업 150만개",
-          "summary": "GS25 유튜버 떡볶퀸 협업 떡볶이 150만개 판매 달성, 편의점 업계 유튜버 협업 상품 트렌드 주도.",
+          "emoji": "📈",
+          "title": "GS25 가맹점당 매출 우위",
+          "summary": "GS25가 CU보다 가맹점당 연평균 매출 1947만원 높으며 점포 수 대비 수익성에서 경쟁 우위 입증.",
           "articleIndices": [
-            1,
+            2
+          ],
+          "relatedLinks": [
+            {
+              "title": "편의점 가맹점당 연평균 매출···GS25가 CU보다 1947만원 많아",
+              "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211400"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🍰",
+          "title": "세븐일레븐 신제품 확대",
+          "summary": "세븐일레븐이 딸기머랭롤 등 신제품 9종 한정 출시로 디저트 카테고리 경쟁 강화.",
+          "articleIndices": [
             3
           ],
           "relatedLinks": [
             {
-              "title": "허서홍 GS리테일, 올해 떡볶이 덕 볼까?",
-              "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324403"
-            },
-            {
-              "title": "편의접업계 '닭가슴살양배추쌈' 출시·'크리스마스 치킨 홈파티 행사' 진...",
-              "url": "https://www.wsobi.com/news/articleView.html?idxno=400681"
+              "title": "[유통소식] 롯데백화점, 본점 자체 굿즈 'L.T.M 리유저블백' 재출시",
+              "url": "http://www.4th.kr/news/articleView.html?idxno=2124642"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         },
         {
-          "emoji": "🍗",
-          "title": "세븐일레븐 크리스마스 치킨",
-          "summary": "세븐일레븐 연말 홈파티 수요 공략, 8천원대 가성비 치킨 판매로 지난해 대비 36% 매출 증가.",
+          "emoji": "🎁",
+          "title": "이마트24 크리스마스 선물마켓",
+          "summary": "이마트24가 쿠팡과 함께 32만여개 상품 최대 50% 할인 크리스마스 선물마켓 운영으로 연말 수요 공략.",
           "articleIndices": [
-            6,
-            7
+            5
           ],
           "relatedLinks": [
             {
-              "title": "편의점 4사, 연말 홈파티 수요 잡기 나섰다… 셰프 협업부터 치킨·플래...",
-              "url": "https://www.viva100.com/article/20261221500107"
-            },
-            {
-              "title": "[유통갤러리] 롯데마트 제타, 12월 '월간제타' 진행",
-              "url": "https://theviewers.co.kr/View.aspx?No=4367322"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🎉",
-          "title": "이마트24 셰프 협업 홈파티",
-          "summary": "이마트24 연말 홈파티 수요 겨냥, 셰프 협업 상품·디저트·주류 강화로 냉동 케이크 21% 매출 증가.",
-          "articleIndices": [
-            8
-          ],
-          "relatedLinks": [
-            {
-              "title": "이마트24, 연말 먹거리·주류 강화…홈파티 수요 공략",
-              "url": "http://www.newsdream.kr/news/articleView.html?idxno=124833"
+              "title": "쿠팡, 크리스마스 선물마켓 연다… 32만여개 상품 최대 50% 할인, 언제까...",
+              "url": "https://www.wikitree.co.kr/articles/1185230"
             }
           ],
           "articleCount": 1
@@ -217,39 +208,31 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🎂",
-          "title": "연말 홈파티 디저트·주류 붐",
-          "summary": "편의점 4사 크리스마스·연말 홈파티 수요 공략, 냉동 케이크·디저트 21%, 와인 15% 매출 증가.",
+          "emoji": "🍫",
+          "title": "크라운제과 레드벨벳 한정판",
+          "summary": "크라운제과가 빅콘·키커바에 레드벨벳 맛 입힌 겨울 한정판을 CU 30만개 한정 판매로 편의점 디저트 경쟁 심화.",
           "articleIndices": [
-            1,
-            2,
-            3,
-            4,
-            5
+            2
           ],
           "relatedLinks": [
             {
-              "title": "편의점업계, 크리스마스·연말 모임 공략…먹거리·주류 할인",
-              "url": "https://n.news.naver.com/mnews/article/001/0016510672?sid=101"
-            },
-            {
-              "title": "연말 홈파티 수요 잡아라… 이마트24, 셰프 협업 먹거리부터 주류까지 ...",
-              "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7112"
+              "title": "크라운제과, 빅콘·키커바에 레드벨벳 입혔다…겨울 한정판 출시",
+              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142847"
             }
           ],
-          "articleCount": 5
+          "articleCount": 1
         },
         {
-          "emoji": "✨",
-          "title": "편의점 협업 신상 상품 경쟁",
-          "summary": "CU 리센느, GS25 떡볶퀸 등 편의점 협업 상품 판매 호조, 유튜버·아이돌 협업 신상 트렌드 확산.",
+          "emoji": "🍜",
+          "title": "K푸드 수출 신기록",
+          "summary": "K푸드가 라면 중심으로 역대 최대 수출 실적 달성, 내수 부진 속 해외 시장이 성장 주도.",
           "articleIndices": [
-            8
+            3
           ],
           "relatedLinks": [
             {
-              "title": "[오늘의 신상] CU·GS25·세븐일레븐 '리센느 호빵부터 떡볶퀸 떡볶이·...",
-              "url": "http://www.kdfnews.com/news/articleView.html?idxno=192513"
+              "title": "K푸드·K뷰티, 수출 신기록…해외서 성장판 키웠다[2026년 유통결산]③",
+              "url": "https://n.news.naver.com/mnews/article/421/0009357865?sid=101"
             }
           ],
           "articleCount": 1
