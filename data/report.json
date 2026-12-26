@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-25T01:59:07.272Z",
+  "generatedAt": "2026-12-26T01:54:42.634Z",
   "summary": [
-    "CU, 포켓CU 어워즈로 고객 충성도 데이터 마케팅 강화",
-    "편의점 디저트 경쟁 심화: 머랭롤·두쫀쿠 신제품 잇따라 출시",
-    "쿠팡 개인정보 유출 사태로 이커머스 신뢰도 추락, 충성고객 확보 경쟁 심화"
+    "CU 외국인 매출 50% 증가, 미국인 중심 새로운 고객층 확보",
+    "편의점 디저트 열풍 지속, 두쫀쿠·머랭롤 등 SNS 트렌드 상품 주도",
+    "AI 에이전트 커머스 확산, 네이버·카카오 등 플랫폼 쇼핑 경험 혁신"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🛒",
-          "title": "슈퍼마켓 근거리 장보기 수요 부상",
-          "summary": "대형마트와 편의점 사이에서 정체성 위기를 겪던 슈퍼마켓이 근거리 장보기 수요 증가로 새로운 성장 기회를 모색하고 있다.",
+          "emoji": "🏪",
+          "title": "편의점 5만개 경쟁 종착점",
+          "summary": "국내 편의점 업계가 포화 상태에서 '많이'보다 '잘 파는' 전략으로 전환하며 차별화 경쟁 심화.",
           "articleIndices": [
             1
           ],
           "relatedLinks": [
             {
-              "title": "[아듀 2026-유통③슈퍼마켓] '작은 대형마트'는 옛말…동네 장보기 시장...",
-              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103876"
+              "title": "[아듀 2026-유통④편의점] 5만개 점포 경쟁의 종착점…'많이'보다 '잘 파...",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103888"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🎁",
-          "title": "2027년 붉은 양 테마 신년 마케팅",
-          "summary": "유통업계가 정미년 붉은 양의 해를 맞아 한정판 주류, 케이크, 교통카드 등 다양한 신년 테마 상품으로 연말연시 소비 특수를 노린다.",
+          "emoji": "🛒",
+          "title": "슈퍼마켓 근거리 장보기 전환",
+          "summary": "대형마트와 편의점 사이 정체성 위기에서 벗어나 근거리 장보기 수요 중심으로 재포지셔닝.",
           "articleIndices": [
-            5
+            3
           ],
           "relatedLinks": [
             {
-              "title": "[Weekly New쇼핑] 2027년 행운을 담아 … '붉은 양'이 온다",
-              "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450078.html"
+              "title": "[아듀 2026-유통③슈퍼마켓] '작은 대형마트'는 옛말…동네 장보기 시장...",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103876"
             }
           ],
           "articleCount": 1
@@ -45,34 +45,39 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "🔐",
+          "emoji": "📱",
           "title": "쿠팡 개인정보 유출 신뢰 위기",
-          "summary": "쿠팡의 대규모 개인정보 유출 사태로 고객 이탈과 과징금이 발생하며 이커머스 시장의 신뢰도가 추락하고 충성고객 확보 경쟁이 심화되고 있다.",
+          "summary": "쿠팡의 대규모 개인정보 유출 사태로 고객 이탈과 과징금 부담이 이커머스 시장의 최대 이슈로 부상.",
           "articleIndices": [
             1
           ],
           "relatedLinks": [
             {
-              "title": "이커머스는 충성고객, 백화점은 외국인…달라진 유통가 성장 공식 [2026 ...]",
+              "title": "이커머스는 충성고객, 백화점은 외국인…달라진 유통가 성장 공식 [2026 ...",
               "url": "https://www.kukinews.com/article/view/kuk202612210141?mtm_campaign=naver"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🎯",
-          "title": "CJ올리브영 선물 서비스 44% 증가",
-          "summary": "CJ올리브영의 연말 기획전 상품 주문액이 23% 증가했고, 모바일 선물 서비스는 44% 증가하며 버티컬 커머스형 플랫폼 전략이 성과를 거두고 있다.",
+          "emoji": "🎁",
+          "title": "모바일 선물 서비스 버티컬화",
+          "summary": "올리브영·네이버·카카오 등이 메신저 기반 범용 플랫폼에서 자사 앱·물류·픽업 연계 버티컬 커머스로 진화.",
           "articleIndices": [
-            6
+            6,
+            7
           ],
           "relatedLinks": [
             {
               "title": "CJ올리브영, 연말 기획전 상품 주문액 23% 증가…'선물하기'는 44%↑",
               "url": "http://www.kdfnews.com/news/articleView.html?idxno=192744"
+            },
+            {
+              "title": "[네이버가 일하는 법] 최수연이 강조한 '팀네이버'…협업으로 쇼핑 경험...",
+              "url": "https://www.news2day.co.kr/article/20261224500155"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -80,31 +85,36 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "⚠️",
-          "title": "유통업계 개인정보 보호 민낯 노출",
-          "summary": "2026년 유통업계가 쿠팡, 할리스 등에서 수천만 고객정보 유출 사태를 겪으며 AI 기반 추천 시스템 운영 과정에서의 개인정보 보안 문제가 대두되었다.",
+          "emoji": "🤖",
+          "title": "AI 에이전트 커머스 확산",
+          "summary": "네이버·카카오·토스 등이 AI 에이전트를 검색·쇼핑·결제에 접목하며 소비자 의사결정 자동화 추진.",
           "articleIndices": [
-            1
+            6,
+            9
           ],
           "relatedLinks": [
             {
-              "title": "[2026 리와인드] 쿠팡부터 할리스까지…수천만 고객정보가 위험에",
-              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318583"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🤖",
-          "title": "AI 에이전트 쇼핑 서비스 확대",
-          "summary": "네이버 등 플랫폼이 자체 AI 모델과 커머스 서비스를 연계해 AI 에이전트 기반 상품 검색·비교·구매 자동화 서비스를 확대하고 있다.",
-          "articleIndices": [
-            3
-          ],
-          "relatedLinks": [
+              "title": "[금융의 미래] '에이전트 AI'의 등장…판이 바뀐다",
+              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318565"
+            },
             {
               "title": "AI 에이전트 코인 1.47% 상승… 오리진트레일만 두드러진 '신바람'",
               "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517905"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🛡️",
+          "title": "유통업계 반품 사기 AI 대응",
+          "summary": "유럽·미국 등 해외 유통업계가 AI를 동원해 환불 사기와 거지 소비 문제에 대응하는 추세 확산.",
+          "articleIndices": [
+            4
+          ],
+          "relatedLinks": [
+            {
+              "title": "회 4점 남기고 '환불해달라'…사장님들 속 터지는 '거지 소비' [권용훈의...",
+              "url": "https://n.news.naver.com/mnews/article/015/0005369926?sid=102"
             }
           ],
           "articleCount": 1
@@ -115,13 +125,13 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🏆",
-          "title": "포켓CU 어워즈 고객 데이터 마케팅",
-          "summary": "CU가 포켓CU 이용 데이터 기반 '2026 포켓CU 어워즈'를 개최해 고객별 이색적인 구매 기록을 공유하며 앱 기반 고객 충성도 마케팅을 강화했다.",
+          "emoji": "🌟",
+          "title": "포켓CU 어워즈 고객 데이터 활용",
+          "summary": "CU가 포켓CU 이용 데이터 기반 '2026 포켓CU 어워즈'로 고객 충성도 강화 및 브랜드 접점 확대.",
           "articleIndices": [
-            1,
             2,
-            3
+            3,
+            4
           ],
           "relatedLinks": [
             {
@@ -137,8 +147,8 @@
         },
         {
           "emoji": "🌍",
-          "title": "CU 외국인 매출 50% 증가",
-          "summary": "CU의 외국인 매출이 전년 동기 대비 50.3% 증가했고 외국인 결제 건수가 4000만건으로 역대 최대를 기록하며 미국인 고객층 확대가 주도했다.",
+          "title": "CU 외국인 매출 50% 급증",
+          "summary": "CU의 외국인 매출이 전년 동기 대비 50.3% 증가하며 미국인 중심 새로운 고객층 확보 성과.",
           "articleIndices": [
             6
           ],
@@ -156,46 +166,46 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "GS25 디저트 신제품 경쟁",
-          "summary": "GS25가 '두바이쫀득초코볼' 등 디저트 신제품으로 편의점 디저트 경쟁에 참여하며 머랭롤 신제품 출시도 준비 중이다.",
+          "emoji": "🎮",
+          "title": "GS25 넥슨 IP 협업 3년 연속",
+          "summary": "GS25가 넥슨 '블루 아카이브' IP와 3년 연속 협업하며 컬래버 상품으로 월 200만개 판매 달성.",
           "articleIndices": [
             1
           ],
           "relatedLinks": [
             {
-              "title": "[2026 유통 결산]두쫀쿠에서 머랭롤까지…'디저트 경쟁'",
-              "url": "https://n.news.naver.com/mnews/article/648/0000053798?sid=101"
+              "title": "넥슨 '블루 아카이브' IP 파워 전방위 확대",
+              "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408746"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🍗",
-          "title": "GS25 간편식 신메뉴 9900원 출시",
-          "summary": "GS25가 유명 셰프 협업으로 통닭다리 2개와 크림파스타를 곁들인 간편식을 9900원에 출시하며 프리미엄 간편식 시장을 공략하고 있다.",
+          "emoji": "🍪",
+          "title": "세븐일레븐 디저트 SNS 검색 33배",
+          "summary": "세븐일레븐의 디저트 상품이 앱 검색량 33배 증가로 편의점 디저트 열풍의 주요 플레이어로 부상.",
           "articleIndices": [
-            4
+            6
           ],
           "relatedLinks": [
             {
-              "title": "통닭다리 2개에 파스타까지 9900원…연말 송년회도 집에서",
-              "url": "https://n.news.naver.com/mnews/article/022/0004185837?sid=101"
+              "title": "두쫀쿠에서 머랭롤까지…1년 내내 편의점 달군 '디저트'",
+              "url": "https://www.newsway.co.kr/news/view?ud=2026122411150063549"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🎁",
-          "title": "이마트24 문화유산 테마 디저트",
-          "summary": "이마트24가 우리 문화유산을 소재로 한 '생각보다 쫀득한 커피' 등 디저트를 출시하며 전통 문화를 활용한 차별화 전략을 펼치고 있다.",
+          "emoji": "🍝",
+          "title": "이마트24 프리미엄 홈파티 상품",
+          "summary": "이마트24가 스테이크·파스타 등 2만원대 프리미엄 냉동 식품으로 연말 홈파티 수요 공략.",
           "articleIndices": [
-            3
+            7
           ],
           "relatedLinks": [
             {
-              "title": "[먹어보니] '유물'의 맛있는 변신···이마트24 '생각보다 쫀득한 커...",
-              "url": "https://www.ekn.kr/web/view.php?key=20261224020237923"
+              "title": "스테이크에 파스타까지 2만원도 안 돼…연말 외식 대신 홈파티",
+              "url": "https://n.news.naver.com/mnews/article/022/0004185961?sid=101"
             }
           ],
           "articleCount": 1
@@ -206,32 +216,33 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍮",
-          "title": "편의점 머랭롤 열풍 확산",
-          "summary": "CU의 '피스타치오 머랭롤' 출시 이후 세븐일레븐, GS25, 이마트24 등 전 편의점이 머랭롤 신제품을 잇따라 출시하며 디저트 경쟁이 심화되고 있다.",
+          "emoji": "🍪",
+          "title": "두쫀쿠·머랭롤 편의점 디저트 열풍",
+          "summary": "CU 두바이식 쫀득 쿠키 400만개 판매, 외국인 25% 구매로 SNS 트렌드 디저트가 편의점 매출 주도.",
           "articleIndices": [
             1,
-            5
+            4,
+            9
           ],
           "relatedLinks": [
             {
-              "title": "[유프로의 AI픽] \"성심당 딸기시루 오픈런·편의점까지 번진 머랭롤\"...",
-              "url": "https://www.mediapen.com/news/view/1146838"
+              "title": "두쫀쿠부터 과일모찌까지…유통가 강타한 올해 SNS 인기 디저트",
+              "url": "https://n.news.naver.com/mnews/article/030/0003500847?sid=101"
             }
           ],
-          "articleCount": 2
+          "articleCount": 3
         },
         {
-          "emoji": "🎊",
-          "title": "GS25 양띠 에디션 한정판 주류",
-          "summary": "GS25가 2027년 정미년 붉은 양의 해를 맞아 양 테마 위스키, 와인, 전통주, 맥주, 교통카드 등 한정판 상품을 출시하며 신년 마케팅을 강화했다.",
+          "emoji": "🍰",
+          "title": "2027 로컬 미러링 디저트 트렌드",
+          "summary": "2027년 F&B 트렌드로 특정 지역 정체성을 재해석한 '로컬 미러링' 디저트가 주목받을 전망.",
           "articleIndices": [
-            4
+            9
           ],
           "relatedLinks": [
             {
-              "title": "[오늘의신상] GS25, 붉은 양의 해 맞아 위스키·와인 한정판 출시",
-              "url": "https://n.news.naver.com/mnews/article/277/0005860572?sid=101"
+              "title": "두쫀쿠→한정선→머랭롤⋯2027년엔 '이런 디저트' 뜬다는데? [솔드아웃...",
+              "url": "https://www.etoday.co.kr/news/view/2665238"
             }
           ],
           "articleCount": 1
