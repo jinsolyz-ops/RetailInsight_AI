@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-26T01:54:42.634Z",
+  "generatedAt": "2026-12-27T01:05:50.637Z",
   "summary": [
-    "CU 외국인 매출 50% 증가, 미국인 중심 새로운 고객층 확보",
-    "편의점 디저트 열풍 지속, 두쫀쿠·머랭롤 등 SNS 트렌드 상품 주도",
-    "AI 에이전트 커머스 확산, 네이버·카카오 등 플랫폼 쇼핑 경험 혁신"
+    "CU, 챗GPT·클로드 등 AI 플랫폼 연동으로 대화형 커머스 시대 개막",
+    "편의점 프리미엄 디저트·케이크 열풍으로 스몰럭셔리 트렌드 확산",
+    "온라인쇼핑 300조원 시대 진입, AI 쇼핑·GEO 최적화가 새로운 경쟁력"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🏪",
-          "title": "편의점 5만개 경쟁 종착점",
-          "summary": "국내 편의점 업계가 포화 상태에서 '많이'보다 '잘 파는' 전략으로 전환하며 차별화 경쟁 심화.",
+          "emoji": "🛍️",
+          "title": "편의점 프리미엄 디저트 열풍",
+          "summary": "CU·GS25·세븐일레븐이 프리미엄 케이크·아이스크림 출시로 스몰럭셔리 트렌드를 선도하며 편의점 간편식품 매출 급증.",
           "articleIndices": [
-            1
+            2
           ],
           "relatedLinks": [
             {
-              "title": "[아듀 2026-유통④편의점] 5만개 점포 경쟁의 종착점…'많이'보다 '잘 파...",
-              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103888"
+              "title": "\"호텔 케이크 안 부럽네\"…2만5000개 완판된 편의점 케이크",
+              "url": "https://n.news.naver.com/mnews/article/024/0000110619?sid=101"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🛒",
-          "title": "슈퍼마켓 근거리 장보기 전환",
-          "summary": "대형마트와 편의점 사이 정체성 위기에서 벗어나 근거리 장보기 수요 중심으로 재포지셔닝.",
+          "emoji": "🌏",
+          "title": "해외 K편의점 K-식품 효자상품",
+          "summary": "GS25의 베트남·캄보디아 진출 점포에서 한강라면·즉석떡볶이 등 한국식 먹거리가 매출 상위권을 차지하며 글로벌 확장 전략 성과.",
           "articleIndices": [
             3
           ],
           "relatedLinks": [
             {
-              "title": "[아듀 2026-유통③슈퍼마켓] '작은 대형마트'는 옛말…동네 장보기 시장...",
-              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103876"
+              "title": "\"카자흐스탄선 김밥, 베트남선 떡볶이\"…올해 해외 K편의점 효자 상품",
+              "url": "https://n.news.naver.com/mnews/article/011/0004696762?sid=101"
             }
           ],
           "articleCount": 1
@@ -45,39 +45,34 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "📱",
-          "title": "쿠팡 개인정보 유출 신뢰 위기",
-          "summary": "쿠팡의 대규모 개인정보 유출 사태로 고객 이탈과 과징금 부담이 이커머스 시장의 최대 이슈로 부상.",
+          "emoji": "💬",
+          "title": "스타벅스 마케팅 논란 여파",
+          "summary": "스타벅스의 5·18 마케팅 논란으로 불매 확산, 카카오톡 선물하기·기프티콘 등 이커머스 선물 채널에서 최상위 지위 상실.",
           "articleIndices": [
             1
           ],
           "relatedLinks": [
             {
-              "title": "이커머스는 충성고객, 백화점은 외국인…달라진 유통가 성장 공식 [2026 ...",
-              "url": "https://www.kukinews.com/article/view/kuk202612210141?mtm_campaign=naver"
+              "title": "[한국경제 판 바뀌었다③] 고개 숙인 스타벅스…브랜딩 재정비 총력",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=761728"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🎁",
-          "title": "모바일 선물 서비스 버티컬화",
-          "summary": "올리브영·네이버·카카오 등이 메신저 기반 범용 플랫폼에서 자사 앱·물류·픽업 연계 버티컬 커머스로 진화.",
+          "emoji": "🤖",
+          "title": "AI 쇼핑 시대 GEO 최적화 부상",
+          "summary": "온라인쇼핑 300조원 시대 진입 속 생성형 AI 답변에 상품·브랜드가 노출되는 GEO(생성형 엔진 최적화)가 새로운 경쟁력으로 부상.",
           "articleIndices": [
-            6,
-            7
+            2
           ],
           "relatedLinks": [
             {
-              "title": "CJ올리브영, 연말 기획전 상품 주문액 23% 증가…'선물하기'는 44%↑",
-              "url": "http://www.kdfnews.com/news/articleView.html?idxno=192744"
-            },
-            {
-              "title": "[네이버가 일하는 법] 최수연이 강조한 '팀네이버'…협업으로 쇼핑 경험...",
-              "url": "https://www.news2day.co.kr/article/20261224500155"
+              "title": "[아듀 2026-유통⑤ 온라인쇼핑] 300조원 눈앞…배송 전쟁 넘어 'AI 쇼핑'",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103889"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         }
       ]
     },
@@ -85,36 +80,38 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🤖",
-          "title": "AI 에이전트 커머스 확산",
-          "summary": "네이버·카카오·토스 등이 AI 에이전트를 검색·쇼핑·결제에 접목하며 소비자 의사결정 자동화 추진.",
+          "emoji": "🎯",
+          "title": "CU 포켓CU MCP 서비스 출시",
+          "summary": "CU가 챗GPT·클로드·카카오툴즈 등 주요 AI 플랫폼에 포켓CU 데이터를 연동, 상품 추천·재고 조회·할인 정보를 대화형으로 제공하는 AI 쇼핑 서비스 본격화.",
           "articleIndices": [
+            1,
             6,
+            8,
             9
           ],
           "relatedLinks": [
             {
-              "title": "[금융의 미래] '에이전트 AI'의 등장…판이 바뀐다",
-              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318565"
+              "title": "'머랭롤 있는 CU 찾아줘'…CU, 챗GPT·클로드와 쇼핑 연동",
+              "url": "https://n.news.naver.com/mnews/article/003/0014407842?sid=101"
             },
             {
-              "title": "AI 에이전트 코인 1.47% 상승… 오리진트레일만 두드러진 '신바람'",
-              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517905"
+              "title": "CU, 챗GPT·클로드에 포켓CU 연동…AI 쇼핑 서비스 본격화",
+              "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134622"
             }
           ],
-          "articleCount": 2
+          "articleCount": 4
         },
         {
-          "emoji": "🛡️",
-          "title": "유통업계 반품 사기 AI 대응",
-          "summary": "유럽·미국 등 해외 유통업계가 AI를 동원해 환불 사기와 거지 소비 문제에 대응하는 추세 확산.",
+          "emoji": "📊",
+          "title": "CU 빅데이터 AI 모니터링 시스템",
+          "summary": "CU의 BGF리테일 빅데이터팀이 해외 SNS·검색 데이터를 자체 AI로 모니터링해 초단기 트렌드 상품을 선제적으로 발굴, 편의점 상품 기획 경쟁력 강화.",
           "articleIndices": [
-            4
+            2
           ],
           "relatedLinks": [
             {
-              "title": "회 4점 남기고 '환불해달라'…사장님들 속 터지는 '거지 소비' [권용훈의...",
-              "url": "https://n.news.naver.com/mnews/article/015/0005369926?sid=102"
+              "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
+              "url": "https://n.news.naver.com/mnews/article/001/0016521314?sid=101"
             }
           ],
           "articleCount": 1
@@ -125,40 +122,25 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🌟",
-          "title": "포켓CU 어워즈 고객 데이터 활용",
-          "summary": "CU가 포켓CU 이용 데이터 기반 '2026 포켓CU 어워즈'로 고객 충성도 강화 및 브랜드 접점 확대.",
+          "emoji": "🤖",
+          "title": "포켓CU MCP AI 플랫폼 연동",
+          "summary": "BGF리테일 CU가 챗GPT·클로드·카카오툴즈 등 외부 AI 플랫폼과 포켓CU를 연동, 상품 추천·재고 조회·할인 정보를 AI 대화형으로 제공하는 혁신 서비스 개시.",
           "articleIndices": [
+            1,
             2,
             3,
-            4
+            4,
+            5,
+            6,
+            7
           ],
           "relatedLinks": [
             {
-              "title": "CU 점포 연 1600회 찾고 러닝 4243km···고객 이용 기록 눈길",
-              "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751628"
-            },
-            {
-              "title": "CU, '2026 포켓CU 어워즈' 진행…편의점 단골들 이색 기록 공유",
-              "url": "https://www.socialvalue.kr/news/view/1065596992520375"
+              "title": "\"근처 매장에 머랭롤 있어?\"…CU, AI 쇼핑 서비스 도입",
+              "url": "https://n.news.naver.com/mnews/article/018/0006431143?sid=101"
             }
           ],
-          "articleCount": 3
-        },
-        {
-          "emoji": "🌍",
-          "title": "CU 외국인 매출 50% 급증",
-          "summary": "CU의 외국인 매출이 전년 동기 대비 50.3% 증가하며 미국인 중심 새로운 고객층 확보 성과.",
-          "articleIndices": [
-            6
-          ],
-          "relatedLinks": [
-            {
-              "title": "CU 외국인 매출 지형 변화…미국인 존재감 커졌다",
-              "url": "http://www.newsprime.co.kr/news/article.html?no=760716"
-            }
-          ],
-          "articleCount": 1
+          "articleCount": 7
         }
       ]
     },
@@ -166,46 +148,31 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🎮",
-          "title": "GS25 넥슨 IP 협업 3년 연속",
-          "summary": "GS25가 넥슨 '블루 아카이브' IP와 3년 연속 협업하며 컬래버 상품으로 월 200만개 판매 달성.",
+          "emoji": "🎤",
+          "title": "세븐일레븐 성시경 라면 콜라보",
+          "summary": "세븐일레븐이 성시경과 협업한 '시경 픽 리얼 소고기 육개장 칼면' 3900원 프리미엄 컵라면 출시로 셀러브리티 마케팅 강화.",
           "articleIndices": [
-            1
+            5
           ],
           "relatedLinks": [
             {
-              "title": "넥슨 '블루 아카이브' IP 파워 전방위 확대",
-              "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408746"
+              "title": "3900원짜리 '성시경 라면', 이름값 할까 [먹어보고서]",
+              "url": "https://n.news.naver.com/mnews/article/018/0006431131?sid=103"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🍪",
-          "title": "세븐일레븐 디저트 SNS 검색 33배",
-          "summary": "세븐일레븐의 디저트 상품이 앱 검색량 33배 증가로 편의점 디저트 열풍의 주요 플레이어로 부상.",
+          "emoji": "☕",
+          "title": "이마트 스타벅스 적자 영향",
+          "summary": "신세계그룹 산하 이마트의 스타벅스 사업이 5·18 마케팅 논란으로 불매 확산, 국내 진출 27년 만에 첫 분기 적자 기록.",
           "articleIndices": [
-            6
+            8
           ],
           "relatedLinks": [
             {
-              "title": "두쫀쿠에서 머랭롤까지…1년 내내 편의점 달군 '디저트'",
-              "url": "https://www.newsway.co.kr/news/view?ud=2026122411150063549"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🍝",
-          "title": "이마트24 프리미엄 홈파티 상품",
-          "summary": "이마트24가 스테이크·파스타 등 2만원대 프리미엄 냉동 식품으로 연말 홈파티 수요 공략.",
-          "articleIndices": [
-            7
-          ],
-          "relatedLinks": [
-            {
-              "title": "스테이크에 파스타까지 2만원도 안 돼…연말 외식 대신 홈파티",
-              "url": "https://n.news.naver.com/mnews/article/022/0004185961?sid=101"
+              "title": "[2026 유통 빅뉴스] ①스타벅스 사태가 남긴 것",
+              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220543"
             }
           ],
           "articleCount": 1
@@ -216,33 +183,36 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍪",
-          "title": "두쫀쿠·머랭롤 편의점 디저트 열풍",
-          "summary": "CU 두바이식 쫀득 쿠키 400만개 판매, 외국인 25% 구매로 SNS 트렌드 디저트가 편의점 매출 주도.",
+          "emoji": "🍰",
+          "title": "편의점 프리미엄 디저트 대세",
+          "summary": "CU 생딸기 초코 케이크 닷새 만에 3만개 판매, GS25·세븐일레븐도 프리미엄 케이크 출시로 편의점 디저트 시장 고급화 트렌드 확산.",
           "articleIndices": [
             1,
+            2,
+            3,
             4,
-            9
+            5,
+            7
           ],
           "relatedLinks": [
             {
-              "title": "두쫀쿠부터 과일모찌까지…유통가 강타한 올해 SNS 인기 디저트",
-              "url": "https://n.news.naver.com/mnews/article/030/0003500847?sid=101"
+              "title": "[방금 맛봤수다] 아이스크림에 재료가 9개뿐?…빙그레 '클린라벨' 뚜",
+              "url": "https://n.news.naver.com/mnews/article/117/0004136307?sid=102"
             }
           ],
-          "articleCount": 3
+          "articleCount": 6
         },
         {
-          "emoji": "🍰",
-          "title": "2027 로컬 미러링 디저트 트렌드",
-          "summary": "2027년 F&B 트렌드로 특정 지역 정체성을 재해석한 '로컬 미러링' 디저트가 주목받을 전망.",
+          "emoji": "🍜",
+          "title": "편의점 신상 한정판 빠른 회전",
+          "summary": "두쫀쿠·한정선 찹쌀떡·민음사빵 등 편의점 신상이 밀리언셀러 기록하는 반면 3주 만에 식는 제품도 나타나며 초단기 트렌드 가속화.",
           "articleIndices": [
-            9
+            6
           ],
           "relatedLinks": [
             {
-              "title": "두쫀쿠→한정선→머랭롤⋯2027년엔 '이런 디저트' 뜬다는데? [솔드아웃...",
-              "url": "https://www.etoday.co.kr/news/view/2665238"
+              "title": "성심당 '딸기시루' vs 뚜레쥬르 '곰인형'…연말 케이크 대세는[이 ...]",
+              "url": "https://n.news.naver.com/mnews/article/018/0006431109?sid=101"
             }
           ],
           "articleCount": 1
