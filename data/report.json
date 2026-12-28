@@ -1,43 +1,48 @@
 {
-  "generatedAt": "2026-12-27T01:05:50.637Z",
+  "generatedAt": "2026-12-28T01:48:02.385Z",
   "summary": [
-    "CU, 챗GPT·클로드 등 AI 플랫폼 연동으로 대화형 커머스 시대 개막",
-    "편의점 프리미엄 디저트·케이크 열풍으로 스몰럭셔리 트렌드 확산",
-    "온라인쇼핑 300조원 시대 진입, AI 쇼핑·GEO 최적화가 새로운 경쟁력"
+    "CU 점주·근무자 4만8천명 개인정보 유출, 이달 두 번째 보안 사고 발생",
+    "GS25 밀크티·웰니스 음료 매출 81%, 55% 증가로 2027년 핵심 전략 상품 육성",
+    "세븐일레븐 딸기듬뿍스무디·산리오 협업 디저트로 겨울철 즉석음료·디저트 시장 공략"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🛍️",
-          "title": "편의점 프리미엄 디저트 열풍",
-          "summary": "CU·GS25·세븐일레븐이 프리미엄 케이크·아이스크림 출시로 스몰럭셔리 트렌드를 선도하며 편의점 간편식품 매출 급증.",
+          "emoji": "🎁",
+          "title": "설 선물세트 사전예약 전쟁",
+          "summary": "백화점 3사가 크리스마스 직후 2027년 설 선물세트 사전예약을 시작하며 최대 60% 할인으로 명절 선물 시장 선점 경쟁 본격화.",
           "articleIndices": [
-            2
+            1
           ],
           "relatedLinks": [
             {
-              "title": "\"호텔 케이크 안 부럽네\"…2만5000개 완판된 편의점 케이크",
-              "url": "https://n.news.naver.com/mnews/article/024/0000110619?sid=101"
+              "title": "[테크M 이슈] 크리스마스 끝나자마자 '설 전쟁'…백화점 3사, 최대 60% 할...",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158704"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🌏",
-          "title": "해외 K편의점 K-식품 효자상품",
-          "summary": "GS25의 베트남·캄보디아 진출 점포에서 한강라면·즉석떡볶이 등 한국식 먹거리가 매출 상위권을 차지하며 글로벌 확장 전략 성과.",
+          "emoji": "🤖",
+          "title": "AI 쇼핑 경쟁 본격화",
+          "summary": "신세계그룹 정용진 회장이 AI를 신성장동력으로 선언하며 오프라인·온라인 데이터 연계 개인화 추천 경쟁이 글로벌 유통업계 트렌드로 확산.",
           "articleIndices": [
-            3
+            5,
+            6
           ],
           "relatedLinks": [
             {
-              "title": "\"카자흐스탄선 김밥, 베트남선 떡볶이\"…올해 해외 K편의점 효자 상품",
-              "url": "https://n.news.naver.com/mnews/article/011/0004696762?sid=101"
+              "title": "'승계자 아닌 창업자' 선언한 정용진…신세계의 다음 10년이 달라진다",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158708"
+            },
+            {
+              "title": "아마존의 '위험한 베팅' 주목한 정용진…신세계도 AI로 승부수",
+              "url": "https://n.news.naver.com/mnews/article/421/0009367359?sid=101"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -45,31 +50,36 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "💬",
-          "title": "스타벅스 마케팅 논란 여파",
-          "summary": "스타벅스의 5·18 마케팅 논란으로 불매 확산, 카카오톡 선물하기·기프티콘 등 이커머스 선물 채널에서 최상위 지위 상실.",
+          "emoji": "🔐",
+          "title": "이커머스 개인정보 유출 도미노",
+          "summary": "2026년 쿠팡을 필두로 롯데온·G마켓·SSG닷컴·11번가 등 5대 이커머스 모두 개인정보 유출 사고를 겪으며 보안 리스크 현실화.",
           "articleIndices": [
-            1
+            2,
+            3
+          ],
+          "relatedLinks": [
+            {
+              "title": "[2026 유통·바이오 결산 Top10] '구멍 뚫린' 이커머스, 식품업계 희망퇴...",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=761845"
+            },
+            {
+              "title": "[2026 유통결산①] 개인정보 유출 도미노… 보안 리스크 현실화",
+              "url": "https://www.viva100.com/article/20261223500774"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "☕",
+          "title": "스타벅스 마케팅 논란 후 선물하기 시장 재편",
+          "summary": "2026년 최대 이슈인 스타벅스 마케팅 논란 이후 카카오톡 선물하기·기프티콘 최상위 지위 흔들리며 이커머스 선물 시장 구도 변화.",
+          "articleIndices": [
+            4
           ],
           "relatedLinks": [
             {
               "title": "[한국경제 판 바뀌었다③] 고개 숙인 스타벅스…브랜딩 재정비 총력",
               "url": "https://www.econovill.com/news/articleView.html?idxno=761728"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🤖",
-          "title": "AI 쇼핑 시대 GEO 최적화 부상",
-          "summary": "온라인쇼핑 300조원 시대 진입 속 생성형 AI 답변에 상품·브랜드가 노출되는 GEO(생성형 엔진 최적화)가 새로운 경쟁력으로 부상.",
-          "articleIndices": [
-            2
-          ],
-          "relatedLinks": [
-            {
-              "title": "[아듀 2026-유통⑤ 온라인쇼핑] 300조원 눈앞…배송 전쟁 넘어 'AI 쇼핑'",
-              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103889"
             }
           ],
           "articleCount": 1
@@ -80,38 +90,37 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "🎯",
-          "title": "CU 포켓CU MCP 서비스 출시",
-          "summary": "CU가 챗GPT·클로드·카카오툴즈 등 주요 AI 플랫폼에 포켓CU 데이터를 연동, 상품 추천·재고 조회·할인 정보를 대화형으로 제공하는 AI 쇼핑 서비스 본격화.",
+          "emoji": "🚀",
+          "title": "신세계 AI 신성장동력 선언",
+          "summary": "신세계그룹 정용진 회장이 2027년 신년사에서 AI 활용 신규 사업 발굴과 기존 사업 혁신을 통한 성장 전략 강조, 이마트·신세계백화점 실적 견인.",
           "articleIndices": [
             1,
-            6,
-            8,
-            9
+            2,
+            3
           ],
           "relatedLinks": [
             {
-              "title": "'머랭롤 있는 CU 찾아줘'…CU, 챗GPT·클로드와 쇼핑 연동",
-              "url": "https://n.news.naver.com/mnews/article/003/0014407842?sid=101"
+              "title": "[2027 신년사] 신세계 정용진 '승계자 아닌 창업자 자세로 일할 것'",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099745"
             },
             {
-              "title": "CU, 챗GPT·클로드에 포켓CU 연동…AI 쇼핑 서비스 본격화",
-              "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134622"
+              "title": "정용진 신세계그룹 회장 '창업자 자세로'…AI·글로벌 콘텐츠로 유통 본...",
+              "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771419"
             }
           ],
-          "articleCount": 4
+          "articleCount": 3
         },
         {
-          "emoji": "📊",
-          "title": "CU 빅데이터 AI 모니터링 시스템",
-          "summary": "CU의 BGF리테일 빅데이터팀이 해외 SNS·검색 데이터를 자체 AI로 모니터링해 초단기 트렌드 상품을 선제적으로 발굴, 편의점 상품 기획 경쟁력 강화.",
+          "emoji": "🤖",
+          "title": "AI 쇼핑 에이전트 성장",
+          "summary": "네이버 피클 주간 이용자 300만 돌파, 메타 뮤즈 등 AI 에이전트 기반 쇼핑 서비스 급성장으로 리테일테크 혁신 가속화.",
           "articleIndices": [
-            2
+            5
           ],
           "relatedLinks": [
             {
-              "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
-              "url": "https://n.news.naver.com/mnews/article/001/0016521314?sid=101"
+              "title": "피클 주간 이용자 300만 돌파…네이버 버드도 급성장",
+              "url": "https://n.news.naver.com/mnews/article/008/0005460732?sid=105"
             }
           ],
           "articleCount": 1
@@ -122,25 +131,25 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🤖",
-          "title": "포켓CU MCP AI 플랫폼 연동",
-          "summary": "BGF리테일 CU가 챗GPT·클로드·카카오툴즈 등 외부 AI 플랫폼과 포켓CU를 연동, 상품 추천·재고 조회·할인 정보를 AI 대화형으로 제공하는 혁신 서비스 개시.",
+          "emoji": "🚨",
+          "title": "CU 개인정보 유출 연쇄 사고",
+          "summary": "CU 점포 관리앱 'CU스쿨' 서버 침입으로 점주·근무자 4만8천명 개인정보 유출, 이달 초 고객센터 사고에 이어 이달 두 번째 보안 사건 발생.",
           "articleIndices": [
             1,
             2,
-            3,
-            4,
-            5,
-            6,
-            7
+            3
           ],
           "relatedLinks": [
             {
-              "title": "\"근처 매장에 머랭롤 있어?\"…CU, AI 쇼핑 서비스 도입",
-              "url": "https://n.news.naver.com/mnews/article/018/0006431143?sid=101"
+              "title": "CU, 점주·근무자 4만8000여명 개인정보 유출…이달 두번째",
+              "url": "https://news.mtn.co.kr/article/2026122810425145360"
+            },
+            {
+              "title": "CU 점주·근무자 등 4만8천여명 개인정보 유출…이달 들어 두 번째 사고",
+              "url": "https://www.ngonews.kr/news/articleView.html?idxno=247240"
             }
           ],
-          "articleCount": 7
+          "articleCount": 3
         }
       ]
     },
@@ -148,31 +157,57 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🎤",
-          "title": "세븐일레븐 성시경 라면 콜라보",
-          "summary": "세븐일레븐이 성시경과 협업한 '시경 픽 리얼 소고기 육개장 칼면' 3900원 프리미엄 컵라면 출시로 셀러브리티 마케팅 강화.",
+          "emoji": "🍟",
+          "title": "GS25 밀크티·웰니스 음료 전략 상품화",
+          "summary": "GS25가 밀크티 매출 81%, 웰니스 주스 55% 증가를 바탕으로 2027년 핵심 전략 상품으로 육성, 공차·잠바주스 협업으로 차별화.",
           "articleIndices": [
-            5
+            2,
+            3
           ],
           "relatedLinks": [
             {
-              "title": "3900원짜리 '성시경 라면', 이름값 할까 [먹어보고서]",
-              "url": "https://n.news.naver.com/mnews/article/018/0006431131?sid=103"
+              "title": "건강하게 마시자...GS25, 밀크티·웰니스 음료 키운다",
+              "url": "https://n.news.naver.com/mnews/article/008/0005460716?sid=101"
+            },
+            {
+              "title": "허서홍의 GS리테일, 밀크티·웰니스 음료 전략 상품 육성",
+              "url": "http://www.paxetv.com/news/articleView.html?idxno=290406"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         },
         {
-          "emoji": "☕",
-          "title": "이마트 스타벅스 적자 영향",
-          "summary": "신세계그룹 산하 이마트의 스타벅스 사업이 5·18 마케팅 논란으로 불매 확산, 국내 진출 27년 만에 첫 분기 적자 기록.",
+          "emoji": "🍓",
+          "title": "세븐일레븐 딸기 스무디·산리오 협업 디저트",
+          "summary": "세븐일레븐이 겨울철 '얼죽스' 트렌드에 맞춰 딸기듬뿍스무디(3000원)와 산리오 '마이스윗피아노' 협업 디저트 8종으로 즉석음료·디저트 시장 공략.",
           "articleIndices": [
+            6,
+            7,
             8
           ],
           "relatedLinks": [
             {
-              "title": "[2026 유통 빅뉴스] ①스타벅스 사태가 남긴 것",
-              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220543"
+              "title": "세븐일레븐, 딸기 과육 110g 담은 '딸기듬뿍스무디' 출시",
+              "url": "https://www.thepowernews.co.kr/view.php?ud=202612280839338001204ead0791_7"
+            },
+            {
+              "title": "세븐일레븐, 3000원 딸기 스무디 출시… 즉석음료 시장 공략",
+              "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527097"
+            }
+          ],
+          "articleCount": 3
+        },
+        {
+          "emoji": "📦",
+          "title": "이마트24 초저가 택배 서비스 확대",
+          "summary": "이마트24의 신규 택배 서비스 '올라잇택배'(2500원)가 초저가 가격 경쟁력으로 기존 택배 시장 공략, 프로모션 연장으로 고객 확보 중.",
+          "articleIndices": [
+            11
+          ],
+          "relatedLinks": [
+            {
+              "title": "[Weekly 편의점] CU·GS25·세븐일레븐·이마트24",
+              "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823122"
             }
           ],
           "articleCount": 1
@@ -183,39 +218,42 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "편의점 프리미엄 디저트 대세",
-          "summary": "CU 생딸기 초코 케이크 닷새 만에 3만개 판매, GS25·세븐일레븐도 프리미엄 케이크 출시로 편의점 디저트 시장 고급화 트렌드 확산.",
+          "emoji": "🍓",
+          "title": "편의점 딸기 디저트 시즌 확대",
+          "summary": "세븐일레븐·GS25가 겨울철 제철 딸기를 활용한 스무디·모찌·마카롱·샌드위치 등 디저트 제품군 대폭 확대, 산리오 협업으로 감성 마케팅 강화.",
           "articleIndices": [
             1,
             2,
             3,
-            4,
-            5,
-            7
+            4
           ],
           "relatedLinks": [
             {
-              "title": "[방금 맛봤수다] 아이스크림에 재료가 9개뿐?…빙그레 '클린라벨' 뚜",
-              "url": "https://n.news.naver.com/mnews/article/117/0004136307?sid=102"
+              "title": "한겨울에도 스무디 찾는 외국인…세븐일레븐, '제철 딸기스무디' 선보인...",
+              "url": "https://n.news.naver.com/mnews/article/138/0002253454?sid=101"
             }
           ],
-          "articleCount": 6
+          "articleCount": 4
         },
         {
-          "emoji": "🍜",
-          "title": "편의점 신상 한정판 빠른 회전",
-          "summary": "두쫀쿠·한정선 찹쌀떡·민음사빵 등 편의점 신상이 밀리언셀러 기록하는 반면 3주 만에 식는 제품도 나타나며 초단기 트렌드 가속화.",
+          "emoji": "🥤",
+          "title": "밀크티·웰니스 음료 편의점 성장축",
+          "summary": "GS25 밀크티 매출 81% 증가, 웰니스 주스 55% 증가로 편의점 음료 시장의 새로운 성장축 부상, 공차·잠바주스 등 브랜드 협업 확대.",
           "articleIndices": [
-            6
+            5,
+            8
           ],
           "relatedLinks": [
             {
-              "title": "성심당 '딸기시루' vs 뚜레쥬르 '곰인형'…연말 케이크 대세는[이 ...]",
-              "url": "https://n.news.naver.com/mnews/article/018/0006431109?sid=101"
+              "title": "[유통갤러리] CJ올리브영, '올영라이브' 연평균 87% 성장 外",
+              "url": "https://theviewers.co.kr/View.aspx?No=4376079"
+            },
+            {
+              "title": "GS25, '밀크티·웰니스' 음료 부문 전략 상품으로 육성",
+              "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372962"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     }
