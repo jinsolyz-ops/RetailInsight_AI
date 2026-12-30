@@ -1,40 +1,45 @@
 {
-  "generatedAt": "2026-12-29T04:04:40.178Z",
+  "generatedAt": "2026-12-30T02:20:00.931Z",
   "summary": [
-    "CU 치트키 라면 100만개 돌파, 신제품·할인으로 겨울 수요 공략",
-    "GS25 허니버터칩 청양트러플맛 한달 200만봉 판매, 편의점 간식 경쟁 심화",
-    "이마트24 QWER 협업 샌드위치 매출 두 자릿수 성장, 팬덤 마케팅 확대"
+    "CU, 포켓CU MCP로 챗GPT·클로드 연동 AI 서비스 본격화",
+    "편의점 3사, 프레시푸드·라면·떡 등 먹거리 차별화로 성장 주도",
+    "BGF리테일, 개인정보 보안 사고 2건 발생으로 신뢰도 타격"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🎯",
-          "title": "AI 기반 유통 혁신",
-          "summary": "검색·매장 직원 역할까지 AI가 대체하면서 유통기업의 핵심 경영 수단으로 전환되는 추세.",
+          "emoji": "🍱",
+          "title": "편의점 먹거리 성장",
+          "summary": "CU·GS25·세븐일레븐이 도시락·라면·떡 등 프레시푸드로 차별화하며 편의점 업태 성장을 주도하고 있다.",
           "articleIndices": [
-            1
+            1,
+            4
           ],
           "relatedLinks": [
             {
-              "title": "[아듀2026!/유통④]검색창도 매장 직원도 AI가 대체하나…유통산업 대전...",
-              "url": "https://www.businessplus.kr/news/articleView.html?idxno=122192"
+              "title": "[2026 유통 결산] 백화점 웃고 마트 고전…편의점은 먹거리로 성장",
+              "url": "https://www.smarttoday.co.kr/ko-kr/articles/114978"
+            },
+            {
+              "title": "[천지일보 이슈종합] 고등학생 대법원장 탄핵 반대·曺 탄핵심판 첫 변...",
+              "url": "https://www.newscj.com/news/articleView.html?idxno=3461824"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         },
         {
-          "emoji": "⏰",
-          "title": "디저트 유행 주기 단축",
-          "summary": "두쫀쿠·머랭롤 등 디저트 유행이 10일 천하로 단축되면서 유통업계의 상품 개발 방식이 스테디셀러에서 빠른 회전율 중심으로 변화.",
+          "emoji": "🤖",
+          "title": "AI 도입 경쟁 심화",
+          "summary": "유통업계가 AI를 신상품 개발·재고 관리·고객 추천 등 전사적 운영 효율화의 생존 전략으로 본격 도입하고 있다.",
           "articleIndices": [
             5
           ],
           "relatedLinks": [
             {
-              "title": "[이슈&트렌드] 두쫀쿠부터 머랭롤까지… 디저트는 왜 '10일 천하'가 됐...",
-              "url": "https://n.news.naver.com/mnews/article/029/0003066593?sid=101"
+              "title": "[2026 유통결산④] 생존전략 된 AI… 유통가, 주도권 경쟁 본격화",
+              "url": "https://www.viva100.com/article/20261229500733"
             }
           ],
           "articleCount": 1
@@ -45,11 +50,11 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "⚠️",
-          "title": "온라인 부당광고 규제 강화",
-          "summary": "생성형 AI·딥페이크를 악용한 온라인 부당광고가 2026년 심각한 사회 문제로 대두되면서 이커머스·SNS 플랫폼 규제 강화.",
+          "emoji": "📱",
+          "title": "라이브커머스·숏폼 성장",
+          "summary": "식품 구매 채널로 라이브커머스·SNS·숏폼 플랫폼이 부상하며 온라인 식품 판매 채널이 다각화되고 있다.",
           "articleIndices": [
-            1
+            3
           ],
           "relatedLinks": [
             {
@@ -65,39 +70,19 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "📦",
-          "title": "AI 기반 반품 관리 자동화",
-          "summary": "미국 유통업계가 AI를 활용해 위조상품 판별(3.2초)과 반품 승인을 자동화하며 반품 비용 절감에 나서는 추세.",
+          "emoji": "💬",
+          "title": "포켓CU MCP 서비스",
+          "summary": "CU가 포켓CU 정보를 챗GPT·클로드·카카오툴즈 등 외부 AI 플랫폼에 연동하는 MCP 서비스를 운영하며 AI 에이전트 생태계 진입을 선도하고 있다.",
           "articleIndices": [
             1
           ],
           "relatedLinks": [
             {
-              "title": "'반품 거지' 왜 이렇게 많은 거야\" 실컷 쓰고 1월에 줄줄이 반품…...",
-              "url": "https://n.news.naver.com/mnews/article/011/0004697523?sid=104"
+              "title": "신상품 개발부터 재고 조회까지…출점 한계 맞은 편의점업계, AI로 돌파...",
+              "url": "https://www.thepublic.kr/news/articleView.html?idxno=333703"
             }
           ],
           "articleCount": 1
-        },
-        {
-          "emoji": "🎤",
-          "title": "AI 비서 시장 경쟁 심화",
-          "summary": "피클(314만 WAU)·뮤즈(173만)·네이버 버드 등 AI 비서 서비스가 주간 활성 이용자 300만 돌파하며 빅테크·통신사 간 경쟁 가열.",
-          "articleIndices": [
-            12,
-            13
-          ],
-          "relatedLinks": [
-            {
-              "title": "AI 비서 주간 이용자 피클 314만·뮤즈 173만…SKT 3위·네이버 4위",
-              "url": "https://n.news.naver.com/mnews/article/018/0006431886?sid=105"
-            },
-            {
-              "title": "AI비서 '피클' WAU 300만 돌파… 네이버 '버드' 도 급성장",
-              "url": "https://n.news.naver.com/mnews/article/014/0005625580?sid=105"
-            }
-          ],
-          "articleCount": 2
         }
       ]
     },
@@ -106,8 +91,28 @@
       "issues": [
         {
           "emoji": "🍜",
-          "title": "치트키 라면 100만개 돌파",
-          "summary": "CU 자체 라면 브랜드 '치트키'가 누적 판매 100만개를 넘어서며 신제품 2종 추가·50% 할인 행사로 겨울철 수요 공략.",
+          "title": "치트키 라면 확대",
+          "summary": "CU의 라면 브랜드 '치트키'가 100만 개 판매를 돌파하며 신제품 2종 출시 및 할인 행사로 라인업을 확대하고 있다.",
+          "articleIndices": [
+            2,
+            3
+          ],
+          "relatedLinks": [
+            {
+              "title": "라면도 차별화 통했다…CU, '치트키' 100만개 흥행에 라인업 확대",
+              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602954789138"
+            },
+            {
+              "title": "[유통 레이더] BGF리테일·풀무원·이마트24, 경쟁력 강화… 치트키 확대...",
+              "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204851"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🔒",
+          "title": "개인정보 보안 사고",
+          "summary": "BGF리테일이 고객센터·CU스쿨 앱에서 개인정보 유출 사고 2건을 발생시켰으며, 보안 취약성이 사전 점검에서도 적발되지 않아 신뢰도 타격을 입었다.",
           "articleIndices": [
             1,
             4,
@@ -115,35 +120,15 @@
           ],
           "relatedLinks": [
             {
-              "title": "CU, 치트키 라면 흥행 공식 넓힌다...신제품 출시·최대 66% 할인",
-              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143335"
+              "title": "BGF리테일, '고객센터·CU스쿨' 보안 취약성 알고도…개인정보 줄줄 샜다",
+              "url": "http://www.popcornnews.net/news/articleView.html?idxno=145868"
             },
             {
-              "title": "CU, '치트키' 라면 100만개 돌파…신제품 2종 선봬",
-              "url": "https://n.news.naver.com/mnews/article/031/0001087747?sid=101"
+              "title": "[단독] CU, 알바 급여까지 털렸는데 개인정보처리방침은 2018년판",
+              "url": "https://wemakenews.co.kr/news/view.php?no=27204"
             }
           ],
           "articleCount": 3
-        },
-        {
-          "emoji": "🔒",
-          "title": "개인정보 유출 사고 반복",
-          "summary": "BGF리테일 운영 CU가 한 달 새 두 차례 해킹 피해를 입으며 점주·근무자 정보 유출, 보안 체계 도마 위에 올라.",
-          "articleIndices": [
-            2,
-            3
-          ],
-          "relatedLinks": [
-            {
-              "title": "CU 개인정보 또 털려...점주·근무자 정보 중엔 급여까지 포함",
-              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522217"
-            },
-            {
-              "title": "[핫이슈] CU 한 달 새 두 차례 해킹…BGF리테일 보안체계 도마",
-              "url": "http://www.newswatch.kr/news/articleView.html?idxno=82483"
-            }
-          ],
-          "articleCount": 2
         }
       ]
     },
@@ -151,29 +136,63 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🍟",
-          "title": "GS25 허니버터칩 청양트러플맛 대히트",
-          "summary": "GS25에서 허니버터칩 청양트러플맛이 한달 200만봉 판매(1.3초마다 1봉), 기존 감자칩 1위 브랜드 매출 추월하며 품절 현상 발생.",
+          "emoji": "🍷",
+          "title": "세븐일레븐 웰니스 음료",
+          "summary": "세븐일레븐이 저당·단백질·포스트바이오틱스 등 웰니스 음료를 2027년 핵심 전략 상품으로 육성하며 건강 지향 트렌드에 대응하고 있다.",
           "articleIndices": [
-            2,
             3
           ],
           "relatedLinks": [
             {
-              "title": "허니버터칩 '청양트러플맛' 한달만에 200만 봉지 팔려",
-              "url": "https://n.news.naver.com/mnews/article/021/0002843267?sid=101"
-            },
-            {
-              "title": "\"1.3초마다\" 허니버터칩 청양트러플맛 200만봉",
-              "url": "https://n.news.naver.com/mnews/article/016/0002742768?sid=101"
+              "title": "오리온, 글로벌 저당 제품군 확대…연매출 500억원 육박",
+              "url": "http://www.kdfnews.com/news/articleView.html?idxno=192929"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
+        },
+        {
+          "emoji": "📦",
+          "title": "이마트24 데일리샷 확대",
+          "summary": "이마트24가 온라인 주류 주문 플랫폼 '데일리샷'에서 안주·간편식 등 일반 상품 구색을 8배 확대하며 원스톱 쇼핑 경험을 강화하고 있다.",
+          "articleIndices": [
+            7
+          ],
+          "relatedLinks": [
+            {
+              "title": "이마트24, 데일리샷 일반 상품 8배 확대···안주·간편식도 픽업",
+              "url": "https://www.ziksir.com/news/articleView.html?idxno=158994"
+            }
+          ],
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "name": "상품 이슈",
+      "issues": [
+        {
+          "emoji": "🍰",
+          "title": "편의점 떡 디저트 열풍",
+          "summary": "파리바게뜨의 '복(福)떡이 케이크' 출시와 편의점 떡 매출 급증으로 '떡지순례' 트렌드가 확산되며 떡 디저트가 편의점 신상품 경쟁의 중심이 되고 있다.",
+          "articleIndices": [
+            5
+          ],
+          "relatedLinks": [
+            {
+              "title": "\"떡이야, 케이크야?\"…파리바게뜨, '한복 케이크' 출시",
+              "url": "https://n.news.naver.com/mnews/article/009/0005784576?sid=103"
+            },
+            {
+              "title": "크림 더 채우고 크기도 키웠다…GS25, 아이브 리즈 협업 '빅스노우초코...",
+              "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73238"
+            }
+          ],
+          "articleCount": 1
         },
         {
           "emoji": "🥪",
-          "title": "세븐일레븐 프리미엄 샌드위치 강화",
-          "summary": "세븐일레븐이 국내산 통등심 로스카츠산도 등 프리미�m 샌드위치로 1만원대 점심값 대안 시장 공략.",
+          "title": "편의점 샌드위치 프리미엄화",
+          "summary": "1만 원 이상의 점심값 부담으로 편의점 샌드위치가 대안으로 주목받으며 프리미엄 제품·제철 과일·협업 상품 등 리뉴얼·신상 경쟁이 가열되고 있다.",
           "articleIndices": [
             7
           ],
@@ -184,71 +203,6 @@
             }
           ],
           "articleCount": 1
-        },
-        {
-          "emoji": "🎸",
-          "title": "이마트24 QWER 협업 샌드위치 성장",
-          "summary": "이마트24가 인기 걸밴드 QWER과 협업한 샌드위치로 매출 두 자릿수 성장 달성, 팬덤 마케팅 확대로 고객층 확보.",
-          "articleIndices": [
-            9,
-            11
-          ],
-          "relatedLinks": [
-            {
-              "title": "[똑똑한유통] GS리테일, 이마트24, 신라면세점, CJ웰케어, 팀홀튼, 사조...",
-              "url": "https://www.ekn.kr/web/view.php?key=20261229024469155"
-            },
-            {
-              "title": "이마트24, 샌드위치 매출 성장에 QWER 팬덤 마케팅 강화",
-              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94564"
-            }
-          ],
-          "articleCount": 2
-        }
-      ]
-    },
-    {
-      "name": "상품 이슈",
-      "issues": [
-        {
-          "emoji": "🍓",
-          "title": "편의점 딸기 디저트 시즌 확대",
-          "summary": "세븐일레븐·GS25 등이 겨울철 딸기 디저트 상품군을 확대하며 제철 식재료 활용 '제철코어' 트렌드 반영.",
-          "articleIndices": [
-            4,
-            7
-          ],
-          "relatedLinks": [
-            {
-              "title": "[편의점 브리핑] CU 일본 위스키 출시·GS25 밀크티·웰니스 음료 육성·...",
-              "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83064"
-            },
-            {
-              "title": "[신상브리핑] LG생활건강, 세븐일레븐, 대상, 아이소이, 롯데호텔앤리조...",
-              "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439254"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🥤",
-          "title": "편의점 음료 다변화 트렌드",
-          "summary": "GS25가 밀크티·웰니스 음료 신상품으로 매출 81% 성장 달성, 탄산·커피 중심에서 건강 음료로 포트폴리오 전환.",
-          "articleIndices": [
-            6,
-            8
-          ],
-          "relatedLinks": [
-            {
-              "title": "GS25, 밀크티·웰니스 음료 육성 본격화…'소비 트렌드 변화 맞춤 전략'",
-              "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331564"
-            },
-            {
-              "title": "\"커피·탄산 대신 이거 마신다\"…GS25, 매출 81% 뛴 효자 음료는",
-              "url": "https://n.news.naver.com/mnews/article/117/0004136502?sid=103"
-            }
-          ],
-          "articleCount": 2
         }
       ]
     }
