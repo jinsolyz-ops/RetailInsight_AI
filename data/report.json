@@ -1,45 +1,40 @@
 {
-  "generatedAt": "2026-12-30T02:20:00.931Z",
+  "generatedAt": "2026-12-31T02:02:05.155Z",
   "summary": [
-    "CU, 포켓CU MCP로 챗GPT·클로드 연동 AI 서비스 본격화",
-    "편의점 3사, 프레시푸드·라면·떡 등 먹거리 차별화로 성장 주도",
-    "BGF리테일, 개인정보 보안 사고 2건 발생으로 신뢰도 타격"
+    "CU, 겨울 원컵 신상품 3종 출시로 한파 특수 공략 중 매출 17.8% 증가",
+    "세븐일레븐, 산리오·포켓몬 등 캐릭터 IP 굿즈로 2027년 신년 소비 주도",
+    "편의점업계, 캐릭터 협업·한정판·웰니스 음료로 MZ세대·외국인 관광객 동시 공략"
   ],
   "categories": [
     {
       "name": "리테일 트렌드",
       "issues": [
         {
-          "emoji": "🍱",
-          "title": "편의점 먹거리 성장",
-          "summary": "CU·GS25·세븐일레븐이 도시락·라면·떡 등 프레시푸드로 차별화하며 편의점 업태 성장을 주도하고 있다.",
+          "emoji": "🎁",
+          "title": "편의점 캐릭터 굿즈 마케팅 확대",
+          "summary": "세븐일레븐이 산리오·포켓몬 등 IP 협업 굿즈를 시즌별 기획상품으로 강화하며 유통업계 캐릭터 마케팅을 주도하고 있다.",
           "articleIndices": [
-            1,
-            4
+            7
           ],
           "relatedLinks": [
             {
-              "title": "[2026 유통 결산] 백화점 웃고 마트 고전…편의점은 먹거리로 성장",
-              "url": "https://www.smarttoday.co.kr/ko-kr/articles/114978"
-            },
-            {
-              "title": "[천지일보 이슈종합] 고등학생 대법원장 탄핵 반대·曺 탄핵심판 첫 변...",
-              "url": "https://www.newscj.com/news/articleView.html?idxno=3461824"
+              "title": "세븐일레븐, 정미년 새해 '산리오캐릭터즈 신년 굿즈' 7종 출시",
+              "url": "https://www.gokorea.kr/news/articleView.html?idxno=891091"
             }
           ],
-          "articleCount": 2
+          "articleCount": 1
         },
         {
-          "emoji": "🤖",
-          "title": "AI 도입 경쟁 심화",
-          "summary": "유통업계가 AI를 신상품 개발·재고 관리·고객 추천 등 전사적 운영 효율화의 생존 전략으로 본격 도입하고 있다.",
+          "emoji": "🛍️",
+          "title": "자기보상 소비 트렌드 반영 연말 마케팅",
+          "summary": "유통업계가 '한 해 동안 고생한 나에게 선물'이라는 자기보상 소비 트렌드를 반영해 연말 마케팅 전략을 재편하고 있다.",
           "articleIndices": [
-            5
+            2
           ],
           "relatedLinks": [
             {
-              "title": "[2026 유통결산④] 생존전략 된 AI… 유통가, 주도권 경쟁 본격화",
-              "url": "https://www.viva100.com/article/20261229500733"
+              "title": "[이슈PICK+] '한 해 동안 고생한 나에게 선물'···변화하는 '연말 선물",
+              "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411222"
             }
           ],
           "articleCount": 1
@@ -50,16 +45,31 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "📱",
-          "title": "라이브커머스·숏폼 성장",
-          "summary": "식품 구매 채널로 라이브커머스·SNS·숏폼 플랫폼이 부상하며 온라인 식품 판매 채널이 다각화되고 있다.",
+          "emoji": "💳",
+          "title": "쿠팡 로켓페이 간편결제 시장 진입",
+          "summary": "쿠팡이 자체 간편결제 서비스 '로켓페이'를 출시하며 네이버·카카오·토스 간편결제 3강 체제에 도전장을 내밀었다.",
           "articleIndices": [
             3
           ],
           "relatedLinks": [
             {
-              "title": "2026년 식품ㆍ 외식산업을 가장 뜨겁게 달군 10대 뉴스",
-              "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121602"
+              "title": "[테크M 이슈] 쿠팡, '로켓페이' 꺼내 들었다...네·카·토 간편결제 3강",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158791"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
+          "emoji": "🎯",
+          "title": "11번가 라이브커머스·버티컬 카테고리 차별화",
+          "summary": "11번가가 자체 라이브커머스 플랫폼 'LIVE11'과 패션·뷰티 고관여 카테고리 경쟁력으로 치열한 이커머스 시장에서 차별화를 추진 중이다.",
+          "articleIndices": [
+            8
+          ],
+          "relatedLinks": [
+            {
+              "title": "11번가, 새해 맞이 '월간 십일절'… 패션·뷰티 특가에",
+              "url": "https://www.viva100.com/article/20261231500178"
             }
           ],
           "articleCount": 1
@@ -70,16 +80,36 @@
       "name": "AI 트렌드",
       "issues": [
         {
-          "emoji": "💬",
-          "title": "포켓CU MCP 서비스",
-          "summary": "CU가 포켓CU 정보를 챗GPT·클로드·카카오툴즈 등 외부 AI 플랫폼에 연동하는 MCP 서비스를 운영하며 AI 에이전트 생태계 진입을 선도하고 있다.",
+          "emoji": "🤖",
+          "title": "쿠팡 AI 선별 시스템 품질관리 강화",
+          "summary": "쿠팡이 제주 감귤 기상이변 대응으로 산지 AI 선별 시스템과 전수 검수를 병행하며 품질관리를 고도화하고 판매량 12% 증가를 달성했다.",
           "articleIndices": [
-            1
+            2,
+            3
           ],
           "relatedLinks": [
             {
-              "title": "신상품 개발부터 재고 조회까지…출점 한계 맞은 편의점업계, AI로 돌파...",
-              "url": "https://www.thepublic.kr/news/articleView.html?idxno=333703"
+              "title": "쿠팡, 기상이변에 제주 감귤 전수 검수…판매량 12%↑",
+              "url": "https://n.news.naver.com/mnews/article/016/0002743840?sid=101"
+            },
+            {
+              "title": "쿠팡, 제주 기상이변 대응 감귤 낱개 전수 검수 도입 및 품질 관리 강화",
+              "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1111367"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🏪",
+          "title": "소상공인 AI·디지털 교육 확대",
+          "summary": "카카오가 소상공인 대상 AI 활용 교육과 온라인 커머스 입점을 지원해 단골가게 온라인 매출을 3.7배 증가시키며 AI 기반 소상공인 지원을 확대하고 있다.",
+          "articleIndices": [
+            5
+          ],
+          "relatedLinks": [
+            {
+              "title": "카카오, '단골가게' 온라인 매출 3.7배 껑충…누적 소상공인 7만9000명",
+              "url": "https://www.ceoscoredaily.com/page/view/2026123109413046735"
             }
           ],
           "articleCount": 1
@@ -90,45 +120,41 @@
       "name": "당사 이슈",
       "issues": [
         {
-          "emoji": "🍜",
-          "title": "치트키 라면 확대",
-          "summary": "CU의 라면 브랜드 '치트키'가 100만 개 판매를 돌파하며 신제품 2종 출시 및 할인 행사로 라인업을 확대하고 있다.",
-          "articleIndices": [
-            2,
-            3
-          ],
-          "relatedLinks": [
-            {
-              "title": "라면도 차별화 통했다…CU, '치트키' 100만개 흥행에 라인업 확대",
-              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602954789138"
-            },
-            {
-              "title": "[유통 레이더] BGF리테일·풀무원·이마트24, 경쟁력 강화… 치트키 확대...",
-              "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204851"
-            }
-          ],
-          "articleCount": 2
-        },
-        {
-          "emoji": "🔒",
-          "title": "개인정보 보안 사고",
-          "summary": "BGF리테일이 고객센터·CU스쿨 앱에서 개인정보 유출 사고 2건을 발생시켰으며, 보안 취약성이 사전 점검에서도 적발되지 않아 신뢰도 타격을 입었다.",
+          "emoji": "☕",
+          "title": "CU 겨울 원컵 신상품 3종 출시",
+          "summary": "CU가 해장 국물 2종과 포켓몬 협업 핫초코를 출시하며 한파 특수에 대응해 원컵 매출 17.8% 증가를 기록했다.",
           "articleIndices": [
             1,
+            2,
             4,
             5
           ],
           "relatedLinks": [
             {
-              "title": "BGF리테일, '고객센터·CU스쿨' 보안 취약성 알고도…개인정보 줄줄 샜다",
-              "url": "http://www.popcornnews.net/news/articleView.html?idxno=145868"
+              "title": "CU, 한파에 원컵 상품 매출 17.8% ↑…해장 국물 2종 출시",
+              "url": "https://www.inthenews.co.kr/news/article.html?no=96619"
             },
             {
-              "title": "[단독] CU, 알바 급여까지 털렸는데 개인정보처리방침은 2018년판",
-              "url": "https://wemakenews.co.kr/news/view.php?no=27204"
+              "title": "CU, 해장한컵에 포켓몬 핫초코까지…'겨울 원컵' 라인업 확대",
+              "url": "https://www.joongangenews.com/news/articleView.html?idxno=574460"
             }
           ],
-          "articleCount": 3
+          "articleCount": 4
+        },
+        {
+          "emoji": "🆘",
+          "title": "CU 제주 해안 기름 유출 구호활동",
+          "summary": "BGF리테일이 제주 구좌읍 행원해변 방제 현장에 식음료 등 구호물품 5400여개를 지원하며 국가 재난 대응에 참여했다.",
+          "articleIndices": [
+            3
+          ],
+          "relatedLinks": [
+            {
+              "title": "CU, 제주 해안 기름 유출 방제 현장에 구호물품 5400여개 지원",
+              "url": "https://www.newspost.kr/news/articleView.html?idxno=228985"
+            }
+          ],
+          "articleCount": 1
         }
       ]
     },
@@ -136,31 +162,51 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🍷",
-          "title": "세븐일레븐 웰니스 음료",
-          "summary": "세븐일레븐이 저당·단백질·포스트바이오틱스 등 웰니스 음료를 2027년 핵심 전략 상품으로 육성하며 건강 지향 트렌드에 대응하고 있다.",
+          "emoji": "🥤",
+          "title": "GS25 밀크티 매출 81% 급증",
+          "summary": "GS25가 올해 음료 매출 분석 결과 밀크티 매출이 전년 대비 81% 급증하며 새해 웰니스 음료를 핵심 전략 상품으로 육성하기로 결정했다.",
           "articleIndices": [
             3
           ],
           "relatedLinks": [
             {
-              "title": "오리온, 글로벌 저당 제품군 확대…연매출 500억원 육박",
-              "url": "http://www.kdfnews.com/news/articleView.html?idxno=192929"
+              "title": "'커피 대신 이거 마셔요'…'2030 열광'에 달라진 카페 메뉴판 [트렌드+]",
+              "url": "https://n.news.naver.com/mnews/article/015/0005371809?sid=101"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "📦",
-          "title": "이마트24 데일리샷 확대",
-          "summary": "이마트24가 온라인 주류 주문 플랫폼 '데일리샷'에서 안주·간편식 등 일반 상품 구색을 8배 확대하며 원스톱 쇼핑 경험을 강화하고 있다.",
+          "emoji": "🎄",
+          "title": "세븐일레븐 대용량 간편식·캐릭터 IP 신년 전략",
+          "summary": "세븐일레븐이 대용량 간편식과 산리오·헬로키티 등 캐릭터 IP 굿즈를 앞세워 고물가 대응과 외국인 관광객 공략을 동시에 추진 중이다.",
           "articleIndices": [
+            6,
             7
           ],
           "relatedLinks": [
             {
-              "title": "이마트24, 데일리샷 일반 상품 8배 확대···안주·간편식도 픽업",
-              "url": "https://www.ziksir.com/news/articleView.html?idxno=158994"
+              "title": "간편식은 대용량, 굿즈는 IP…세븐일레븐의 새해 '승부수'",
+              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577082372039"
+            },
+            {
+              "title": "[유통딜리버리] 쿠팡ㆍ이마트ㆍG마켓ㆍCJ올리브영ㆍCUㆍ세븐일레븐ㆍGS",
+              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612310731341030462"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🐑",
+          "title": "이마트24 신년 '붉은 양의 해' 마케팅",
+          "summary": "이마트24가 2027년 '붉은 양의 해'를 맞아 양 테마 한정판 주류와 교통카드 등을 출시하며 신년 소비심리 공략에 나섰다.",
+          "articleIndices": [
+            4
+          ],
+          "relatedLinks": [
+            {
+              "title": "유통·식음료업계, 2027년 '붉은 양의 해' 마케팅 본격화",
+              "url": "http://www.finomy.com/news/articleView.html?idxno=271600"
             }
           ],
           "articleCount": 1
@@ -172,37 +218,40 @@
       "issues": [
         {
           "emoji": "🍰",
-          "title": "편의점 떡 디저트 열풍",
-          "summary": "파리바게뜨의 '복(福)떡이 케이크' 출시와 편의점 떡 매출 급증으로 '떡지순례' 트렌드가 확산되며 떡 디저트가 편의점 신상품 경쟁의 중심이 되고 있다.",
+          "title": "편의점 캐릭터 협업 디저트·떡 케이크 트렌드",
+          "summary": "CU 포켓몬 초콜릿 케이크, 파리바게뜨 '복떡이 케이크' 등 MZ세대 사이에서 주목받는 떡 디저트에 캐릭터 디자인과 한정판 굿즈를 결합한 상품이 인기를 끌고 있다.",
           "articleIndices": [
-            5
+            2,
+            3,
+            4
           ],
           "relatedLinks": [
             {
-              "title": "\"떡이야, 케이크야?\"…파리바게뜨, '한복 케이크' 출시",
-              "url": "https://n.news.naver.com/mnews/article/009/0005784576?sid=103"
-            },
-            {
-              "title": "크림 더 채우고 크기도 키웠다…GS25, 아이브 리즈 협업 '빅스노우초코...",
-              "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73238"
+              "title": "'양의 해가 온다'...유통업계, 새해 소비심리 겨냥 '띠 마케팅' 총력",
+              "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149111"
             }
           ],
-          "articleCount": 1
+          "articleCount": 3
         },
         {
-          "emoji": "🥪",
-          "title": "편의점 샌드위치 프리미엄화",
-          "summary": "1만 원 이상의 점심값 부담으로 편의점 샌드위치가 대안으로 주목받으며 프리미엄 제품·제철 과일·협업 상품 등 리뉴얼·신상 경쟁이 가열되고 있다.",
+          "emoji": "🍚",
+          "title": "CJ제일제당 '햇반 30곡밥' 완판·가성비 간편식 트렌드",
+          "summary": "CJ제일제당 '햇반 30곡밥'이 자사몰에서만 판매됐음에도 완판되며 고물가 시대 가성비 간편식이 소비자 트렌드로 부상했다.",
           "articleIndices": [
-            7
+            9,
+            10
           ],
           "relatedLinks": [
             {
-              "title": "1만원 넘긴 점심값 부담에…편의점 샌드위치, 리뉴얼·신상 경쟁 후끈",
-              "url": "https://n.news.naver.com/mnews/article/009/0005784007?sid=103"
+              "title": "[똑똑한유통] CJ제일제당 '햇반 30곡밥' 완판, 동원그룹 AI 이노피아드",
+              "url": "https://www.ekn.kr/web/view.php?key=20261230020199754"
+            },
+            {
+              "title": "[잘먹잘살+]롯데마트·롯데百·롯데免·닥터지·아워홈·뚜레쥬르·CJ제",
+              "url": "https://www.businessplus.kr/news/articleView.html?idxno=122364"
             }
           ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     }
