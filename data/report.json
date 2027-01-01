@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T02:02:05.155Z",
+  "generatedAt": "2027-01-01T02:18:49.524Z",
   "summary": [
-    "CU, 겨울 원컵 신상품 3종 출시로 한파 특수 공략 중 매출 17.8% 증가",
-    "세븐일레븐, 산리오·포켓몬 등 캐릭터 IP 굿즈로 2027년 신년 소비 주도",
-    "편의점업계, 캐릭터 협업·한정판·웰니스 음료로 MZ세대·외국인 관광객 동시 공략"
+    "CU '치트키' 라면 100만개 돌파, 신제품 확대로 차별화 강화",
+    "AI 에이전트 쇼핑 확산으로 검색창 떠나는 소비자 증가 추세",
+    "편의점 양띠 한정판·고가 디저트로 극과 극 소비 양극화 심화"
   ],
   "categories": [
     {
@@ -11,30 +11,30 @@
       "issues": [
         {
           "emoji": "🎁",
-          "title": "편의점 캐릭터 굿즈 마케팅 확대",
-          "summary": "세븐일레븐이 산리오·포켓몬 등 IP 협업 굿즈를 시즌별 기획상품으로 강화하며 유통업계 캐릭터 마케팅을 주도하고 있다.",
+          "title": "자기보상 소비 확산",
+          "summary": "연말 선물 문화에서 '한 해 고생한 나에게 선물'이라는 자기보상 소비로 유통업계 마케팅 전략이 변화하고 있음.",
           "articleIndices": [
-            7
+            4
           ],
           "relatedLinks": [
             {
-              "title": "세븐일레븐, 정미년 새해 '산리오캐릭터즈 신년 굿즈' 7종 출시",
-              "url": "https://www.gokorea.kr/news/articleView.html?idxno=891091"
+              "title": "[이슈PICK+] '한 해 동안 고생한 나에게 선물'···변화하는 '연말 선물 문화'",
+              "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411222"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🛍️",
-          "title": "자기보상 소비 트렌드 반영 연말 마케팅",
-          "summary": "유통업계가 '한 해 동안 고생한 나에게 선물'이라는 자기보상 소비 트렌드를 반영해 연말 마케팅 전략을 재편하고 있다.",
+          "emoji": "🌍",
+          "title": "편의점 외국인 수혜 확대",
+          "summary": "2027년 외국인 특수 수혜 업종이 백화점에서 편의점으로 전환될 것으로 예상되며 편의점의 성장 기회 확대.",
           "articleIndices": [
-            2
+            5
           ],
           "relatedLinks": [
             {
-              "title": "[이슈PICK+] '한 해 동안 고생한 나에게 선물'···변화하는 '연말 선물",
-              "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411222"
+              "title": "외국인 수혜주 세대교체…내년엔 편의점이 웃는다? [이슈파이팅]",
+              "url": "https://news.mtn.co.kr/article/2026123109442393906"
             }
           ],
           "articleCount": 1
@@ -45,31 +45,31 @@
       "name": "이커머스 트렌드",
       "issues": [
         {
-          "emoji": "💳",
-          "title": "쿠팡 로켓페이 간편결제 시장 진입",
-          "summary": "쿠팡이 자체 간편결제 서비스 '로켓페이'를 출시하며 네이버·카카오·토스 간편결제 3강 체제에 도전장을 내밀었다.",
+          "emoji": "🛍️",
+          "title": "AI 에이전트 쇼핑 급증",
+          "summary": "생성형 AI를 통한 온라인 쇼핑 유입이 빠르게 증가하면서 검색창을 떠나는 소비자 행동 변화가 가속화 중.",
           "articleIndices": [
             3
           ],
           "relatedLinks": [
             {
-              "title": "[테크M 이슈] 쿠팡, '로켓페이' 꺼내 들었다...네·카·토 간편결제 3강",
-              "url": "https://www.techm.kr/news/articleView.html?idxno=158791"
+              "title": "[2027 유통 전망] 검색창 떠나는 소비자…AI가 바꾸는 쇼핑 공식",
+              "url": "https://thetracker.co.kr/View.aspx?No=4382015"
             }
           ],
           "articleCount": 1
         },
         {
-          "emoji": "🎯",
-          "title": "11번가 라이브커머스·버티컬 카테고리 차별화",
-          "summary": "11번가가 자체 라이브커머스 플랫폼 'LIVE11'과 패션·뷰티 고관여 카테고리 경쟁력으로 치열한 이커머스 시장에서 차별화를 추진 중이다.",
+          "emoji": "💳",
+          "title": "간편결제 시장 재편",
+          "summary": "쿠팡의 로켓페이 출시로 네이버페이·카카오페이 중심의 간편결제 시장에 지각변동 가능성 대두.",
           "articleIndices": [
-            8
+            4
           ],
           "relatedLinks": [
             {
-              "title": "11번가, 새해 맞이 '월간 십일절'… 패션·뷰티 특가에",
-              "url": "https://www.viva100.com/article/20261231500178"
+              "title": "[테크M 이슈] 쿠팡, '로켓페이' 꺼내 들었다...네·카·토 간편결제 3강 재편",
+              "url": "https://www.techm.kr/news/articleView.html?idxno=158791"
             }
           ],
           "articleCount": 1
@@ -81,35 +81,35 @@
       "issues": [
         {
           "emoji": "🤖",
-          "title": "쿠팡 AI 선별 시스템 품질관리 강화",
-          "summary": "쿠팡이 제주 감귤 기상이변 대응으로 산지 AI 선별 시스템과 전수 검수를 병행하며 품질관리를 고도화하고 판매량 12% 증가를 달성했다.",
+          "title": "AI 에이전트 시장 확대",
+          "summary": "글로벌 빅테크의 AI 에이전트 출시로 2027년 AI 에이전트 지출이 670억달러에 달할 것으로 예상되며 국내 스타트업도 경쟁 중.",
           "articleIndices": [
-            2,
-            3
+            9,
+            10
           ],
           "relatedLinks": [
             {
-              "title": "쿠팡, 기상이변에 제주 감귤 전수 검수…판매량 12%↑",
-              "url": "https://n.news.naver.com/mnews/article/016/0002743840?sid=101"
+              "title": "'팔방미인' AI 비서 찾는다면 빅테크로… KTX 예매는 '모두의 AI'만",
+              "url": "https://n.news.naver.com/mnews/article/023/0004018661?sid=105"
             },
             {
-              "title": "쿠팡, 제주 기상이변 대응 감귤 낱개 전수 검수 도입 및 품질 관리 강화",
-              "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1111367"
+              "title": "직원 6명 회사가 1000억 투자 유치…\"전화해~\" AI 비서의 비결 [AI 어디까지 왔나]",
+              "url": "https://n.news.naver.com/mnews/article/009/0005785483?sid=105"
             }
           ],
           "articleCount": 2
         },
         {
-          "emoji": "🏪",
-          "title": "소상공인 AI·디지털 교육 확대",
-          "summary": "카카오가 소상공인 대상 AI 활용 교육과 온라인 커머스 입점을 지원해 단골가게 온라인 매출을 3.7배 증가시키며 AI 기반 소상공인 지원을 확대하고 있다.",
+          "emoji": "🛒",
+          "title": "AI 커머스 판도 변화",
+          "summary": "AI 상품 추천을 넘어 '제로클릭 쇼핑'으로 진화하면서 유통 판도를 크게 흔들 수 있는 계기 마련.",
           "articleIndices": [
-            5
+            6
           ],
           "relatedLinks": [
             {
-              "title": "카카오, '단골가게' 온라인 매출 3.7배 껑충…누적 소상공인 7만9000명",
-              "url": "https://www.ceoscoredaily.com/page/view/2026123109413046735"
+              "title": "[신년특집] '알아서 주문해줘'…유통가, AI 상품 추천 넘어 '제로클릭 쇼핑'으로",
+              "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892628"
             }
           ],
           "articleCount": 1
@@ -120,41 +120,59 @@
       "name": "당사 이슈",
       "issues": [
         {
+          "emoji": "🍜",
+          "title": "치트키 라면 100만개 돌파",
+          "summary": "CU의 차별화 라면 시리즈 '치트키'가 누적 판매량 100만개를 넘어서며 신제품 확대와 최대 66% 할인 행사 진행.",
+          "articleIndices": [
+            2
+          ],
+          "relatedLinks": [
+            {
+              "title": "CU, '치트키' 라면 100만개 판매...신제품 2종·최대 66% 할인",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=156800"
+            }
+          ],
+          "articleCount": 1
+        },
+        {
           "emoji": "☕",
-          "title": "CU 겨울 원컵 신상품 3종 출시",
-          "summary": "CU가 해장 국물 2종과 포켓몬 협업 핫초코를 출시하며 한파 특수에 대응해 원컵 매출 17.8% 증가를 기록했다.",
+          "title": "원컵 신상품 확대 전략",
+          "summary": "CU가 겨울 한파 수요에 대응해 해장 국물과 포켓몬 핫초코 등 원컵 신상품 3종을 출시하며 카테고리 경쟁력 강화.",
+          "articleIndices": [
+            3,
+            4
+          ],
+          "relatedLinks": [
+            {
+              "title": "CU, 송년회 해장 수요 겨냥...원컵 신상품 3종 선보여",
+              "url": "https://n.news.naver.com/mnews/article/008/0005462582?sid=101"
+            },
+            {
+              "title": "CU, 한파에 원컵류 매출 17.8% 증가…겨울철 먹거리 수요 공략",
+              "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217701"
+            }
+          ],
+          "articleCount": 2
+        },
+        {
+          "emoji": "🆘",
+          "title": "재난 구호 활동 강화",
+          "summary": "BGF리테일이 진도 기름유출 사건에 대응해 'BGF브릿지'를 가동하여 5,400여개의 구호물품을 신속히 공급하는 사회적 책임 실행.",
           "articleIndices": [
             1,
-            2,
-            4,
             5
           ],
           "relatedLinks": [
             {
-              "title": "CU, 한파에 원컵 상품 매출 17.8% ↑…해장 국물 2종 출시",
-              "url": "https://www.inthenews.co.kr/news/article.html?no=96619"
+              "title": "희망브리지-BGF리테일, 진도 기름유출 제주 방제 현장에 간식 5418점 긴급 지원",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=157218"
             },
             {
-              "title": "CU, 해장한컵에 포켓몬 핫초코까지…'겨울 원컵' 라인업 확대",
-              "url": "https://www.joongangenews.com/news/articleView.html?idxno=574460"
+              "title": "[유통가 오늘] 이랜드ㆍBGF리테일ㆍGS샵ㆍ홈앤쇼핑",
+              "url": "https://www.cnbnews.com/news/articleView.html?idxno=1031000"
             }
           ],
-          "articleCount": 4
-        },
-        {
-          "emoji": "🆘",
-          "title": "CU 제주 해안 기름 유출 구호활동",
-          "summary": "BGF리테일이 제주 구좌읍 행원해변 방제 현장에 식음료 등 구호물품 5400여개를 지원하며 국가 재난 대응에 참여했다.",
-          "articleIndices": [
-            3
-          ],
-          "relatedLinks": [
-            {
-              "title": "CU, 제주 해안 기름 유출 방제 현장에 구호물품 5400여개 지원",
-              "url": "https://www.newspost.kr/news/articleView.html?idxno=228985"
-            }
-          ],
-          "articleCount": 1
+          "articleCount": 2
         }
       ]
     },
@@ -162,51 +180,36 @@
       "name": "경쟁사 이슈",
       "issues": [
         {
-          "emoji": "🥤",
-          "title": "GS25 밀크티 매출 81% 급증",
-          "summary": "GS25가 올해 음료 매출 분석 결과 밀크티 매출이 전년 대비 81% 급증하며 새해 웰니스 음료를 핵심 전략 상품으로 육성하기로 결정했다.",
+          "emoji": "🐑",
+          "title": "GS25 양띠 한정판 전략",
+          "summary": "GS25가 위스키·와인·전통주 등 주류에 양띠 디자인을 입힌 한정판 상품을 단독 출시하며 새해 마케팅 강화.",
           "articleIndices": [
+            1,
             3
           ],
           "relatedLinks": [
             {
-              "title": "'커피 대신 이거 마셔요'…'2030 열광'에 달라진 카페 메뉴판 [트렌드+]",
-              "url": "https://n.news.naver.com/mnews/article/015/0005371809?sid=101"
-            }
-          ],
-          "articleCount": 1
-        },
-        {
-          "emoji": "🎄",
-          "title": "세븐일레븐 대용량 간편식·캐릭터 IP 신년 전략",
-          "summary": "세븐일레븐이 대용량 간편식과 산리오·헬로키티 등 캐릭터 IP 굿즈를 앞세워 고물가 대응과 외국인 관광객 공략을 동시에 추진 중이다.",
-          "articleIndices": [
-            6,
-            7
-          ],
-          "relatedLinks": [
-            {
-              "title": "간편식은 대용량, 굿즈는 IP…세븐일레븐의 새해 '승부수'",
-              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577082372039"
+              "title": "정기세일·반값 한우·양띠 한정판…백화점·마트·편의점 새해 마케팅 총력",
+              "url": "https://www.ekn.kr/web/view.php?key=20261231026199951"
             },
             {
-              "title": "[유통딜리버리] 쿠팡ㆍ이마트ㆍG마켓ㆍCJ올리브영ㆍCUㆍ세븐일레븐ㆍGS",
-              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612310731341030462"
+              "title": "'9900원 김 옆에 4000만원 위스키'…극과 극 소비 풍경 [2026 트렌드워치]",
+              "url": "https://n.news.naver.com/mnews/article/015/0005372145?sid=101"
             }
           ],
           "articleCount": 2
         },
         {
-          "emoji": "🐑",
-          "title": "이마트24 신년 '붉은 양의 해' 마케팅",
-          "summary": "이마트24가 2027년 '붉은 양의 해'를 맞아 양 테마 한정판 주류와 교통카드 등을 출시하며 신년 소비심리 공략에 나섰다.",
+          "emoji": "🥛",
+          "title": "세븐일레븐 캪틴큐 재출시 성공",
+          "summary": "세븐일레븐의 캪틴큐 재출시 후 8일간 앱 재고 검색량이 30만건을 넘어서며 MZ세대의 강한 수요 입증.",
           "articleIndices": [
-            4
+            7
           ],
           "relatedLinks": [
             {
-              "title": "유통·식음료업계, 2027년 '붉은 양의 해' 마케팅 본격화",
-              "url": "http://www.finomy.com/news/articleView.html?idxno=271600"
+              "title": "술 안 마신다는 MZ세대...'품절주' 앞에선 오픈런",
+              "url": "https://news.dealsitetv.com/articles/180628"
             }
           ],
           "articleCount": 1
@@ -217,38 +220,21 @@
       "name": "상품 이슈",
       "issues": [
         {
-          "emoji": "🍰",
-          "title": "편의점 캐릭터 협업 디저트·떡 케이크 트렌드",
-          "summary": "CU 포켓몬 초콜릿 케이크, 파리바게뜨 '복떡이 케이크' 등 MZ세대 사이에서 주목받는 떡 디저트에 캐릭터 디자인과 한정판 굿즈를 결합한 상품이 인기를 끌고 있다.",
+          "emoji": "🍙",
+          "title": "편의점 신상 제품 SNS 화제",
+          "summary": "배우 한가인이 유튜브에서 편의점 신상 제품 24종을 시식하며 묵은지 참치 김밥 등 신상이 SNS 화제성 확보.",
           "articleIndices": [
-            2,
-            3,
-            4
+            4,
+            5
           ],
           "relatedLinks": [
             {
-              "title": "'양의 해가 온다'...유통업계, 새해 소비심리 겨냥 '띠 마케팅' 총력",
-              "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149111"
-            }
-          ],
-          "articleCount": 3
-        },
-        {
-          "emoji": "🍚",
-          "title": "CJ제일제당 '햇반 30곡밥' 완판·가성비 간편식 트렌드",
-          "summary": "CJ제일제당 '햇반 30곡밥'이 자사몰에서만 판매됐음에도 완판되며 고물가 시대 가성비 간편식이 소비자 트렌드로 부상했다.",
-          "articleIndices": [
-            9,
-            10
-          ],
-          "relatedLinks": [
-            {
-              "title": "[똑똑한유통] CJ제일제당 '햇반 30곡밥' 완판, 동원그룹 AI 이노피아드",
-              "url": "https://www.ekn.kr/web/view.php?key=20261230020199754"
+              "title": "'라면 10봉지도 안 먹었다'던 한가인, 이번엔 \"삼각김밥도 돌려 먹어...\"",
+              "url": "https://m.entertain.naver.com/article/410/0001152074"
             },
             {
-              "title": "[잘먹잘살+]롯데마트·롯데百·롯데免·닥터지·아워홈·뚜레쥬르·CJ제",
-              "url": "https://www.businessplus.kr/news/articleView.html?idxno=122364"
+              "title": "'44세' 한가인, 편의점 김밥 데워 먹는 줄 몰랐다…'처음 들어' 충격",
+              "url": "https://m.entertain.naver.com/article/311/0002095085"
             }
           ],
           "articleCount": 2
